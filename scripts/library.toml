@@ -108,7 +108,7 @@ file = "/data/jordanville_prayerbook.pdf"
 category = "euchologion"
 title = "Service Book of the Holy Orthodox-Catholic (Greco-Russian) Church"
 edition = "Tr. by Isabel Florence Hapgood"
-year = ""
+year = "1906"
 [[books.HapgoodServiceBook.pdf]]
 file = "/data/hapgood.pdf"
 
@@ -122,7 +122,8 @@ links = [{ label = "Read the web pages", url = "/data/royster/index.html" }]
 [books.ShannBookOfNeeds]
 category = "euchologion"
 title = "Book of Needs of the Holy Orthodox Church"
-edition = "Tr. by G. V. Shann"
+edition = "Done in English by G. V. Shann"
+year = "1894"
 [[books.ShannBookOfNeeds.pdf]]
 file = "/data/trebnik_shann.pdf"
 
@@ -130,6 +131,7 @@ file = "/data/trebnik_shann.pdf"
 category = "euchologion"
 title = "Book of Divine Prayers and Services of the Catholic Orthodox Church of Christ"
 edition = "Tr. by Rev. Seraphim Nassar"
+year = "1938"
 [[books.NassarBookOfDivinePrayers.pdf]]
 archive = "bookofdivinepray0000reve_m3g0"
 
@@ -157,14 +159,15 @@ category = "psalter"
 title = "The Coverdale Psalter for Orthodox Worship"
 edition = "Public domain"
 [[books.CoverdalePsalter.pdf]]
-file = "/files/Coverdale.pdf"
+file = "/data/Coverdale.pdf"
 
 [books.AsserPsalter]
 category = "psalter"
 title = "The Psalter of the Prophet and King David according to the Septuagint"
 edition = "Tr. by Michael Asser"
+year = "2004"
 [[books.AsserPsalter.pdf]]
-file = "/files/kjvsept.pdf"
+file = "/data/kjvsept.pdf"
 
 [books.MoorePsalter]
 category = "psalter"
@@ -173,33 +176,13 @@ edition = "Tr. by Archimandrite Lazarus Moore"
 [[books.MoorePsalter.pdf]]
 archive = "psalter-lmoore-ed-2"
 
-[books.PsalterForPrayer]
-category = "psalter"
-title = "A Psalter for Prayer: An Adaptation of the Classic Miles Coverdale Translation"
-edition = "Tr. by David Mitchell James"
-note = "In print; a preview is on Google Books."
-links = [{ label = "Google Books", url = "https://books.google.com/books?id=bsoOEAAAQBAJ" }]
-
 [books.UnabbreviatedHorologion]
 category = "psalter"
 title = "The Unabbreviated Horologion (Book of the Hours)"
 edition = "Tr. by Rassaphore Monk Lawrence"
+year = "1997"
 [[books.UnabbreviatedHorologion.pdf]]
 archive = "horologion3"
-
-[books.BiblicalOdes]
-category = "psalter"
-title = "Biblical Odes in Different Redactions"
-edition = "Supplement to the Psalter"
-[[books.BiblicalOdes.pdf]]
-file = "/files/biblicalOdes.pdf"
-
-[books.SupplicatoryCanons]
-category = "psalter"
-title = "Supplicatory Canons to the Theotokos"
-edition = "The Small and Great Paraclesis"
-[[books.SupplicatoryCanons.pdf]]
-file = "/files/paraclesis_small_great.pdf"
 
 # Apostol and Gospel
 
@@ -207,6 +190,7 @@ file = "/files/paraclesis_small_great.pdf"
 category = "scripture"
 title = "Apostol"
 edition = "Tr. by St. Tikhon’s Monastery"
+year = "1999"
 [[books.ApostolStTikhons.pdf]]
 archive = "apostol-sttikhons"
 
@@ -216,6 +200,7 @@ archive = "apostol-sttikhons"
 category = "octoechos"
 title = "Sunday Octoechos"
 edition = "Tr. from Slavonic by Nicholas Orloff"
+year = "1898"
 [[books.OrloffOctoechos.pdf]]
 file = "/data/octoechos_orloff.pdf"
 
@@ -233,7 +218,8 @@ label_en = "Weekday Octoechos"
 [books.LambertsenOctoechos]
 category = "octoechos"
 title = "Complete Octoechos"
-edition = "Tr. by Isaac E. Lambertsen"
+edition = "Tr. from Slavonic by Isaac E. Lambertsen"
+year = "1999"
 [[books.LambertsenOctoechos.pdf]]
 file = "/data/octoechos_tone1.pdf"
 label_en = "Tone 1"
@@ -265,13 +251,15 @@ label_en = "Tone 8"
 category = "menaion"
 title = "General Menaion"
 edition = "Tr. by Nicholas Orloff"
+year = ""
 [[books.OrloffGeneralMenaion.pdf]]
-file = "/data/orloff_general_menaion.pdf"
+archive = "generalmenaionor0000orth"
 
 [books.PeckGeneralMenaion]
 category = "menaion"
 title = "General Menaion"
 edition = "Translator unknown; compiled by John A. Peck"
+year = "2011"
 [[books.PeckGeneralMenaion.pdf]]
 file = "/data/general_menaion.pdf"
 
@@ -279,6 +267,7 @@ file = "/data/general_menaion.pdf"
 category = "menaion"
 title = "Festal Menaion"
 edition = "Tr. by Mother Mary and Metropolitan Kallistos (Ware)"
+year = "1969"
 [[books.FestalMenaion.pdf]]
 file = "/data/festal_menaion.pdf"
 
