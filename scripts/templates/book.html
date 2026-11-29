@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import icon, cover, scan_href with context %}
+{% from "_macros.html" import icon, cover, scan_button with context %}
 {% block title %}{{ book.title }} — {{ site.title_en }}{% endblock %}
 {% block meta %}
 <meta name="description" content="{{ book.title }}, {{ book.edition }}. {{ site.title_en }}.">
@@ -20,16 +20,27 @@
       <dl>
         <dt>{{ t('edition') }}</dt><dd>{{ book.edition }}</dd>
         {% if book.note %}<dt>{{ t('source_note') }}</dt><dd class="note-text">{{ book.note }}</dd>{% endif %}
+        {% if book.chapters and book.text == 'ocr' %}<dt>{{ t('text_label') }}</dt><dd>{{ t('text_ocr') }}</dd>{% endif %}
       </dl>
       <p class="book-actions">
         {% if book.chapters %}<a class="btn btn-read" href="{{ book.chapters[0].href }}">{{ t('start_reading') }}</a>{% endif %}
         {% for vol in book.volumes %}
-        <a class="btn btn-scan" href="{{ scan_href(root, book, vol.index) }}">{{ icon('scan') }}{{ t('scan') }}{% if book.volumes|length > 1 %}: {{ vol.label_en or ('Volume ' ~ (vol.index + 1)) }}{% endif %}</a>
+        {{ scan_button(root, book, vol, t('scan') ~ ((': ' ~ (vol.label_en or ('Volume ' ~ (vol.index + 1)))) if book.volumes|length > 1 else '')) }}
         {% endfor %}
       </p>
+      {% if book.links %}
+      <ul class="book-links">
+        {% for l in book.links %}<li><a href="{{ l.url }}"{% if '://' in l.url %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a></li>{% endfor %}
+      </ul>
+      {% endif %}
+      {% if not book.chapters %}
+      {# only invite typing up the scans we host ourselves, not archive.org or books in print #}
+      <p class="text-pending">{{ t('text_pending' if book.volumes else 'text_pending_plain') }}{% if book.own_volumes %} <a href="{{ site.report_issue }}">{{ t('text_help') }}</a>{% endif %}</p>
+      {% endif %}
     </div>
   </div>
 
+  {% if book.chapters %}
   <section class="toc" aria-labelledby="h-toc">
     <h2 id="h-toc">{{ t('contents') }}</h2>
     <ol class="toc-list{% if book.chapters|length > 12 %} toc-cols{% endif %}">
@@ -38,9 +49,10 @@
       {% endfor %}
     </ol>
   </section>
+  {% endif %}
 </main>
 
 <footer class="colophon">
-  <p><a href="{{ site.report_issue }}">{{ t('report_error') }}</a> <a href="{{ site.repository }}/tree/master/{{ book.id }}">{{ t('source_on_github') }}</a></p>
+  <p><a href="{{ site.report_issue }}">{{ t('report_error') }}</a> {% if book.has_folder %}<a href="{{ site.repository }}/tree/master/{{ book.id }}">{{ t('source_on_github') }}</a>{% endif %}</p>
 </footer>
 {% endblock %}

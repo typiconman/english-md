@@ -29,3 +29,12 @@
 {% macro scan_href(root, book, vol_index=0) -%}
 {{ root }}scan.html?b={{ book.id }}{% if vol_index %}&amp;v={{ vol_index }}{% endif %}&amp;i=1
 {%- endmacro %}
+
+{# a button for one scan volume: our own viewer, or the item on archive.org #}
+{% macro scan_button(root, book, vol, label) -%}
+{% if vol.archive %}
+<a class="btn btn-scan" href="{{ vol.external_url }}" target="_blank" rel="noopener">{{ icon('scan') }}{{ label }}<span class="ext"> · archive.org</span></a>
+{%- else %}
+<a class="btn btn-scan" href="{{ scan_href(root, book, vol.index) }}">{{ icon('scan') }}{{ label }}</a>
+{%- endif %}
+{%- endmacro %}

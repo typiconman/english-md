@@ -5,7 +5,10 @@
 #   DEPLOY_USER     SSH user on that host
 #   DEPLOY_PATH     folder the site is served from
 #   DEPLOY_SSH_KEY  private key (ed25519) whose public half is in the user's authorized_keys
-# The pdf/ folder on the server is never touched (for page scans, if any are added).
+# The pdf/ folder on the server is never touched. The page scans live outside the site
+# (/data/, /files/ on www.ponomar.net), so DEPLOY_PATH must be on that host for the viewer.
+# DEPLOY_PATH must be a folder of its own (e.g. …/public_html/library/en), never the
+# document root itself: rsync --delete removes whatever else is in it.
 # Optional repository variable SITE_URL (the public URL of the site) also writes sitemap.xml.
 
 name: Build library website
@@ -38,7 +41,7 @@ jobs:
         run: python -m pytest -q scripts/tests
 
       - name: Build
-        run: python scripts/build_library.py --out _site ${SITE_URL:+--base-url "$SITE_URL"}
+        run: python scripts/build_library.py --out _site --fetch-pdfjs ${SITE_URL:+--base-url "$SITE_URL"}
 
       - name: Keep the built site as a downloadable artifact
         uses: actions/upload-artifact@v4

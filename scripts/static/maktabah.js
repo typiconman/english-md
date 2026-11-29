@@ -93,7 +93,7 @@
     var box = $(".nav-library"); if (!box) return;
     var cur = box.getAttribute("data-current"), out = [];
     LIB.categories.forEach(function (c) {
-      var items = LIB.books.filter(function (b) { return b.cat === c.id && b.first; });
+      var items = LIB.books.filter(function (b) { return b.cat === c.id; });
       if (!items.length) return;
       out.push("<h3>" + esc(pick(c)) + "</h3><ul>");
       items.forEach(function (b) {
@@ -175,8 +175,10 @@
     var idx = q.get("i") ? parseInt(q.get("i"), 10) : (parseInt(q.get("p"), 10) || 1) + (vol.offset || 0);
     return { book: b, vol: vol, v: v, index: Math.max(1, idx), label: q.get("l") || q.get("p") || String(idx) };
   }
+  /* a volume's url is relative to the site root, or absolute (/data/x.pdf, https://…) */
+  function at(url) { return /^(\/|[a-z]+:)/.test(url) ? url : ROOT + url; }
   function viewerSrc(pdfUrl, index) {
-    var file = new URL(ROOT + pdfUrl, location.href).pathname;
+    var file = new URL(at(pdfUrl), location.href).pathname;
     return ROOT + LIB.pdfjs + "?file=" + encodeURIComponent(file) + "#page=" + index + "&zoom=page-fit&pagemode=none";
   }
   /* pdf.js fails silently when its scripts are blocked (e.g. .mjs served with the wrong MIME type):
@@ -192,14 +194,14 @@
       if (ok) return;
       if (Date.now() - started < 8000) { frame._watch = setTimeout(check, 500); return; }
       var box = D.createElement("div"); box.className = "scan-problem"; box.setAttribute("role", "alert");
-      var a = D.createElement("a"); a.href = ROOT + vol.url + "#page=" + index; a.textContent = tr("open_pdf");
+      var a = D.createElement("a"); a.href = at(vol.url) + "#page=" + index; a.textContent = tr("open_pdf");
       box.appendChild(D.createTextNode(tr("viewer_failed") + " ")); box.appendChild(a);
       host.appendChild(box);
       if (window.console) console.warn("pdf.js did not start. Check that " + ROOT + LIB.pdfjs.replace(/web\/viewer\.html$/, "") + "build/pdf.mjs is served as text/javascript.");
     })();
   }
   function openScanPanel(a) {
-    var t = scanTarget(a.href); if (!t) return false;
+    var t = scanTarget(a.href); if (!t || t.vol.external) return false;
     var panel = $("#scan-panel"), frame = $(".scan-frame", panel);
     panel.hidden = false; html.classList.add("scan-open");
     $(".scan-panel-page", panel).textContent = t.label;
@@ -297,10 +299,12 @@
     var bookHref = b ? ROOT + b.id + "/index.html" : ROOT + "index.html";
     $(".scan-back").href = bookHref; $(".scan-book").href = bookHref;
     if (!t) { frame.hidden = true; $(".scan-missing").hidden = false; $(".scan-download").hidden = true; if (b) $(".scan-book").textContent = pick(b.title); return; }
+    // Internet Archive volumes are not shown here: go to the item itself
+    if (t.vol.external) { location.replace(t.vol.url + (t.index > 1 ? "/page/n" + (t.index - 1) : "")); return; }
     scanState = t;
     frame.src = viewerSrc(t.vol.url, t.index);
     watchViewer(frame, t.vol, t.index);
-    $(".scan-download").href = ROOT + t.vol.url;
+    $(".scan-download").href = at(t.vol.url);
     // link back to the text: the section whose pages include this one
     var page = q.get("p") ? parseInt(q.get("p"), 10) : t.index - (t.vol.offset || 0);
     function textHref(p) {

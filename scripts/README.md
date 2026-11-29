@@ -11,7 +11,8 @@ set up for English texts.
 scripts/
   build_library.py   build the whole site (or some books)
   cumd_web.py        Markdown → HTML: the cumd rules + page links, notes, images
-  library.toml       catalog: display titles, front-page sections, PDF scans
+  library.toml       catalog: every book, front-page sections, scans and links
+  prepare_pdf.py     linearize the PDF scans (fast web view)
   i18n.py            interface strings
   templates/         Jinja2 page templates
   static/            CSS and JavaScript (copied to assets/)
@@ -39,6 +40,10 @@ python -m http.server -d _site 8000                 # → http://localhost:8000
   (default `scripts/fonts/`); `--fonts-css URL` links a font stylesheet instead.
   The faces offered in the reader are listed in `TYPEFACES` in `build_library.py`.
 * `--base-url https://…/` also writes `sitemap.xml`.
+* `--fetch-pdfjs` downloads the pdf.js scan viewer once (needed as soon as a book has a
+  PDF on our server).
+* `--web-root DIR` checks that the `/data/…` and `/files/…` PDFs exist in DIR (a copy of
+  the server's `public_html`); missing ones are reported and get no links.
 
 At the end the build lists things to fix in the sources (indented lines that Markdown
 shows as code, doubled `==`, images that are not in the repository, chapter files
@@ -60,17 +65,64 @@ the site keeps its red in Word. The ones the English texts use:
 `cumd_web.py` also understands page tags (`<<25>>`), notes (`[[…]]`) and images, as
 described in the Church Slavonic repository; none of the books here use them yet.
 
-## Page scans (PDF)
+## Books, scans and links
 
-No book here has scans. If some are added: list each volume in `library.toml` (see the
-comments there), put `<<page>>` tags in the chapters, prepare the PDFs with
-`prepare_pdf.py` from cu-md-sandbox, and build once with `--fetch-pdfjs`. The build then
-also writes the scan viewer (`scan.html`) and links the page numbers to it.
+Most of the books on the old [english.html](https://www.ponomar.net/english.html) page are
+scans without text. They are listed in `library.toml` only, with no folder; their book page
+shows the scans and any links (errata etc.) and says the text is not here yet. The comments
+at the top of `library.toml` describe every field. A scan volume is one of:
+
+* `file = "/data/hapgood.pdf"`: a PDF on www.ponomar.net. It opens in the library's own
+  viewer, beside the text on wide screens. pdf.js can only open PDFs from the server it
+  runs on, so **the library must be served from www.ponomar.net**. The existing files are
+  used where they are, so old links to them keep working.
+* `archive = "gbn1_20240904"`: an Internet Archive item. These are under copyright, so the
+  library only links to archive.org and never copies or embeds them.
+
+### Making the PDFs open quickly
+
+None of the PDFs in `/data/` and `/files/` is *linearized*, so the viewer has to download
+the whole file (88 MB for the Festal Menaion) before it shows a page. Linearizing only
+reorders the file and changes no image or text. Run it once on the server, and again for
+new PDFs:
+
+```bash
+python3 scripts/prepare_pdf.py --in-place --web-root /path/to/public_html --check   # what needs it
+python3 scripts/prepare_pdf.py --in-place --web-root /path/to/public_html           # do it
+```
+
+It needs `qpdf` and skips files that are already linearized. The web server must answer
+HTTP range requests (Apache and nginx do).
+
+### Adding the text later
+
+1. Make a folder named exactly like the `library.toml` entry (e.g. `LentenTriodion/`), with
+   `manifest.xml` and `chapters/*.md`. The book keeps its URL; "Read" appears next to the scans.
+2. Put `<<page>>` tags in the chapters (see the Church Slavonic repository) and set each
+   volume's `offset` so that the tags open the right scan page. For multi-volume books set
+   `from_chapter`. Tags in a book whose volume is on archive.org link to that page there.
+3. While the text is unproofread OCR, set `text = "ocr"` in `library.toml`; the book page
+   then says so. Keep raw OCR output (e.g. `*.words.tsv`) in the book's `ocr/` folder.
+
+Where to get text, from least to most work:
+
+* PDFs made from Word or LibreOffice (Coverdale and Asser Psalters, Biblical Odes,
+  Paraclesis, Mother Mary's Weekday Octoechos): `pdftotext -layout`, then clean up.
+* Scans that already have an OCR text layer (Hapgood, Lenten Triodion, the General Menaia,
+  Order of Divine Services, Jordanville prayer book, Menaion appendices, Mother Mary's
+  Sunday Octoechos): extract it the same way, then proofread.
+* Royster's *Priest's Service Book* is already HTML (`/data/royster/`): convert it.
+* Image-only scans: OCR them, e.g. with `ocrmypdf` or Tesseract.
+* archive.org items: archive.org has usually OCR'd them already (`<id>_djvu.txt`,
+  `<id>_hocr.html`), and `<id>_page_numbers.json` maps printed page numbers to scan pages,
+  which gives the `offset`. These books are under copyright, so check permission before
+  publishing their text here.
 
 ## Adding a book
 
 Add the folder with `manifest.xml` and `chapters/*.md` (and, if you have one, `cover.png`).
-It appears under “Other books” until you give it an entry in `library.toml`.
+It appears under “Other books” until you give it an entry in `library.toml`. A book with
+only scans or links needs just the `library.toml` entry.
 
 ## Automatic builds
 

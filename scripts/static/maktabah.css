@@ -54,6 +54,7 @@
 
 /* ── base ─────────────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0;
@@ -220,6 +221,9 @@ figure.verse figcaption { font-family: var(--ui); clear: both; margin-top: .5rem
 .book-meta dd { margin: 0; overflow-wrap: anywhere; }
 .note-text { font-size: .92rem; line-height: 1.45; }
 .book-meta .book-actions { margin-top: 1.5rem; }
+.btn .ext { font-weight: normal; color: var(--ink-3); }
+.book-links { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; }
+.text-pending { margin-top: 1.5rem; color: var(--ink-2); max-width: 34em; }
 .book-meta .btn { min-height: 40px; }
 @media (min-width: 700px) { .book-head { grid-template-columns: 220px 1fr; } .book-cover { width: 220px; } }
 

@@ -1,28 +1,43 @@
 # Catalog of the Ponomar Library of liturgical texts in English.
 #
 # Everything that is NOT in the books' own manifest.xml lives here: the display
-# titles, the grouping on the front page, and (optionally) PDF scans.  A book folder
-# that is not listed here is still built — it appears under "Other books" with the
-# data from its manifest — so adding a book to the repository never breaks the site.
+# titles, the grouping on the front page, the page scans and other links.
+#
+# A book is either
+#   * a folder with manifest.xml and chapters/ (the text), with or without an entry
+#     here (without one it appears under "Other books"), or
+#   * only an entry here, with no folder: a book we have page scans of but not the
+#     text yet.  Its page shows the scans and links.  When the text is added later,
+#     put it in a folder with the SAME name as the entry: the book keeps its URL,
+#     its scans and links, and the <<page>> tags in the text link into the scans.
 #
 # Per book:
 #   category      id of a front-page section below
-#   title         display title (default: the manifest title)
+#   title         display title (default: the manifest title; required without a folder)
 #   edition       edition line (default: "publisher, year" from the manifest)
+#   year          shown next to the title (default: the manifest's year)
+#   note          (books without a folder) shown on the book page
+#   text = "ocr"  the text in the folder is unproofread OCR (said on the book page)
+#   links         other pages, e.g. errata: [{ label = "…", url = "…" }]
 #
-# ── PDF scans (none yet) ────────────────────────────────────────────────────
-# Each [[books.X.pdf]] entry is one PDF volume, served from the site's pdf/ folder
-# (see --pdf-url in build_library.py).  Once any book has one, the build also
-# installs the pdf.js viewer (needs --fetch-pdfjs once) and writes scan.html.
+# ── Page scans ───────────────────────────────────────────────────────────────
+# Each [[books.X.pdf]] entry is one volume, and has either
 #
-#   file          file name inside pdf/
-#   offset        PDF page index = page number in the <<…>> tag + offset.
-#   from_chapter  (multi-volume books) first chapter, by manifest file name, whose
-#                 page links go to this volume; earlier chapters use the earlier volume.
-#   label_en      name of the volume, e.g. "Part 2"
+#   file = "/data/hapgood.pdf"   a PDF on our server.  It opens in the library's own
+#                                viewer (pdf.js), which can only show PDFs from the
+#                                server the library is on (www.ponomar.net).  A path
+#                                starting with / is used as it is; any other name is
+#                                looked up in the site's pdf/ folder (--pdf-url).
+#                                Linearize these once:  prepare_pdf.py --in-place
+#   archive = "gbn1_20240904"    an Internet Archive item (archive.org/details/…).
+#                                It is only linked to, never copied or shown here.
 #
-# Page links come from <<25>> tags in the chapter files, as in the Church Slavonic
-# library; scans are prepared with scripts/prepare_pdf.py from slavonic/cu-md-sandbox.
+# and optionally
+#   label_en      name of the volume, e.g. "Tone 1"
+#   offset        page index in the scan = page number in the <<…>> tags + offset.
+#                 Only needed once there is text with page tags.
+#   from_chapter  (multi-volume books with text) first chapter, by manifest file
+#                 name, whose page links go to this volume.
 
 [site]
 title_en = "Ponomar Library of Liturgical Texts in English"
@@ -31,11 +46,43 @@ report_issue = "https://github.com/typiconman/english-md/issues/new"
 cu_library = "https://www.ponomar.net/maktabah/"
 sci = "https://sci.ponomar.net/"
 
-# Front-page sections, in display order.
+# Front-page sections, in display order (as on the old english.html).
+[[categories]]
+id = "prayer"
+en = "Prayer Books"
+
+[[categories]]
+id = "euchologion"
+en = "Hieraticon and Euchologion"
+
+[[categories]]
+id = "psalter"
+en = "Psalter and Horologion"
+
+[[categories]]
+id = "scripture"
+en = "Apostol and Gospel"
+
+[[categories]]
+id = "octoechos"
+en = "Octoechos"
+
 [[categories]]
 id = "menaion"
 en = "Menaion"
-compact = true          # twelve similar covers: shown as a denser shelf
+
+[[categories]]
+id = "monthly"
+en = "Monthly Menaion"
+compact = true          # thirteen similar covers: shown as a denser shelf
+
+[[categories]]
+id = "triodion"
+en = "Triodion and Pentecostarion"
+
+[[categories]]
+id = "manuals"
+en = "Liturgical Manuals"
 
 [[categories]]
 id = "other"
@@ -43,53 +90,297 @@ en = "Other books"
 
 # ── Books ────────────────────────────────────────────────────────────────────
 # Within a category, books appear in the order listed here.
+# TODO: years, and offsets once there are page tags, are not filled in yet.
 
-# Menaion in the order of the church year, September to August.
+# Prayer Books
+
+[books.JordanvillePrayerBook]
+category = "prayer"
+title = "Jordanville Prayer Book"
+edition = "Fourth edition, revised; Holy Trinity Monastery, Jordanville"
+year = "2011"
+[[books.JordanvillePrayerBook.pdf]]
+file = "/data/jordanville_prayerbook.pdf"
+
+# Hieraticon and Euchologion
+
+[books.HapgoodServiceBook]
+category = "euchologion"
+title = "Service Book of the Holy Orthodox-Catholic (Greco-Russian) Church"
+edition = "Tr. by Isabel Florence Hapgood"
+year = ""
+[[books.HapgoodServiceBook.pdf]]
+file = "/data/hapgood.pdf"
+
+[books.RoysterPriestsServiceBook]
+category = "euchologion"
+title = "Priest’s Service Book"
+edition = "Tr. by Archbishop Dimitry (Royster)"
+note = "Available as web pages, not yet in this library’s format."
+links = [{ label = "Read the web pages", url = "/data/royster/index.html" }]
+
+[books.ShannBookOfNeeds]
+category = "euchologion"
+title = "Book of Needs of the Holy Orthodox Church"
+edition = "Tr. by G. V. Shann"
+[[books.ShannBookOfNeeds.pdf]]
+file = "/data/trebnik_shann.pdf"
+
+[books.NassarBookOfDivinePrayers]
+category = "euchologion"
+title = "Book of Divine Prayers and Services of the Catholic Orthodox Church of Christ"
+edition = "Tr. by Rev. Seraphim Nassar"
+[[books.NassarBookOfDivinePrayers.pdf]]
+archive = "bookofdivinepray0000reve_m3g0"
+
+[books.GreatBookOfNeeds]
+category = "euchologion"
+title = "Great Book of Needs"
+edition = "Tr. by St. Tikhon’s Monastery"
+[[books.GreatBookOfNeeds.pdf]]
+archive = "gbn1_20240904"
+label_en = "Volume 1. The Holy Mysteries"
+[[books.GreatBookOfNeeds.pdf]]
+archive = "gbn2_20240904"
+label_en = "Volume 2. The Sanctification of the Temple and Other Blessings"
+[[books.GreatBookOfNeeds.pdf]]
+archive = "gbn3_20240904"
+label_en = "Volume 3. The Occasional Services"
+[[books.GreatBookOfNeeds.pdf]]
+archive = "gbn4_20240904"
+label_en = "Volume 4. Services of Supplication (Moliebens)"
+
+# Psalter and Horologion
+
+[books.CoverdalePsalter]
+category = "psalter"
+title = "The Coverdale Psalter for Orthodox Worship"
+edition = "Public domain"
+[[books.CoverdalePsalter.pdf]]
+file = "/files/Coverdale.pdf"
+
+[books.AsserPsalter]
+category = "psalter"
+title = "The Psalter of the Prophet and King David according to the Septuagint"
+edition = "Tr. by Michael Asser"
+[[books.AsserPsalter.pdf]]
+file = "/files/kjvsept.pdf"
+
+[books.MoorePsalter]
+category = "psalter"
+title = "The Holy Psalter: The Psalms of David from the LXX"
+edition = "Tr. by Archimandrite Lazarus Moore"
+[[books.MoorePsalter.pdf]]
+archive = "psalter-lmoore-ed-2"
+
+[books.PsalterForPrayer]
+category = "psalter"
+title = "A Psalter for Prayer: An Adaptation of the Classic Miles Coverdale Translation"
+edition = "Tr. by David Mitchell James"
+note = "In print; a preview is on Google Books."
+links = [{ label = "Google Books", url = "https://books.google.com/books?id=bsoOEAAAQBAJ" }]
+
+[books.UnabbreviatedHorologion]
+category = "psalter"
+title = "The Unabbreviated Horologion (Book of the Hours)"
+edition = "Tr. by Rassaphore Monk Lawrence"
+[[books.UnabbreviatedHorologion.pdf]]
+archive = "horologion3"
+
+[books.BiblicalOdes]
+category = "psalter"
+title = "Biblical Odes in Different Redactions"
+edition = "Supplement to the Psalter"
+[[books.BiblicalOdes.pdf]]
+file = "/files/biblicalOdes.pdf"
+
+[books.SupplicatoryCanons]
+category = "psalter"
+title = "Supplicatory Canons to the Theotokos"
+edition = "The Small and Great Paraclesis"
+[[books.SupplicatoryCanons.pdf]]
+file = "/files/paraclesis_small_great.pdf"
+
+# Apostol and Gospel
+
+[books.ApostolStTikhons]
+category = "scripture"
+title = "Apostol"
+edition = "Tr. by St. Tikhon’s Monastery"
+[[books.ApostolStTikhons.pdf]]
+archive = "apostol-sttikhons"
+
+# Octoechos
+
+[books.OrloffOctoechos]
+category = "octoechos"
+title = "Sunday Octoechos"
+edition = "Tr. from Slavonic by Nicholas Orloff"
+[[books.OrloffOctoechos.pdf]]
+file = "/data/octoechos_orloff.pdf"
+
+[books.MotherMaryOctoechos]
+category = "octoechos"
+title = "Octoechos"
+edition = "Tr. from Greek by Mother Mary"
+[[books.MotherMaryOctoechos.pdf]]
+file = "/data/octoechos_mtmary.pdf"
+label_en = "Sunday Octoechos"
+[[books.MotherMaryOctoechos.pdf]]
+file = "/data/octoechos_week_days_MtMary.pdf"
+label_en = "Weekday Octoechos"
+
+[books.LambertsenOctoechos]
+category = "octoechos"
+title = "Complete Octoechos"
+edition = "Tr. by Isaac E. Lambertsen"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone1.pdf"
+label_en = "Tone 1"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone2.pdf"
+label_en = "Tone 2"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone3.pdf"
+label_en = "Tone 3"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone4.pdf"
+label_en = "Tone 4"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone5.pdf"
+label_en = "Tone 5"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone6.pdf"
+label_en = "Tone 6"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone7.pdf"
+label_en = "Tone 7"
+[[books.LambertsenOctoechos.pdf]]
+file = "/data/octoechos_tone8.pdf"
+label_en = "Tone 8"
+
+# Menaion
+
+[books.OrloffGeneralMenaion]
+category = "menaion"
+title = "General Menaion"
+edition = "Tr. by Nicholas Orloff"
+[[books.OrloffGeneralMenaion.pdf]]
+file = "/data/orloff_general_menaion.pdf"
+
+[books.PeckGeneralMenaion]
+category = "menaion"
+title = "General Menaion"
+edition = "Translator unknown; compiled by John A. Peck"
+[[books.PeckGeneralMenaion.pdf]]
+file = "/data/general_menaion.pdf"
+
+[books.FestalMenaion]
+category = "menaion"
+title = "Festal Menaion"
+edition = "Tr. by Mother Mary and Metropolitan Kallistos (Ware)"
+[[books.FestalMenaion.pdf]]
+file = "/data/festal_menaion.pdf"
+
+# Monthly Menaion, in the order of the church year, September to August.
 
 [books.MenaionLambertsenSeptember]
-category = "menaion"
+category = "monthly"
 title = "Menaion: September"
 
 [books.MenaionLambertsenOctober]
-category = "menaion"
+category = "monthly"
 title = "Menaion: October"
 
 [books.MenaionLambertsenNovember]
-category = "menaion"
+category = "monthly"
 title = "Menaion: November"
 
 [books.MenaionLambertsenDecember]
-category = "menaion"
+category = "monthly"
 title = "Menaion: December"
 
 [books.MenaionLambertsenJanuary]
-category = "menaion"
+category = "monthly"
 title = "Menaion: January"
 
 [books.MenaionLambertsenFebruary]
-category = "menaion"
+category = "monthly"
 title = "Menaion: February"
 
 [books.MenaionLambertsenMarch]
-category = "menaion"
+category = "monthly"
 title = "Menaion: March"
 
 [books.MenaionLambertsenApril]
-category = "menaion"
+category = "monthly"
 title = "Menaion: April"
 
 [books.MenaionLambertsenMay]
-category = "menaion"
+category = "monthly"
 title = "Menaion: May"
 
 [books.MenaionLambertsenJune]
-category = "menaion"
+category = "monthly"
 title = "Menaion: June"
 
 [books.MenaionLambertsenJuly]
-category = "menaion"
+category = "monthly"
 title = "Menaion: July"
 
 [books.MenaionLambertsenAugust]
-category = "menaion"
+category = "monthly"
 title = "Menaion: August"
+
+[books.MenaionLambertsenAppendices]
+category = "monthly"
+title = "Menaion: Appendices"
+edition = "Tr. by Isaac (Joseph) Lambertsen; published by St John of Kronstadt Press"
+[[books.MenaionLambertsenAppendices.pdf]]
+file = "/data/menaion_appendix.pdf"
+
+# Triodion and Pentecostarion
+
+[books.LentenTriodion]
+category = "triodion"
+title = "Lenten Triodion"
+edition = "Tr. by Mother Mary and Metropolitan Kallistos (Ware)"
+links = [{ label = "Errata", url = "/triodion2002.html" }]
+[[books.LentenTriodion.pdf]]
+file = "/data/lenten_triodion.pdf"
+
+[books.LentenTriodionSupplement]
+category = "triodion"
+title = "Lenten Triodion: Supplementary Texts"
+edition = "Tr. by Mother Mary and Metropolitan Kallistos (Ware)"
+links = [{ label = "Errata and addenda", url = "/lts2007.html" }]
+[[books.LentenTriodionSupplement.pdf]]
+file = "/data/lts.pdf"
+
+[books.PentecostarionLambertsen]
+category = "triodion"
+title = "Pentecostarion"
+edition = "Tr. by Isaac E. Lambertsen"
+links = [{ label = "Errata", url = "/pentecostarion2010.html" }]
+[[books.PentecostarionLambertsen.pdf]]
+file = "/data/pentecostarion.pdf"
+
+[books.PentecostarionHTM]
+category = "triodion"
+title = "Pentecostarion"
+edition = "Holy Transfiguration Monastery"
+[[books.PentecostarionHTM.pdf]]
+archive = "pentecostarion0000orth"
+
+# Liturgical Manuals
+
+[books.OrderOfDivineServices]
+category = "manuals"
+title = "Order of Divine Services"
+edition = "By Peter Fekula and Matthew Williams"
+[[books.OrderOfDivineServices.pdf]]
+file = "/data/fekula_order_of_divine_services_complete_sm_ocr.pdf"
+label_en = "Second edition, revised"
+[[books.OrderOfDivineServices.pdf]]
+file = "/data/ods.pdf"
+label_en = "1997 edition"

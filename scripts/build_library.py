@@ -63,14 +63,27 @@ TYPEFACES = [
 # Data model
 # --------------------------------------------------------------------------- #
 
+ARCHIVE_ORG = "https://archive.org/details/"
+
+
 @dataclass
 class Volume:
     index: int
-    file: str
+    file: str = ""                    # PDF served from our own server (opens in pdf.js)
+    archive: str = ""                 # or an Internet Archive item: linked to, never copied
     offset: int = 0
     from_chapter: Optional[str] = None
     label_en: str = ""
     source: str = ""
+
+    @property
+    def external_url(self) -> str:
+        """Link for a volume that is not shown in our own viewer ("" for our PDFs)."""
+        return ARCHIVE_ORG + self.archive if self.archive else ""
+
+    def archive_page(self, page: int) -> str:
+        # archive.org numbers the scanned leaves from n0; offset is PDF index − printed page
+        return f"{ARCHIVE_ORG}{self.archive}/page/n{max(0, page + self.offset - 1)}"
 
 
 @dataclass
@@ -106,6 +119,13 @@ class Book:
     volumes: List[Volume] = field(default_factory=list)
     cover: Optional[str] = None       # path relative to the book folder in the site
     cover_small: Optional[str] = None
+    links: List[dict] = field(default_factory=list)   # [{label, url}] shown on the book page
+    text: str = ""                    # "ocr" = the text is unproofread OCR
+    has_folder: bool = True           # False: listed in library.toml only (scans, no text yet)
+
+    @property
+    def own_volumes(self) -> List[Volume]:
+        return [v for v in self.volumes if v.file]
 
     def volume_for(self, chapter_index: int) -> Optional[Volume]:
         vol = None
@@ -142,32 +162,46 @@ def clean(s: str) -> str:
 
 
 def discover_books(repo: Path, config: dict, only: List[str]) -> List[Book]:
+    """Every folder with a manifest.xml, plus every library.toml entry without a folder.
+
+    An entry without a folder is a book we only have scans (or links) for.  When its
+    text is added later as a folder of the same name, it simply becomes a normal book:
+    the URL stays the same and the library.toml data (scans, links) still applies.
+    """
     book_cfg = config.get("books", {})
     order = {k: i for i, k in enumerate(book_cfg)}
+    folders = {m.parent.name: m for m in sorted(repo.glob("*/manifest.xml"))}
     books = []
-    for manifest in sorted(repo.glob("*/manifest.xml")):
-        bid = manifest.parent.name
+    for bid in list(folders) + [k for k in book_cfg if k not in folders]:
         if only and bid not in only:
             continue
-        meta, chapters = read_manifest(manifest)
         cfg = book_cfg.get(bid, {})
-        publisher, year = clean(meta.get("publisher", "")), clean(meta.get("year", ""))
+        manifest = folders.get(bid)
+        meta, chapters = read_manifest(manifest) if manifest else ({}, [])
+        publisher = clean(meta.get("publisher", ""))
+        year = str(cfg.get("year", "")) or clean(meta.get("year", ""))
         edition = ", ".join(x for x in (publisher if publisher.lower() != "unknown" else "", year) if x)
         b = Book(
             id=bid,
-            path=manifest.parent,
+            path=repo / bid,
             title=cfg.get("title") or clean(meta.get("title", bid)),
             edition=cfg.get("edition") or edition,
             year=year,
-            note=clean(meta.get("note", "")),
+            note=cfg.get("note") or clean(meta.get("note", "")),
             lang=clean(meta.get("lang", "")) or "en",
             category=cfg.get("category", "other"),
             order=order.get(bid, 10_000),
+            links=list(cfg.get("links", [])),
+            text=cfg.get("text", ""),
+            has_folder=manifest is not None,
         )
         for i, (f, name) in enumerate(chapters):
             b.chapters.append(Chapter(index=i, file=f, name=clean(name)))
         for i, v in enumerate(cfg.get("pdf", [])):
-            b.volumes.append(Volume(index=i, file=v["file"], offset=int(v.get("offset", 0)),
+            if bool(v.get("file")) == bool(v.get("archive")):
+                sys.exit(f"library.toml: each [[books.{bid}.pdf]] needs either file or archive")
+            b.volumes.append(Volume(index=i, file=v.get("file", ""), archive=v.get("archive", ""),
+                                    offset=int(v.get("offset", 0)),
                                     from_chapter=v.get("from_chapter"),
                                     label_en=v.get("label_en", ""),
                                     source=v.get("source", "")))
@@ -322,14 +356,25 @@ class SiteBuilder:
     # ---- books ---------------------------------------------------------- #
 
     def pdf_url(self, book: Book, vol: Volume) -> str:
+        if vol.archive:
+            return vol.external_url
+        if vol.file.startswith("/") or re.match(r"^[a-z]+:", vol.file):
+            return vol.file          # elsewhere on the same server, e.g. /data/hapgood.pdf
         return self.args.pdf_url.rstrip("/") + "/" + vol.file
 
+    def local_pdf(self, vol: Volume) -> Optional[Path]:
+        """Where to look for a volume's file locally (None: not checked)."""
+        if vol.archive:
+            return None
+        if vol.file.startswith("/"):
+            return Path(self.args.web_root) / vol.file.lstrip("/") if self.args.web_root else None
+        return Path(self.args.pdf_dir) / vol.file if self.args.pdf_dir else None
+
     def check_volumes(self, book: Book):
-        if not self.args.pdf_dir:
-            return
         keep = []
         for v in book.volumes:
-            if (Path(self.args.pdf_dir) / v.file).exists():
+            f = self.local_pdf(v)
+            if f is None or f.exists():
                 keep.append(v)
             else:
                 self.report.add("PDF files not found (links disabled)", f"{book.id}: {v.file}")
@@ -371,6 +416,8 @@ class SiteBuilder:
             vol = current.get("vol")
             if vol is None:
                 return None
+            if vol.archive:
+                return vol.archive_page(page)
             q = {"b": book.id, "p": page}
             if vol.index:
                 q["v"] = vol.index
@@ -456,8 +503,9 @@ class SiteBuilder:
                 "year": b.year,
                 "cat": b.category,
                 "first": b.chapters[0].href if b.chapters else None,
-                "pdf": [{"url": self.pdf_url(b, v), "offset": v.offset,
-                         "label": {"en": v.label_en or f"Volume {v.index + 1}"}}
+                "pdf": [dict({"url": self.pdf_url(b, v), "offset": v.offset,
+                              "label": {"en": v.label_en or f"Volume {v.index + 1}"}},
+                             **({"external": True} if v.archive else {}))
                         for v in b.volumes],
                 "ranges": [[c.href, c.first_page, c.last_page, c.volume] for c in b.chapters if c.first_page],
             })
@@ -488,8 +536,9 @@ class SiteBuilder:
             sys.exit(f"Unknown book folder(s): {', '.join(sorted(missing))}")
         self.out.mkdir(parents=True, exist_ok=True)
         self.copy_assets()
-        # the scan viewer is only needed once some book has page scans (see library.toml)
-        has_scans = any(b.volumes for b in all_books)
+        self.check_catalog(all_books)
+        # our own scan viewer is needed once some book has a PDF on our server (see library.toml)
+        has_scans = any(b.own_volumes for b in all_books)
         if has_scans:
             self.install_pdfjs()
         for b in books:
@@ -518,6 +567,13 @@ class SiteBuilder:
         print(f"Built {len(books)} book(s) into {self.out} in {time.time() - t0:.1f}s")
         self.report.print()
 
+    def check_catalog(self, books: List[Book]):
+        for b in books:
+            if not b.has_folder and not (b.volumes or b.links):
+                self.report.add("library.toml entries with no folder, scans or links (typo?)", b.id)
+            if not b.has_folder and not b.title:
+                self.report.add("library.toml entries without a folder need a title", b.id)
+
     def write_sitemap(self, books):
         base = self.args.base_url.rstrip("/") + "/"
         urls = [base] + [f"{base}{b.id}/" for b in books] + [f"{base}{b.id}/{c.href}" for b in books for c in b.chapters]
@@ -534,6 +590,8 @@ def main(argv=None):
     p.add_argument("--pdf-url", default="pdf", help="URL of the folder with the PDF scans, relative to the site root "
                                                     "or absolute on the same server (default: %(default)s)")
     p.add_argument("--pdf-dir", help="local folder with the PDF scans; volumes whose file is missing there get no links")
+    p.add_argument("--web-root", help="local copy of the server's document root, to check volumes whose file "
+                                      "starts with / (e.g. /data/hapgood.pdf) the same way")
     p.add_argument("--fetch-pdfjs", action="store_true", help=f"download pdf.js {PDFJS_VERSION} into OUT/pdfjs")
     p.add_argument("--pdfjs-dir", help="copy an already unpacked pdf.js viewer instead of downloading it")
     p.add_argument("--fonts-dir", default=DEFAULT_FONTS_DIR,
