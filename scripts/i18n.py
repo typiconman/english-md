@@ -20,6 +20,7 @@ STRINGS = {
     "read": "Read",
     "scan": "Page scans",
     "scan_short": "Scan",
+    "scans_short": "Scans",
     "contents": "Contents",
     "chapters_n": "{n} sections",
     "about_title": "About this library",

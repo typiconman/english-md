@@ -334,6 +334,7 @@ file = "/data/menaion_appendix.pdf"
 category = "triodion"
 title = "Lenten Triodion"
 edition = "Tr. by Mother Mary and Metropolitan Kallistos (Ware)"
+year = "1977"
 links = [{ label = "Errata", url = "/triodion2002.html" }]
 [[books.LentenTriodion.pdf]]
 file = "/data/lenten_triodion.pdf"
@@ -342,6 +343,7 @@ file = "/data/lenten_triodion.pdf"
 category = "triodion"
 title = "Lenten Triodion: Supplementary Texts"
 edition = "Tr. by Mother Mary and Metropolitan Kallistos (Ware)"
+year = "2007"
 links = [{ label = "Errata and addenda", url = "/lts2007.html" }]
 [[books.LentenTriodionSupplement.pdf]]
 file = "/data/lts.pdf"
