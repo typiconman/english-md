@@ -352,6 +352,7 @@ file = "/data/lts.pdf"
 category = "triodion"
 title = "Pentecostarion"
 edition = "Tr. by Isaac E. Lambertsen"
+year = "2010"
 links = [{ label = "Errata", url = "/pentecostarion2010.html" }]
 [[books.PentecostarionLambertsen.pdf]]
 file = "/data/pentecostarion.pdf"
@@ -360,6 +361,7 @@ file = "/data/pentecostarion.pdf"
 category = "triodion"
 title = "Pentecostarion"
 edition = "Holy Transfiguration Monastery"
+year = "1990"
 [[books.PentecostarionHTM.pdf]]
 archive = "pentecostarion0000orth"
 
