@@ -325,8 +325,10 @@ title = "Menaion: August"
 category = "monthly"
 title = "Menaion: Appendices"
 edition = "Tr. by Isaac (Joseph) Lambertsen; published by St John of Kronstadt Press"
+text = "ocr"
 [[books.MenaionLambertsenAppendices.pdf]]
 file = "/data/menaion_appendix.pdf"
+offset = -269
 
 # Triodion and Pentecostarion
 

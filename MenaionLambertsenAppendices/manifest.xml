@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- This is a Manifest file for the eTHEKE library -->
+<bookdata>
+	<head>
+		<meta name="uuid" content="ea7348e6-a4e4-470e-b75c-2fcae3653819"/>
+		<meta name="lang" content="en"/>
+		<meta name="title" content="Menaion: Appendices"/>
+		<meta name="latin" content="MenaionLambertsenAppendices"/>
+		<meta name="publisher" content="Tr. by Isaac (Joseph) Lambertsen; published by St John of Kronstadt Press"/>
+		<meta name="year" content="1998"/>
+	</head>
+	<manifest>
+		<chapter file="01-paraclesis" name="Canon of Supplication to the All-Holy Theotokos (Paraclesis)"/>
+		<chapter file="02-resurrectional" name="The Resurrectional Theotokia, in the Eight Tones"/>
+		<chapter file="03-doxasticon" name="Theotokia Following the Doxasticon, in the Eight Tones"/>
+		<chapter file="04-dismissal" name="Daily Dismissal Theotokia"/>
+	</manifest>
+</bookdata>

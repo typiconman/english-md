@@ -1,0 +1,62 @@
+# python scripts/extract_text.py draft MenaionLambertsenAppendices --out /tmp/draft
+# (the chapters are proofread by hand from here on; compare rather than overwrite)
+offset = -269
+
+[page_top]
+2 = 300
+3 = 210
+4 = 330
+7 = 440
+12 = 320
+
+[[chapter]]
+file = "01-paraclesis"
+name = "Canon of Supplication to the All-Holy Theotokos (Paraclesis)"
+pages = "2-3"
+head = ["# Canon of Supplication to the All-Holy Theotokos", "**Known as the Paraclysis Canon**"]
+replace = [
+  ["VII[~—", "VIII—"],
+  ["*Glory…:* thou who gavest birth unto the Benefactor", "*Glory…:* O thou who gavest birth unto the Benefactor"],
+  ["© Maiden", "O Maiden"],
+  ["[lie now", "I lie now"],
+  ["Judza", "Judæa"],
+]
+
+[[chapter]]
+file = "02-resurrectional"
+name = "The Resurrectional Theotokia, in the Eight Tones"
+pages = "4-6"
+head = ["# The Common Theotokia", "**The Resurrectional Theotokia, in the Eight Tones**"]
+replace = [
+  ["butas", "but as"],
+  ["oursouls", "our souls"],
+  ["ofa man, Oall", "of a man, O all"],
+  ["theentreaty", "the entreaty"],
+  ["to be the Theotokos be saved,", "to be the Theotokos be saved."],
+]
+
+[[chapter]]
+file = "03-doxasticon"
+name = "Theotokia Following the Doxasticon, in the Eight Tones"
+pages = "7-11"
+head = ["# Theotokia in the Eight Tones", "**Chanted When There is a Doxasticon for the Saint in the Menaion: Now and Ever…: These Theotokia, According to the Tone of the Doxasticon**"]
+replace = [
+  ["ourhopeisin", "our hope is in"],
+  ["onewho", "one who"],
+  ["© holy", "O holy"],
+  ["Re_joice", "Rejoice"],
+  ["and bush unconsumed,\n", "and bush unconsumed.\n"],
+]
+
+[[chapter]]
+file = "04-dismissal"
+name = "Daily Dismissal Theotokia"
+pages = "12-18"
+head = ["# Dismissal Theotokia, Chanted Throughout the Year after the Troparia of the Saints"]
+replace = [
+  ["cannotsee", "cannot see"],
+  ["Iam", "I am"],
+  ["and’aid", "and aid"],
+  ["AT VEsPerRs, AT “Gop Is THE LoRD…” AT MATINS,\n\nAND AGAIN", "*At Vespers, at “God is the Lord…” at Matins, and again"],
+  ["AT THE CONCLUSION OF MATINS", "at the conclusion of Matins*"],
+]

@@ -13,6 +13,7 @@ scripts/
   cumd_web.py        Markdown → HTML: the cumd rules + page links, notes, images
   library.toml       catalog: every book, front-page sections, scans and links
   prepare_pdf.py     linearize the PDF scans (fast web view)
+  extract_text.py    OCR a scan and draft its Markdown chapters
   i18n.py            interface strings
   templates/         Jinja2 page templates
   static/            CSS and JavaScript (copied to assets/)
@@ -117,6 +118,23 @@ Where to get text, from least to most work:
   `<id>_hocr.html`), and `<id>_page_numbers.json` maps printed page numbers to scan pages,
   which gives the `offset`. These books are under copyright, so check permission before
   publishing their text here.
+
+### Drafting chapters from a scan
+
+For a scan with no usable text layer (or a poor one), `extract_text.py` runs Tesseract and
+turns the result into chapters with page tags, headings and italic rubrics. It needs
+`pdftoppm` (poppler-utils) and `tesseract`.
+
+```bash
+python3 scripts/extract_text.py ocr   BOOK --pdf scan.pdf --pages 2-18   # → BOOK/ocr/pNNN.tsv
+python3 scripts/extract_text.py draft BOOK                               # → BOOK/chapters/*.md
+```
+
+Page ranges, chapter names, the page offset and corrections go in `BOOK/ocr/extract.toml`
+(see the top of the script, and `MenaionLambertsenAppendices/ocr/extract.toml` for an
+example). `draft` never overwrites a chapter without `--force`; use `--out DIR` to draft
+again elsewhere and compare. Running heads and footers are cut off by height, so check
+`top` and `bottom` for each new book. Proofread the result.
 
 ## Adding a book
 
