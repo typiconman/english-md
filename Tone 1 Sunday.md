@@ -280,7 +280,7 @@ O Father, the immutable Son, Who as God was begotten of Thee, without corruption
 
 Lord, have mercy! *Thrice*
 
-# Sessional Hymn
+### Sessional Hymn
 
 *Tone I: Spec. Mel.: “Thy tomb, O Savior…”—*
 
@@ -368,6 +368,8 @@ O all-holy and consubstantial Trinity, Thou Savior of creation, material and noe
 
 *Then, the hymn of Gregory the Sinaite, which is chanted every Sunday after the canon—*
 
+### Hymn of Gregory the Sinaite
+
 It is truly meet to glorify Thee, the Word of God, before Whom the cherubim tremble and quake, and Whom the hosts of heaven glorify. And with fear we glorify Christ, the Bestower of life, Who rose from the tomb on the third day.
 
 With divine songs let us all in godly manner hymn the Father, the Son and the Spirit divine, the Might in three Hypostases, the one Sovereignty and Dominion,
@@ -432,9 +434,11 @@ Taking me in Thy right hand, O Word, preserve and protect me, that the fire of s
 
 *Now & ever…:* The foregoing is repeated.
 
-those who said to me: Let us enter into the courts of the Lord. There is great fear in the house of David, for
+### Antiphon III
 
-there, when the thrones are set up, all the tribes and nations of the earth will be judged.
+My spirit was glad and my heart rejoiceth for those who said to me: Let us enter into the courts of the Lord. 
+
+There is great fear in the house of David, for there, when the thrones are set up, all the tribes and nations of the earth will be judged.
 
 *Glory…:* It is meet and fitting to offer honor and worship, glory and power unto the Holy Spirit, as to the Father and the Son, for the Trinity is a unity in nature, but not in Persons.
 
@@ -444,22 +448,26 @@ there, when the thrones are set up, all the tribes and nations of the earth will
 
 *Tone I—* Now will I arise, saith the Lord; I will establish them in salvation, I will be manifest therein.
 
-Stichos: The words of the Lord are pure words.
+*Stichos:* The words of the Lord are pure words.
 
 *Let every breath praise the Lord. The appointed Resurrectional Gospel. Then, this resurrectional hymn, in Tone VI—*
 
-Having beheld the resurrection of Christ, let us worship the holy Lord Jesus, the only Sinless One. We worship Thy Cross, O Christ, and Thy holy resurrection we hymn and glorify. For Thou art our God, and we know none other beside Thee, we call upon Thy name. O come, all ye faithful, let us worship Christ’s holy resurrection, for behold, through the Cross joy hath come to all the world. Ever blessing the Lord, we hymn His resurrection; for, having endured crucifixion, He hath destroyed death by death. Psalm 50: “Have mercy on me, O God…”
+Having beheld the resurrection of Christ, let us worship the holy Lord Jesus, the only Sinless One. We worship Thy Cross, O Christ, and Thy holy resurrection we hymn and glorify. For Thou art our God, and we know none other beside Thee, we call upon Thy name. O come, all ye faithful, let us worship Christ’s holy resurrection, for behold, through the Cross joy hath come to all the world. Ever blessing the Lord, we hymn His resurrection; for, having endured crucifixion, He hath destroyed death by death. 
+
+*Psalm 50: “Have mercy on me, O God…”*
 
 *Glory…:* Through the prayers of the apostles, O Merciful One, blot out the multitude of our transgressions.
 
 *Now & ever…:* Through the prayers of the Theotokos, O Merciful One, blot out the multitude of our transgressions. 
 
 *Then, in Tone VI:*
-Have mercy on me, O God, according to Thy great mercy; and according to the multitude of Thy compassions, blot out my transgression. *Then, this sticheron:*
+Have mercy on me, O God, according to Thy great mercy; and according to the multitude of Thy compassions, blot out my transgression. 
 
-Jesus having risen from the grave, as He foretold, hath given us life eternal, and great mercy.
+*Then, this sticheron:*
 
-“Through the mercy and compassions and love for mankind…” 
+Jesus having risen from the grave, as He foretold, hath given us life eternal, * and great mercy.
+
+*Then the Prayer: “Save O God, Thy people…”, followed by the exclamation: “Through the mercy and compassions and love for mankind…”*
 
 *The Canons, in Tone I: of the Resurrection, with 4 troparia; that of the Cross & the Resurrection, with 3 troparia; that of the Theotokos, with 3 troparia; and that from the Menaion, with 4 troparia. If a saint with 6 troparia is being celebrated, then the Canon of the Cross & Resurrection hath 2 troparia, as doth that of the Theotokos.*
 
