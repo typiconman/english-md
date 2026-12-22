@@ -444,7 +444,7 @@ There is great fear in the house of David, for there, when the thrones are set u
 
 *Now & ever…:* The foregoing is repeated. 
 
-# Prokimenon
+### Matins Prokimenon
 
 *Tone I—* Now will I arise, saith the Lord; I will establish them in salvation, I will be manifest therein.
 
@@ -477,17 +477,19 @@ Jesus having risen from the grave, as He foretold, hath given us life eternal, *
 
 *Irmos:* Thy victorious right arm hath in godly manner been glorified in strength; for as almighty, O Immortal One, it smote the adversary, fashioning anew the path of the deep for the Israelites.
 
-*Stichos:* Glory to Thy holy resurrection, O Lord!
+*Refrain:* Glory to Thy holy resurrection, O Lord!
 
 O Thou Who in the beginning didst divinely fashion me out of dust with Thine all-pure hands, Thou didst stretch out Thine arms upon the Cross, calling forth from the earth my corrupt body, which Thou hadst received from the Virgin.
 
-Thou didst assume mortality for my sake and didst surrender Thy soul unto death, O Thou Who by Thy divine breath didst instil] my soul within me; and having loosed the everlasting bonds, thou didst glorify it with incorruption, raising it up with Thee.
+Thou didst assume mortality for my sake and didst surrender Thy soul unto death, O Thou Who by Thy divine breath didst instill my soul within me; and having loosed the everlasting bonds, thou didst glorify it with incorruption, raising it up with Thee.
 
 *Theotokion:* Rejoice, O well-spring of grace! Rejoice, O ladder and door of heaven! Rejoice, O lampstand and golden jar, thou unquarried mountain, who for the world gavest birth unto Christ, the Bestower of life!
 
 #### Canon of the Cross & the Resurrection
 
 *Irmos:* Christ is born…
+
+*Refrain:* Glory to Thy precious Cross and resurrection, O Lord.
 
 Christ deifieth me, assuming my flesh; Christ exalteth me, humbling Himself; Christ, the Bestower of life, maketh me dispassionate, suffering in His fleshly nature. Wherefore, I chant a hymn of thanksgiving, for He hath been glorified!
 
@@ -496,6 +498,8 @@ Crucified, Christ lifteth me up; put to death, Christ raiseth me up with Himself
 #### Canon of the Theotokos
 
 *Irmos:* Thy victorious right arm… (See above, first canon)
+
+*Refrain:* Most holy Theotokos, save us!
 
 What fitting hymnody can our weakness offer thee, who alone art full of grace, to whom Gabriel hath mystically taught us to chant: “Rejoice, O Virgin Theotokos, Mother unwedded!”?
 
