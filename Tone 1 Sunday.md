@@ -100,9 +100,12 @@ Let us hymn the Virgin Mary, the glory of the whole world, who sprang forth from
 
 *Entrance. “O gladsome Light…” And after the Entrance, the appointed server, having made the usual bow to the superior, chanteth the daily prokimenon, in Tone VI—*
 
-The Lord is King, He is clothed with majesty. 
+The Lord is King, He is clothed with majesty.
+
 Stichos: The Lord is clothed with strength and He hath girt Himself.
+
 Stichos: For He hath established the world which shall not be shaken.
+
 Stichos: Holiness becometh Thy house, O Lord, unto length of days.
 
 *Then the usual litany. “Vouchsafe, O Lord…” The litany: “Let us complete our evening prayer…”, and the rest. And after the exclamation, we chant the sticheron idiomelon of the feast of the church, and performing Litia in the narthex, we chant the stichera of Paul of Amorium, or whatever the superior desireth. And after the usual prayers, we enter the church proper, chanting the Aposticha stichera, in Tone I—*
@@ -121,9 +124,7 @@ As King of heaven and earth, O Unapproachable One, Thou wast of Thine own will c
 
 The myrrh-bearing women arrived at Thy tomb with haste and lamentation, bearing myrrh; and failing to find Thine all-pure body, yet learning from the angel of the new and all-glorious wonder, they said to the apostles: “The Lord is risen, granting the world great mercy!”
 
-*Glory…, from the Menaion, if there is a doxasticon provided.*
-
-*If not, Glory…, Now & ever…: Theotokion—*
+*Glory…, from the Menaion, if there is a doxasticon provided. If not, Glory…, Now & ever…: Theotokion—*
 
 Behold, the prophecy of Isaiah hath been fulfilled, for a Virgin hath given birth, and after giving birth hath remained a Virgin as before. For God was born; therefore He began nature anew. O Mother of God, disdain not the supplications of thy servants, which are offered unto thee in thy temple; but as thou bearest the Compassionate One in thine arms, have pity on thy servants, and beseech Him that our souls be saved.
 
@@ -175,9 +176,13 @@ Thee, O Mother of God, did the ruler of the world describe beforehand as comely 
 
 Incline thine ear unto me, O good one, behold mine oppression and the increase of my tribulations! For, lifting up the eyes of my soul to thee, O Mistress, and bending my knees as I weep, I now pray, crying: Bring an end to the turmoil of my temptations!
 
-*Glory…:* Knowing thee to be an unassailable rampart, moved to entreaty, I, thy servant, now flee to thee, and I reckon the missiles of the enemy as impotent as the darts of children, O thou who art exceeding rich. Wherefore, rejoicing, Icry: Glory to thy birthgiving, O Mother of God!
+*Glory…:* Knowing thee to be an unassailable rampart, moved to entreaty, I, thy servant, now flee to thee, and I reckon the missiles of the enemy as impotent as the darts of children, O thou who art exceeding rich. Wherefore, rejoicing, I cry: Glory to thy birthgiving, O Mother of God!
 
-*Now & ever…:* The power of the Most High overshadowed thee with the visitation of the divine Spirit, O Virgin, and then, beyond nature, the Lord of all, having endowed flesh and soul with life, united them to Himself, bringing Christ, into the hearts of those who hymn Thee with faith, granting us the peace which passeth understanding. Wherefore, hastening from the night of ignorance to the day by Thy light, we glorify Thee, Who lovest mankind.
+*Now & ever…:* The power of the Most High overshadowed thee with the visitation of the divine Spirit, O Virgin, and then, beyond nature, the Lord of all, having endowed flesh and soul with life, united them to Himself, bringing life therto and remaining in the same nature.
+
+### Ode V
+
+*Irmos:* Shine forth Thy never-waning light, O Christ, into the hearts of those who hymn Thee with faith, granting us the peace which passeth understanding. Wherefore, hastening from the night of ignorance to the day by Thy light, we glorify Thee, Who lovest mankind.
 
 Once, foreseeing thee, O all-hymned one, as a divine, unquarried mountain, Daniel manifestly cried out: From thee let the Stone of divine generation be cut: Christ, the Savior of the world! Honoring Him now, we, the faithful, praise thee, O Bride of God.
 
@@ -193,7 +198,9 @@ I have fallen under many dangers, wretch that I am, and, praying with pain of he
 
 Without departing from His place in the bosom of the Father, the preéternal Son rested in the bosom of His Mother. He, Who with the Father is before the ages, hath in latter times issued forth from the womb of the Virgin, leading all up to life immortal in His ineffable goodness.
 
-Bound through malice by the chains of the enemy, I have been cast down to the bars of hell. Woe is me! Yet, appearing from heaven, O pure divine Maiden, stand thou before me, raising me, thy servant, up by thy supplications, and grant a helping hand to me who hymn thy divine birthgiving. surround me; yet, deflect their stones by thy supplications, as with stones, O Mistress, and keep thy servant unharmed; for thou didst bear in thy womb Christ, the Chief Cornerstone.
+Bound through malice by the chains of the enemy, I have been cast down to the bars of hell. Woe is me! Yet, appearing from heaven, O pure divine Maiden, stand thou before me, raising me, thy servant, up by thy supplications, and grant a helping hand to me who hymn thy divine birthgiving.
+
+*Glory…:* Wretch that I am, I have fallen into the pit of destruction, and many wild beasts surround me; yet, deflect their stones by thy supplications, as with stones, O Mistress, and keep thy servant unharmed; for thou didst bear in thy womb Christ, the Chief Cornerstone.
 
 *Now & ever…:* Of old, the choir of the divine prophets proclaimed the images of thy birthgiving, O Virgin, calling thee the radiant cloud, the lampstand, the jar, the table, the dew of heaven, the bread, the manna and the door, the throne and the palace, the rod and paradise, in that thou gavest birth to Christ. 
 
@@ -207,15 +214,17 @@ Fleeing with love to thy goodness, we all know thee to be the Mother of God, who
 
 *Irmos:* The youths, who once were manifestly shown forth as holy for their piety, passed through the unbearable flame of the furnace as though it were a bridal chamber; and, chanting with one accord, they sang: O God of our fathers, blessed art Thou!
 
-The Preéternal One, passing through thine impassable doors, O Queen ofall, preserved thy signs pure and intact, yea pure even after giving birth. Wherefore, we cry aloud: O God of our fathers, blessed art Thou!
+The Preëternal One, passing through thine impassable doors, O Queen of all, preserved thy signs pure and intact, yea pure even after giving birth. Wherefore, we cry aloud: O God of our fathers, blessed art Thou!
 
-Cast into the furnace, Iam consumed by the sevenfold flames of soul-slaying perils; yet do thou thyself rain down dew upon me by thine entreaties, O good Mistress, that I may cry: Blessed is the God of our fathers!
+Cast into the furnace, I am consumed by the sevenfold flames of soul-slaying perils; yet do thou thyself rain down dew upon me by thine entreaties, O good Mistress, that I may cry: Blessed is the God of our fathers!
 
 *Glory…:* Having grown old through the passions, through unremitting misfortunes and tribulations, and having reached the sunset of my life devoid of the virtues and devoured by slothfulness, I cry to thee, O Mistress: O consolation of mortals, have mercy on me!
 
-*Now & ever…:* Worshipping the Trinity in Unity in Orthodox manner, and proclaiming thee, O pure Virgin Mother, to be the one who gave birth to God in the flesh, in godly manner we mortals chant: O God of our fathers, blessed art Thou! showed forth the image of a supernatural wonder; for the fire consumed not the youths, revealing the seedless, divine nativity of Christ from the Virgin. Wherefore, chanting, let us sing: Let all creation bless the Lord and exalt Him supremely for all ages!
+*Now & ever…:* Worshipping the Trinity in Unity in Orthodox manner, and proclaiming thee, O pure Virgin Mother, to be the one who gave birth to God in the flesh, in godly manner we mortals chant: O God of our fathers, blessed art Thou! 
 
 ### Ode VIII
+
+*Irmos:* Of old, the fiery furnance, moist with dew showed forth the image of a supernatural wonder; for the fire consumed not the youths, revealing the seedless, divine nativity of Christ from the Virgin. Wherefore, chanting, let us sing: Let all creation bless the Lord and exalt Him supremely for all ages!
 
 The all-true word of the priest prefigured thy birthgiving, O Virgin; for thou didst truly give birth to the Word of God, and thy womb, through which God passed, He did not rend apart. Wherefore, rejoicing as is meet, with one accord we hymn thee, the Theotokos, as is due, and exalt thee, the pure one, for all ages.
 
@@ -223,9 +232,9 @@ With divine fire burn up the uncultivated thorns which have grown up in my soul,
 
 *Glory…:* Quickly and painlessly grant me healing amid evils, O Theotokos; for, having fallen into afflictions and perils, wretch that I am, I invoke thy quickness to help, lamenting. Wherefore, O all-pure one, haste thou to rescue me and save me from every torment, that, blessing thee, I may hymn thy birthgiving.
 
-*Now & ever…:* Of old, the rod of Aaron that budded forth prefigured thee, O Virgin; for, budding forth, thou alone gavest birth without man, having now received the Rain of heaven inthy womb. Wherefore, in gladness we hymn
+*Now & ever…:* Of old, the rod of Aaron that budded forth prefigured thee, O Virgin; for, budding forth, thou alone gavest birth without man, having now received the Rain of heaven inthy womb. Wherefore, in gladness we hymn thee, the Theotokos, as is due, and exalt thee supremely for all ages.
 
-#Ode IX
+### Ode IX
 
 *Irmos:* Ineffable is the mystery of the Virgin! For she hath been shown forth as heaven, the throne of the cherubim, and the light-bearing bridal chamber of Christ God Almighty. Her do we piously magnify as the Theotokos.
 
@@ -235,7 +244,9 @@ Seeing thee alone as higher than the heavens, the radiance of God, the throne of
 
 *Glory…:* Round about me are many afflictions; and evil misfortunes, sickness and grievous sins, now assailing me, have cast me into the pit. Wherefore, in the bitterness of my soul, I pray: O all-holy Theotokos, find deliverance for me!
 
-*Now & ever…:* Through the entreaties of the pure divine Maiden, O Christ, bring peace to the world, casting the power of the enemy down beneath the feet of the faithful and, establishing unutterable tranquility thereby, preserve it forever. Then, “It is truly meet…”, and the rest as usual. Dismissal. — 
+*Now & ever…:* Through the entreaties of the pure divine Maiden, O Christ, bring peace to the world, casting the power of the enemy down beneath the feet of the faithful and, establishing unutterable tranquility thereby, preserve it forever. 
+
+*Then, “It is truly meet…”, and the rest as usual. Dismissal. —*
 
 # Sunday Morning, at Nocturns
 
@@ -249,7 +260,9 @@ Seeing thee alone as higher than the heavens, the radiance of God, the throne of
 
 Never silent, the seraphim glorify the one Cause in three Hypostases—unoriginate, eternal, all-creating, unapproachable — Whom every tongue faithfully honoreth with hymns.
 
-That Thou mightest reveal to men Thy single, thrice-effulgent divinity to men, creating man of old Thou didst form him according to Thine image, bestowing upon him mind, word and spirit, in that Thou lovest mankind. <<9>>descending, let us confuse their tongues.
+That Thou mightest reveal to men Thy single, thrice-effulgent divinity to men, creating man of old Thou didst form him according to Thine image, bestowing upon him mind, word and spirit, in that Thou lovest mankind. 
+
+*Glory…:* Showing forth from on high one dominion in three divine hypostases, O Father, Thou didst say to Thy Son, Who is equal to Thee in activity, and to the Spirit: Come ye and, descending, let us confuse their tongues.
 
 *Now & ever…:* The Father is the unbegotten Mind Who in times past was spoken of by the all-wise ones in images; the Word is equally without beginning and consubstantial; and the Holy Spirit is He Who wrought the incarnation of the Word within the Virgin.
 
@@ -268,13 +281,14 @@ O Father, the immutable Son, Who as God was begotten of Thee, without corruption
 Lord, have mercy! *Thrice*
 
 # Sessional Hymn
+
 *Tone I: Spec. Mel.: “Thy tomb, O Savior…”—*
 
 Let us all worship the Father and the Son, and the upright Spirit Who is equal to them. Glory to the uncreated Trinity, the all-divine Power, Whom the ranks of the incorporeal beings glorify! This day let us who are born on earth praise Him faithfully with fear.
 
 *Glory…, Now & ever…: Theotokion—*
 
-dwelling-place of God.
+To the path of repentance guide us who ever stray into the trackless wastes of evil and anger the all-good Lord, O blessed Mary who knewest not wedlock, thou refuge of despairing men and dwelling-place of God.
 
 ### Ode IV
 
@@ -296,7 +310,9 @@ O Trinity Who hast sole dominion, Who wast well pleased that the pristine array 
 
 Now nature which, in Thy goodness Thou didst bring into existence, hymneth Thee, the only three-Sunned Godhead, asking deliverance from transgressions and perils, from misfortunes and tribulations.
 
-*Glory…:* With faith we glorify the Father, the Son and the Holy Spirit, the one Essence Whom, ineffable and not easily described, we have come to know as our Initiator in the mystery of the one, three-Sunned Godhead, O all-pure one.
+*Glory…:* With faith we glorify the Father, the Son and the Holy Spirit, the one Essence and Godhead, indivisibly separate, the one God of creation visible and invisible.
+
+*Now & ever…* All the sayings of the prophets described beforehand thine Offspring, Whom, ineffable and not easily described, we have come to know as our Initiator in the mystery of the one, three-Sunned Godhead, O all-pure one.
 
 ### Ode VI
 
@@ -306,7 +322,13 @@ Being equal in power and identical in will, O transcendent Trinity, Thou art a s
 
 *Glory…:* By thy will, in that Thou art good, Thou didst form all the ages out of nothing, O unapproachable Trinity, and Thou didst likewise create man. Deliver me now from every evil circumstance.
 
-*Now & ever…:* Thou wast the dwelling-place of the never-setting Sun Who omnipotently created the great luminaries and set them in their ranks, O all-pure Virgin Bride of God; deliver me now from the darkness of the passions. Lord, have mercy! Thrice Sessional hymn, in Tone I: Spec. Mel.: “Thy tomb, O Savior…”"—
+*Now & ever…:* Thou wast the dwelling-place of the never-setting Sun Who omnipotently created the great luminaries and set them in their ranks, O all-pure Virgin Bride of God; deliver me now from the darkness of the passions. 
+
+Lord, have mercy! *Thrice*
+
+### Sessional Hymn
+
+*Spec. Mel.: “Thy tomb, O Savior…”"—*
 
 O ye mortals, with fear let us worship the Holy Trinity, the indivisible Essence, Who is distinct in three Persons without being separated, and abideth indivisibly in the essence of the Godhead; and let us glorify the all-good God as Creator and Master.
 
@@ -316,7 +338,9 @@ Guide aright my wretched soul, O pure one, and have pity on it which, for the mu
 
 ### Ode VII
 
-*Irmos:* O Theotokos, we, the faithful, perceive thee to be a noetic furnace; for, as the supremely Exalted One saved the three youths, in thy that Thou art compassionate, with Thy Father and Spirit accomplish the deifying indwelling which is in Thee; and show me forth as repugnant to the demons and the passions. Twice
+*Irmos:* O Theotokos, we, the faithful, perceive thee to be a noetic furnace; for, as the supremely Exalted One saved the three youths, in thy womb the praised and most glorious God of our fathers wholly renewed the world.
+
+O Word of God, consubstantial Effulgence of the omnipotent God: As Thou has promised, in that Thou art compassionate, with Thy Father and Spirit accomplish the deifying indwelling which is in Thee; and show me forth as repugnant to the demons and the passions. Twice
 
 *Glory…:* That Thou mightest show us the depth of Thy compassion, O Master, Thou didst send Thy Son unto our lowliness, and didst restore it to its pristine splendor. And now bring me understanding through the divine Spirit.
 
@@ -326,7 +350,7 @@ Guide aright my wretched soul, O pure one, and have pity on it which, for the mu
 
 *Irmos:* Shining in the furnace more brightly than gold in a crucible in the beauty of their piety, the children of Israel said: Bless the Lord, all ye works of the Lord! Hymn and exalt Him supremely for all ages!
 
-With a deifying gesture, O Lord of all, Almighty One in three Hypostases, Thou didst stretch out the heavens like a skin; and Thou didst suspend the mass of the earth with Thine omnipotent hand. Wherefore, strengthen Thy servants with faith and Thy love, O Thou Who lovest mankind, that with longing we may glorify Thee forever. Twice
+With a deifying gesture, O Lord of all, Almighty One in three Hypostases, Thou didst stretch out the heavens like a skin; and Thou didst suspend the mass of the earth with Thine omnipotent hand. Wherefore, strengthen Thy servants with faith and Thy love, O Thou Who lovest mankind, that with longing we may glorify Thee forever. *Twice*
 
 *Glory…:* O three-Sunned light of Persons, Who art one in essence, with divine light illumine those who hymn thee, that they may ever gaze upon Thy light-creating rays. Thereby am I filled with Thy sweet, light-giving and all-rich glory, and with faith exalt Thee supremely forever.
 
@@ -334,15 +358,31 @@ With a deifying gesture, O Lord of all, Almighty One in three Hypostases, Thou d
 
 ### Ode IX
 
-*Irmos:* The bush which burnt with fire yet was not consumed showed forth an image of thy pure birthgiving. And we pray now that the furnace of temptations which rageth against us <<11>>Thy servants from the attack and oppression of the enemy, and continually preserve Thy flock unharmed. Twice
+*Irmos:* The bush which burnt with fire yet was not consumed showed forth an image of thy pure birthgiving. And we pray now that the furnace of temptations which rageth against us may be extinguished, that we may magnify thee unceasingly, O Theotokos.
+
+O all-holy and consubstantial Trinity, Thou Savior of creation, material and noetic, save Thy servants from the attack and oppression of the enemy, and continually preserve Thy flock unharmed. *Twice*
 
 *Glory…:* That Thou mightest show forth the incalculable depths of Thy wonted goodness, Thou didst make us promises of salvation. - O three-Sunned and omnipotent God Who hast sole dominion, vouchsafe that Thy servants may do them.
 
-*Now & ever…:* Look down upon our entreaties, O Thou one God Who in truth art believed to be in three divine Hypostases, and grant consolation to Thy servants, through the supplications of the all-pure and all-hymned Mother of God. Then, the hymn of Gregory the Sinaite, which is chanted every Sunday after the canon—
+*Now & ever…:* Look down upon our entreaties, O Thou one God Who in truth art believed to be in three divine Hypostases, and grant consolation to Thy servants, through the supplications of the all-pure and all-hymned Mother of God. 
+
+*Then, the hymn of Gregory the Sinaite, which is chanted every Sunday after the canon—*
 
 It is truly meet to glorify Thee, the Word of God, before Whom the cherubim tremble and quake, and Whom the hosts of heaven glorify. And with fear we glorify Christ, the Bestower of life, Who rose from the tomb on the third day.
 
-*The rest of Nocturns, and the dismissal.
+With divine songs let us all in godly manner hymn the Father, the Son and the Spirit divine, the Might in three Hypostases, the one Sovereignty and Dominion,
+
+Whom all mortals hymn and the hosts of heaven glorify, the essential Unity in three Hypostases, Who is worshipped with faith by all.
+
+We magnify Thee, the Godhead, the Lord of the cherubim, the incomparable divine Origin of the seraphim, the indivisible Trinity in Unity.
+
+I worship God: the unoriginate Father, the Son Who is equally without beginning, and the Spirit. With hymns let us honor the one indivisible and unified Essence, the threefold Unity.
+
+Shine forth Thy dazzling lightning flashes upon me, O my God in three Hypostases, Creator of all, and show me to be a splendid, luminous and immutable habitation of Thine unapproachable glory.
+
+With fear let us glorify Christ the Bestower of life, Who ineffably became incarnate of the Virgin, for the cherubim tremble and quake before Him, and the angelic armies glorify Him.
+
+*The rest of Nocturns, and the dismissal.*
 
 # Sunday Morning, at Matins
 
