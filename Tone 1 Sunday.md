@@ -250,9 +250,9 @@ Seeing thee alone as higher than the heavens, the radiance of God, the throne of
 
 # Sunday Morning, at Nocturns
 
-### Ode I
-
 *The priest saith: “Blessed is our God…”, and we say: Amen. Glory to Thee, our God, glory to Thee. O heavenly King… Trisagion through Our Father… Priest: For Thine is the kingdom… And we say: Amen. Lord, have mercy (12 times), Glory…, Now & ever…, O come, let us worship (thrice). Psalm 50 (Have mercy on me, O God…) And then, the Canon to the Holy & Life-creating Trinity, the acrostic whereof is “I hymn Thee, the one three-Sunned Essence”, the composition of Metrophanes of Smyrna, in Tone I—*
+
+### Ode I
 
 *Irmos:* Thy victorious right arm hath in godly manner been glorified in strength; for as almighty, O Immortal One, it smote the adversary, fashioning anew the path of the deep for the Israelites.
 
@@ -507,7 +507,7 @@ With a most pure heart, O ye faithful, let us spiritually cry out to the Ever-vi
 
 Immeasurable is the depth of thine incomprehensible birthgiving, O most pure one; wherefore, with undoubting faith we make offering unto thee in purity, saying: Rejoice, O Virgin Theotokos, Mother unwedded!
 
-*Then, the canon from the Menaion, and the katavasia as prescribed by the Typicon.
+*Then, the canon from the Menaion, and the katavasia as prescribed by the Typicon.*
 
 ### Ode III
 
@@ -519,7 +519,7 @@ As God, O Good One, Thou hast taken pity on me who have fallen; and it being Thy
 
 As enhypostatic Life, O Christ, clothing Thyself in me who have become corrupt, in that Thou art the God of loving-kindness, and descending to my mortal dust, O Master, Thou didst destroy the dominion of death; and having risen after three days of death, Thou hast clothed me in incorruption.
 
-Theotokion: Conceiving God in thy womb through the all-holy Spirit, O Virgin, thou didst remain unconsumed; for the bush which burned without being consumed clearly, to Moses the Law-giver, proclaimed thee before [missing]
+*Theotokion:* Conceiving God in thy womb through the all-holy Spirit, O Virgin, thou didst remain unconsumed; for the bush which burned without being consumed clearly, to Moses the Law-giver, proclaimed thee before [missing]
 
 #### Canon of the Cross and Resurrection
 
@@ -527,7 +527,7 @@ To Christ God, Who took the lost sheep upon His shoulder and by the Tree erased 
 
 O ye faithful, in truth and a godly spirit let us serve Him Who led Christ, the great Shepherd, out of hell and doth manifestly shepherd the nations through the apostles, His hierarchy.
 
-Theotokion: Unto Him Who is God over all, the Son Who without seed willingly became incarnate of the Virgin, and by His divine power preserved her who gave Him birth as a pure virgin even after birthgiving, let us cry: Holy art Thou, O Lord!
+*Theotokion:* Unto Him Who is God over all, the Son Who without seed willingly became incarnate of the Virgin, and by His divine power preserved her who gave Him birth as a pure virgin even after birthgiving, let us cry: Holy art Thou, O Lord!
 
 #### Canon of the Theotokos
 
@@ -549,7 +549,7 @@ Who is this Savior Who issueth forth from Edom, wearing a crown of thorns, His r
 
 Behold, ye disobedient people, and be ashamed! For He Whom ye madly asked Pilate to lift up on the Cross as a malefactor hath destroyed the power of death and risen as God from the tomb! eat which thou hast put forth, but the delight of everlasting Life, for the salvation of us who hymn thee.
 
-Canon of the Cross & the Resurrection
+#### Canon of the Cross & the Resurrection
 
 *Irmos:* A Rod from the root of Jesse…
 
@@ -557,9 +557,9 @@ Who is this Beautiful One from Edom, Whose robe is dyed red by the grapes of Boz
 
 Showing Himself to be the High Priest of the good things to come, Christ destroyed our sins; and indicating the strange way by His own blood, as our forerunner He hath entered the higher and more perfect tabernacle, the Holy of holies.
 
-Theotokion: O most hymned one, of Him Who for our sake revealed Himself as the new Adam thou didst request the ancient debt of Eve; for uniting noetic and animate flesh to Himself by His pure conception, from thee did Christ issue forth, the one Lord in two natures.
+*Theotokion:* O most hymned one, of Him Who for our sake revealed Himself as the new Adam thou didst request the ancient debt of Eve; for uniting noetic and animate flesh to Himself by His pure conception, from thee did Christ issue forth, the one Lord in two natures.
 
-Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* Gazing with the eyes of foresight… (See above, first canon)
 
@@ -571,15 +571,15 @@ O most hymned Theotokos, thou Holy of holies, expectation of the nations and sal
 
 ### Ode V
 
-Canon of the Resurrection
+#### Canon of the Resurrection
 
 *Irmos:* O Christ Who hast enlightened the ends of the world with the radiance of Thy coming and illumined them by Thy Cross: With the light of Thy divine knowledge enlighten the hearts of those who hymn Thee in Orthodox but the dead buried in hades did He deliver, like sheep, from the dominion of death.
 
 Having announced peace by Thy Cross and proclaimed remission to those held captive, O my Savior, Thou didst put to shame him who hath dominion, as though he were naked, by Thy divine resurrection Showing him to be impoverished.
 
-Theotokion: Disdain not the requests of those who petition thee with faith, O most hymned and all-pure one, but accept and convey them to thy Son, the one God and Benefactor; for thee have we acquired as our intercessor.
+*Theotokion:* Disdain not the requests of those who petition thee with faith, O most hymned and all-pure one, but accept and convey them to thy Son, the one God and Benefactor; for thee have we acquired as our intercessor.
 
-Canon of the Cross & Resurrection
+#### Canon of the Cross & Resurrection
 
 *Irmos:* As God of peace…
 
@@ -587,9 +587,9 @@ O the richness, O the depth of the wisdom of God! Laying hold of the wise, the L
 
 Christ God, He Who Is, uniteth Himself to the flesh for our sake, and is crucified and dieth; He is buried, and riseth again, and with His flesh He ascendeth unto the Father in splendor. And therewith He shall come and save those who worship Him in piety.
 
-Theotokion: O pure virgin, Holy of holies, thou gavest birth to the Holy One of the saints, Christ the Deliverer Who sanctifieth all; wherefore, we proclaim thee, the Queen and Mistress of all, as the Mother of the Author of creation.
+*Theotokion:* O pure virgin, Holy of holies, thou gavest birth to the Holy One of the saints, Christ the Deliverer Who sanctifieth all; wherefore, we proclaim thee, the Queen and Mistress of all, as the Mother of the Author of creation.
 
-Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* O Christ Who hast enlightened the ends of the world… (See above, first canon)
 
@@ -599,6 +599,8 @@ Let all the tongues and thoughts of men be moved to the praise of thee who art t
 
 The hymns and laudation of the most wise, which are offered unto the Virgin Mother of God, are glorious; for she became the temple of
 
+### Ode VI
+
 *Irmos:* The uttermost abyss hath engulfed us, and there is none to deliver us. We are accounted as lambs for the slaughter. Save Thy people, O our God, for Thou art the strength and correction of the weak!
 
 We were grievously wounded by the offense of the first-created man, O Lord, but we have been healed by the wounds wherewith Thou wast wounded for us, O Christ; for Thou art the strength and correction of the weak.
@@ -607,7 +609,7 @@ Thou hast led us up out of hades, O Lord, having slain the all-devouring monster
 
 Theotokion: The ancestors of our race rejoice in thee, O all-pure virgin, receiving through thee the Eden which they lost through transgression; for thou wast pure before giving birth and art so after birthgiving.
 
-Canon of the Cross & Resurrection
+#### Canon of the Cross & Resurrection
 
 *Irmos:* The sea monster spewed forth…
 
@@ -615,9 +617,9 @@ Christ God, the dispassionate and immaterial Mind, doth associate Himself with t
 
 Tripping, Adam fell and was broken, deceived of old by the hope of deification; yet he ariseth, deified through union with the Word, and through His suffering receiveth dispassion, and is glorified as a son, sitting upon the throne with the Father and the Spirit.
 
-Theotokion: Without leaving the bosom of the unoriginate Father, He Who before was begotten without mother and becameth incarnate without father, Who as God reigneth in righteousness, made His abode in the bosom of the pure Maiden. His descent without lineage is awesome and ineffable.
+*Theotokion:* Without leaving the bosom of the unoriginate Father, He Who before was begotten without mother and becameth incarnate without father, Who as God reigneth in righteousness, made His abode in the bosom of the pure Maiden. His descent without lineage is awesome and ineffable.
 
-Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* The uttermost abyss hath engulfed us… (See above, first canon)
 
@@ -636,7 +638,7 @@ Let us hymn as God the Almighty Who rose on the third day, Who broke down the ga
 
 ### Ode VII
 
-* Canon of the Resurrection
+#### Canon of the Resurrection
 
 *Irmos:* O Theotokos, we, the faithful, perceive thee to be a noetic furnace; for, as the supremely Exalted One saved the three youths, in thy womb the praised and most glorious God of our fathers wholly renewed the world.
 
@@ -644,7 +646,7 @@ The earth was afraid, the sun hid itself, the light grew dim, the divine veil of
 
 Wounded among mortals of Thine own will for our sake, as though helpless, O supremely Exalted One, Thou, the praised and all-glorious God of our fathers, didst free all and raise them hi up with Thyself by Thy mighty hand. universal joy, through whom the praised and all-glorious God of our fathers hath shone forth!
 
-Canon of the Cross & Resurrection
+#### Canon of the Cross & Resurrection
 
 *Irmos:* The children raised together in piety…
 
@@ -654,7 +656,7 @@ Let the God-opposing people of Judea lament their audacity in slaying Christ; bu
 
 Lo! the radiant angel cried out to the myrrhbearing women: “Come and see the signs of the resurrection of Christ—the winding-sheet and the tomb—and cry aloud: O God of our fathers, blessed art Thou!”
 
-Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* O Theotokos, we, the faithful, perceive thee… (See above, first canon)
 
@@ -674,7 +676,7 @@ O Word of God, Who by Thy will dost create and refashion all things, transformin
 
 Theotokion: Let us hymn her who without seed supernaturally gave rise to Christ, the Pearl of great price, through the divine Effulgence; and let us say: Bless the Lord, all ye works of the Lord! Hymn and exalt Him supremely for all ages!
 
-Canon of the Cross & Resurrection
+#### Canon of the Cross & Resurrection
 
 *Irmos:* The dew-bearing furnace…
 
@@ -682,9 +684,9 @@ Come, O ye people, let us bow down before the place where the all-pure feet stoo
 
 The all-iniquitous slander of the God-slaying Jews hath been exposed; for He Whom they called a deceiver hath risen as One powerful, mocking the foolish seals. Wherefore, rejoicing, let us chant: Let all creation bless and exalt the Lord supremely for all ages!
 
-Triadicon: Theologizing the glory [of God] in three holy Persons and one Dominion, as servants the all-pure seraphim glorify the God-head of three Hypostases. And with them we piously chant: Let all creation bless and exalt the Lord supremely for all ages!
+*Triadicon:* Theologizing the glory [of God] in three holy Persons and one Dominion, as servants the all-pure seraphim glorify the God-head of three Hypostases. And with them we piously chant: Let all creation bless and exalt the Lord supremely for all ages!
 
-Canon of the Theotokos
+#### Canon of the Theotokos
 
 *Irmos:* Shining in the furnace… (See above, first canon)
 
@@ -694,15 +696,17 @@ Rejoice, O glorious throne of God! Rejoice, bulwark of the faithful, through who
 
 O most hymned Virgin who for us gavest birth to the Lord, the Author of our salvation, pray for all who earnestly cry out: Hymn the Lord, all ye works of the Lord, and exalt Him supremely for all ages!
 
+### Ode IX
+
 *Irmos:* The bush which burnt with fire yet was not consumed showed forth an image of thy pure birthgiving. And we pray now that the furnace of temptations which rageth against us may be extinguished, that we may magnify thee unceasingly, O Theotokos.
 
 How have the iniquitous and disobedient people, plotting evils, justified a proud and ungodly man, yet condemned to the Tree the Righteous One, the Lord of glory, Whom we magnify as is meet?
 
 O Savior, Thou unblemished Lamb Who takest away the sins of the world: Thee Who hast risen on the third day do we glorify with the Father and Thy divine Spirit; and, theologizing, we magnify the Lord of glory.
 
-Theotokion: Save Thy people, whom Thou hast acquired by Thy precious blood, O Lord, granting peace to Thy churches through the supplications of the Theotokos, O Thou Who lovest mankind.
+*Theotokion:* Save Thy people, whom Thou hast acquired by Thy precious blood, O Lord, granting peace to Thy churches through the supplications of the Theotokos, O Thou Who lovest mankind.
 
-Canon of the Cross & Resurrection
+#### Canon of the Cross & Resurrection
 
 *Irmos:* A strange and most glorious mystery…
 
@@ -724,21 +728,23 @@ Every rule of praise is overturned by the magnitude of thy glory, O all-pure one
 
 We hymn Thy saving Passion, O Christ, and glorify Thy resurrection.
 
-*Stichos:*Praise ye God in His saints, praise Him in the firmament of His power.
+*Stichos:* Praise ye God in His saints, praise Him in the firmament of His power.
 
 O Lord Who endured the Cross, abolished death and rose from the dead: Bring peace to our life, as Thou alone art almighty.
 
-*Stichos:*Praise Him for His mighty acts, praise Him according to the multitude of His greatness.
+*Stichos:* Praise Him for His mighty acts, praise Him according to the multitude of His greatness.
 
-O Christ Who by the resurrection madest. hades captive and raised men from the dead, count us worthy to hymn and glorify Thee with a pure heart.
+O Christ Who by the resurrection madest Hades captive and raised men from the dead, count us worthy to hymn and glorify Thee with a pure heart.
 
-*Stichos:*Praise Him with the sound of trumpet, praise Him with psaltery and harp.
+*Stichos:* Praise Him with the sound of trumpet, praise Him with psaltery and harp.
 
 Glorifying Thy divine condescension, we hymn Thee, O Christ. Thou wast born of the Virgin and yet wast not separated from the Father; Thou didst willingly suffer as a man and didst endure the Cross and rise from the tomb, issuing forth therefrom as from a bridal chamber, that Thou mightest save the world. O Lord, glory to be Thee!
 
-*Stichos:*Praise Him with timbre] and dance, praise Him with strings and flute.
+*Stichos:* Praise Him with timbrel and dance, praise Him with strings and flute.
 
-When Thou wast nailed to the Tree of the Cross, the might of the enemy was slain, creation trembled with the fear of Thee, and hades was made captive by Thy might. Thou didst raise the dead from the graves, and didst open paradise to the thief. O Christ our God, glory be to Thee! every breath praise the Lord.
+When Thou wast nailed to the Tree of the Cross, the might of the enemy was slain, creation trembled with the fear of Thee, and hades was made captive by Thy might. Thou didst raise the dead from the graves, and didst open paradise to the thief. O Christ our God, glory be to Thee! 
+
+*Stichos:* Let every breath praise the Lord.
 
 When the honorable women, lamenting, arrived with haste at Thy grave and found the tomb open; and, learning of the new and all-glorious wonder from the angel, they announced to the apostles that the Lord had risen, granting the world great mercy.
 
@@ -746,21 +752,21 @@ When the honorable women, lamenting, arrived with haste at Thy grave and found t
 
 We bow down before the divine wounds of Thy sufferings, O Christ God, and to the sacrifice of the Master, which was revealed by God in Sion in the fullness of time; for the Sun of righteousness hath illumined those who sleep in darkness, guiding them to never-waning splendor. Glory be to Thee, O Lord!
 
-*Stichos:* I will confess Thee, O Lord, withmy whole heart, I will tell of all Thy wonders.
+*Stichos:* I will confess Thee, O Lord, with my whole heart, I will tell of all Thy wonders.
 
 Give ear, O tumultuous Jewish race! Where are they who went to Pilate? Let the soldiers who kept watch say where the seals of the tomb are! Where hath the Buried One been laid? Where was He sold Who hath not been sold? How was the treasure stolen? Why slander ye the resurrection of the Savior, O most iniquitous Jews? He hath arisen Who is free among the dead, and granteth the world great mercy!
 
-*Glory…:* The Matins Gospel sticheron.
+*Glory…: The Matins Gospel sticheron.*
 
-*Now & ever…:* Theotokion, in Tone II—
+*Now & ever…: Theotokion, in Tone II—*
 
 All-blessed art thou, O Virgin Theotokos, for by Him Who became incarnate through thee hath hades been made captive, Adam restored, the curse annulled, Eve set free, death slain, and we have been given life. Wherefore, chanting, we cry aloud: Blessed is Christ God Who hath been thus well pleased! Glory be to Thee! 
 
-*Great Doxology, and resurrectional troparion—
+*Great Doxology, and resurrectional troparion—*
 
 Today is salvation come unto the world; let us sing to Him Who arose from the tomb, and is the Author of our life. For having destroyed death by death, He hath given us the victory and great mercy. 
 
-*And the dismissal.
+*And the dismissal.*
 
 # SUNDAY AT LITURGY
 
