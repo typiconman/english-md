@@ -5,7 +5,7 @@
 		<meta name="lang" content="en"/>
 		<meta name="title" content="Priest’s Service Book"/>
 		<meta name="latin" content="RoysterPriestsServiceBook"/>
-		<meta name="publisher" content="Tr. by Archbishop Dimitry (Royster)"/>
+		<meta name="publisher" content="Tr. by Archbishop Dimitry (Royster); you can help us proofread this text by looking at errors.md in the GitHub repository"/>
 	</head>
 	<manifest>
 		<chapter file="00-preface" name="Translator’s Note and Definitions"/>
