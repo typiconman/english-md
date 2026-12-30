@@ -14,6 +14,7 @@ scripts/
   library.toml       catalog: every book, front-page sections, scans and links
   prepare_pdf.py     linearize the PDF scans (fast web view)
   extract_text.py    OCR a scan and draft its Markdown chapters
+  convert_royster.py convert the old web pages of Royster's Priest's Service Book
   i18n.py            interface strings
   templates/         Jinja2 page templates
   static/            CSS and JavaScript (copied to assets/)
@@ -112,7 +113,8 @@ Where to get text, from least to most work:
 * Scans that already have an OCR text layer (Hapgood, Lenten Triodion, the General Menaia,
   Order of Divine Services, Jordanville prayer book, Menaion appendices, Mother Mary's
   Sunday Octoechos): extract it the same way, then proofread.
-* Royster's *Priest's Service Book* is already HTML (`/data/royster/`): convert it.
+* Royster's *Priest's Service Book* was already HTML (`/data/royster/`): converted with
+  `convert_royster.py`.
 * Image-only scans: OCR them, e.g. with `ocrmypdf` or Tesseract.
 * archive.org items: archive.org has usually OCR'd them already (`<id>_djvu.txt`,
   `<id>_hocr.html`), and `<id>_page_numbers.json` maps printed page numbers to scan pages,

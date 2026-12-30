@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<bookdata>
+	<head>
+		<meta name="uuid" content="e700d8ec-1e07-4eb1-9fd3-c2da482f300e"/>
+		<meta name="lang" content="en"/>
+		<meta name="title" content="Complete Octoechos"/>
+		<meta name="latin" content="LambertsenOctoechos"/>
+		<meta name="publisher" content="Tr. from Slavonic by Isaac E. Lambertsen"/>
+		<meta name="year" content="1999"/>
+	</head>
+	<manifest>
+		<chapter file="01" name="LambertsenOctoechos"/>
+	</manifest>
+</bookdata>
