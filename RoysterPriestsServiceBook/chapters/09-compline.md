@@ -49,7 +49,7 @@ Glory to thee, O Christ God, our Hope, glory to thee.
 {{text_align=center}}
 =*The priest gives the dismissal:*=
 
-May Christ our true God, through the intercessions of His all-immaculate Mother, of our venerable and Godbearing Fathers, and of all the Saints, have mercy on us and save us, for He is good and loveth man.
+May Christ our true God, through the intercessions of His all-immaculate Mother, of our venerable and God-bearing Fathers, and of all the Saints, have mercy on us and save us, for He is good and loveth man.
 
 =*At Compline and Midnight Office, after the dismissal, the priest makes a reverence to the brethren, saying:*=
 
@@ -106,19 +106,19 @@ For those who sail upon the sea,
 
 For those who lie in infirmities,
 
-=*Choir:*= Lord, have rnercy.
+=*Choir:*= Lord, have mercy.
 
 Let us also pray for the abundance of the fruits of the earth.
 
-=*Choir:*= Lord, have rnercy.
+=*Choir:*= Lord, have mercy.
 
 For every Orthodox Christian soul.
 
-=*Choir:*= Lord, have rnercy.
+=*Choir:*= Lord, have mercy.
 
 Let us bless pious rulers,
 
-=*Choir:*= Lord, have rnercy.
+=*Choir:*= Lord, have mercy.
 
 Orthodox hierarchs and the founders of this holy church (or abode),
 
@@ -140,7 +140,7 @@ Through the prayers of our holy fathers, Lord Jesus Christ, our God, have mercy 
 
 =*In the holy and great 40-day Fast, instead of the dismissal at Great Compline, this prayer is said by the priest:*=
 
-O Master, great in mercy, Lord Jesus Christ our God, through the intercessions of our all-immaculate Lady the Theotokos and Ever-virgin Mary; through the power of the precious and life-creating Cross; through the protection of the honorable bodiless Powers of heaven; of the honorable, glorious Prophet, Forerunner, and Baptist John; of the holy, glorious and all-laudable Apostles (or of the holy Apostle and Evangelist name, and of the other holy, glorious and all-laudable Apostles); of our Fathers among the Saints, Ecumenical Great Teachers and Hierarchs, Basil the Great, Gregory the Theologian, and John Chrysostom; of our Father among the Saints, Nicholas, Archbishop of Myra in Lycia, the Wonderworker; the Holy Equals of the Apostles, Methodius and Cyril, Teachers of the Slavs; =\[=the holy Orthodox Equal of the Apostles, the Great Prince Vladimir;=\]= of the holy, glorious and right-victorious Martyrs; of the holy great Martyr Barbara; =\[=of our venerable and Godbearing Fathers, Anthony and Theodosius of the Caves;=\]= of our Father among the Saints, the Venerable Herman of Alaska, the Wonderworker, and of Saint (name of the Saint of the temple and of the day), of the holy and righteous Forebears of God, Joachim and Anne; and of all the Saints, make our prayer acceptable, grant us forgiveness of our trespasses, shelter us under the shelter of thy wings, drive away from us every enemy and adversary, give peace to our life, O Lord. Have mercy on us and on thy world and save our souls, for thou art good and lovest man.
+O Master, great in mercy, Lord Jesus Christ our God, through the intercessions of our all-immaculate Lady the Theotokos and Ever-virgin Mary; through the power of the precious and life-creating Cross; through the protection of the honorable bodiless Powers of heaven; of the honorable, glorious Prophet, Forerunner, and Baptist John; of the holy, glorious and all-laudable Apostles (or of the holy Apostle and Evangelist name, and of the other holy, glorious and all-laudable Apostles); of our Fathers among the Saints, Ecumenical Great Teachers and Hierarchs, Basil the Great, Gregory the Theologian, and John Chrysostom; of our Father among the Saints, Nicholas, Archbishop of Myra in Lycia, the Wonderworker; the Holy Equals of the Apostles, Methodius and Cyril, Teachers of the Slavs; =\[=the holy Orthodox Equal of the Apostles, the Great Prince Vladimir;=\]= of the holy, glorious and right-victorious Martyrs; of the holy great Martyr Barbara; =\[=of our venerable and God-bearing Fathers, Anthony and Theodosius of the Caves;=\]= of our Father among the Saints, the Venerable Herman of Alaska, the Wonderworker, and of Saint (name of the Saint of the temple and of the day), of the holy and righteous Forebears of God, Joachim and Anne; and of all the Saints, make our prayer acceptable, grant us forgiveness of our trespasses, shelter us under the shelter of thy wings, drive away from us every enemy and adversary, give peace to our life, O Lord. Have mercy on us and on thy world and save our souls, for thou art good and lovest man.
 
 =*Choir:*= Amen.
 

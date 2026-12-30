@@ -6,7 +6,7 @@
 {{text_align=center}}
 =*Alleluia.*=
 
-Bessed are the blameless in the way, who walk in the law of the Lord.
+Blessed are the blameless in the way, who walk in the law of the Lord.
 
 Blessed are they that search out His testimonies; with their whole heart shall they seek after Him.
 
@@ -34,7 +34,7 @@ With my lips have I declared all the judgments of Thy mouth.
 
 In the way of Thy testimonies have I found delight, as much as in all riches.
 
-is On Thy commandments will I ponder, and I will understand Thy ways.
+On Thy commandments will I ponder, and I will understand Thy ways.
 
 On Thy statutes will I meditate; I will not forget Thy words.
 
@@ -52,7 +52,7 @@ Remove from me reproach and contempt, for after Thy testimonies have I sought.
 
 For princes sat and they spake against me, but Thy servant pondered on Thy statutes.
 
-For Thy testimonies are my meditation, and Thv statutes are my counsellors.
+For Thy testimonies are my meditation, and Thy statutes are my counsellors.
 
 My soul hath cleaved unto the earth; quicken me according to Thy word.
 
@@ -138,7 +138,7 @@ Thou hast dealt graciously with Thy servant, O Lord, according to Thy word.
 
 Goodness and discipline and knowledge teach Thou me, for in Thy commandments have I believed.
 
-Before I was humbled, I transgressed; therefore hy saying have I kept.
+Before I was humbled, I transgressed; therefore Thy saying have I kept.
 
 Thou art good, O Lord, and in Thy goodness teach me Thy statutes.
 
@@ -156,7 +156,7 @@ Glory. Both now. Alleluia.
 {{text_align=center}}
 *Second Stasis*
 
-Thy hands have made me and fashioned me; Tgive me understanding and I will learn Thy commandments.
+Thy hands have made me and fashioned me; give me understanding and I will learn Thy commandments.
 
 They that fear Thee shall see me and be glad, for on Thy words have I set my hope.
 
@@ -211,7 +211,7 @@ O bow I have loved Thy law, O Lord! the whole day long it is my meditation.
 
 Above mine enemies hast Thou made me wise in Thy commandment, for it is mine for ever.
 
-Above all that teach me have I gained understanding, for Thy testimonies are my meditation. im Above mine elders have I received understanding, for after Thy commandments have I sought.
+Above all that teach me have I gained understanding, for Thy testimonies are my meditation. Above mine elders have I received understanding, for after Thy commandments have I sought.
 
 From every way that is evil have I restrained my feet that I might keep Thy words.
 

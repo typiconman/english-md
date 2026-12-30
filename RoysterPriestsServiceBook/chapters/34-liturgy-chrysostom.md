@@ -171,7 +171,7 @@ O Come, let us worship and fall down before Christ. Save us, O Son of God, who a
 {{text_align=center}}
 =*The Prayer of the Trisagion Hymn*=
 
-O holy God, who restest in thy Saints, who art hymned by the Seraphim with thrice-holy voice, and art glorified by the Cherubim, and worshipped by all the heavenly Powers, and who from non-being hast brought all things into being, who hast created man after thine image and likeness, and hast adorned him with thine every gift, who givest to him that asketh wisdom and understanding, and who despisest not him that sinneth, but hast set forth repentance unto salvation, who hast vouchsafed us, thy humble and unworthy servants, even at this hour, to stand before the glory of thy holy Altar, and to offer thee due worship and glorification, thyself, O Master, accept even from the mouths of us sinners the Thrice-holy Hymn and visitus in thy loving-kindness. Pardon us every offense, voluntary and involuntary, sanctify our souls and bodies, and grant us to serve thee in holiness all the days of our life, through the intercessions of the holy Theotokos, and all the Saints, who from everlasting have been well-pleasing unto thee.
+O holy God, who restest in thy Saints, who art hymned by the Seraphim with thrice-holy voice, and art glorified by the Cherubim, and worshipped by all the heavenly Powers, and who from non-being hast brought all things into being, who hast created man after thine image and likeness, and hast adorned him with thine every gift, who givest to him that asketh wisdom and understanding, and who despisest not him that sinneth, but hast set forth repentance unto salvation, who hast vouchsafed us, thy humble and unworthy servants, even at this hour, to stand before the glory of thy holy Altar, and to offer thee due worship and glorification, thyself, O Master, accept even from the mouths of us sinners the Thrice-holy Hymn and visit us in thy loving-kindness. Pardon us every offense, voluntary and involuntary, sanctify our souls and bodies, and grant us to serve thee in holiness all the days of our life, through the intercessions of the holy Theotokos, and all the Saints, who from everlasting have been well-pleasing unto thee.
 
 =*When the singers come to the last troparion, the deacon says to the priest, bowing his head and holding his orarion with three fingers of his right hand:*=
 
@@ -192,7 +192,7 @@ For holy art thou, O our God, and unto thee do we send up glory, to the Father, 
 
 =*And they go, forth to the cathedra, and the priest says as he goes:*=
 
-Blessed is he that cometh in the name of the Lord. =*Deacon:*= Bless, Master, the cathedra on high. =*Then the priest:*= Blessed art thou on the glorious throne of thy kingdom, thou that sittest upon the Cherubim, always, now and ever. and unto ages of ages.
+Blessed is he that cometh in the name of the Lord. =*Deacon:*= Bless, Master, the cathedra on high. =*Then the priest:*= Blessed art thou on the glorious throne of thy kingdom, thou that sittest upon the Cherubim, always, now and ever, and unto ages of ages.
 
 =*It is to be noted that the priest is not to ascend to the cathedra nor to sit on it, but to sit to the side of the cathedra, to the south side.*=
 
@@ -339,7 +339,7 @@ The mercies of God, the kingdom of heaven, and the forgiveness of their sins, le
 {{text_align=center}}
 =*Priest:*=
 
-O God of spirits and of all flesh, who hast trampled down death and overthrown the Devil, and given life to thy world, do thou, the same Lord, give rest to the souls of thy servants, *names,* who have fallen asleep, in a place of light, in a place of verdure, in a place of repose, whence all sickness, sorrow, and sighing are fled away. Pardon every sin committed 4y them in word or deed or thought, for thou art a good God and Lover of man, for there is no man that liveth and sinneth not, for thou only art without sin and thy righteousness is an everlasting righteousness, and thy word is truth.
+O God of spirits and of all flesh, who hast trampled down death and overthrown the Devil, and given life to thy world, do thou, the same Lord, give rest to the souls of thy servants, *names,* who have fallen asleep, in a place of light, in a place of verdure, in a place of repose, whence all sickness, sorrow, and sighing are fled away. Pardon every sin committed by them in word or deed or thought, for thou art a good God and Lover of man, for there is no man that liveth and sinneth not, for thou only art without sin and thy righteousness is an everlasting righteousness, and thy word is truth.
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -388,7 +388,7 @@ Bow your heads unto the Lord, ye catechumens.
 {{text_align=center}}
 =*Prayer for the Catechumens*=
 
-O Lord our God, who dwellest on high and lookest upon the humble, who hast sent forth as the salvation of the race of men thine only-begotten Son, and God, our Lord Jesus Christ, look upon thy servants the catechumens, who have bowed their necks before thee. Vouchsafe unto them in due time the laver of regeneration, the forgiveness of sins, and the robe of incorruption. Unite them to thy holy Catholic andApostolic Church, and number them with thine elect flock.
+O Lord our God, who dwellest on high and lookest upon the humble, who hast sent forth as the salvation of the race of men thine only-begotten Son, and God, our Lord Jesus Christ, look upon thy servants the catechumens, who have bowed their necks before thee. Vouchsafe unto them in due time the laver of regeneration, the forgiveness of sins, and the robe of incorruption. Unite them to thy holy Catholic and Apostolic Church, and number them with thine elect flock.
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -478,7 +478,7 @@ That being kept always under thy might, we may send up glory unto thee, to the F
 
 =*And the holy doors are opened.*=
 
-=*Then, while the Cherubim Hymn is being sung, the deacon, taking the censer and putting incense therein, goes to the priest, and, having recei@ed his blessing, censes the holy table round about, the whole sanctuary, and the iconostasis, then the priest, the choirs and the people, saving Psalm 5O and penitential troparia, as he may see fit.*=
+=*Then, while the Cherubim Hymn is being sung, the deacon, taking the censer and putting incense therein, goes to the priest, and, having received his blessing, censes the holy table round about, the whole sanctuary, and the iconostasis, then the priest, the choirs and the people, saving Psalm 50 and penitential troparia, as he may see fit.*=
 
 =*The priest then says this prayer secretly:*=
 
@@ -518,7 +518,7 @@ Our =\[=lord, the Most Blessed =(*or*= Most Reverend=)= Name,=\]= Metropolitan =
 
 =*The deacon says: (usually when the civil authorities are Orthodox)*=
 
-The President =*(or title of the highest civil authority*)= of =*Country,*= all civil authorities, and the armed forces, the Lord God remember them in His kingdom always, now ever, and unto ages of ages.
+The President =*(or title of the highest civil authority*)= of =*Country,*= all civil authorities, and the armed forces, the Lord God remember them in His kingdom always, now and ever, and unto ages of ages.
 
 ---
 
@@ -550,7 +550,7 @@ The noble Joseph, taking down thine immaculate Body from the Tree, wrapped it in
 
 =*And taking the censer from the deacon’s hands, he censes the holy Things thrice, saying:*=
 
-Do good, O Lord, in thy goodwill unto Zion, and let the walls of Jerusalem be built. Then thou shalt be pleased with the sacrifice of righteousness, ablations, and burntofferings; then shall they lay bullocks upon thine altar.
+Do good, O Lord, in thy goodwill unto Zion, and let the walls of Jerusalem be built. Then thou shalt be pleased with the sacrifice of righteousness, ablations, and burnt offerings; then shall they lay bullocks upon thine altar.
 
 =*And giving up the censer, and bowing his head, he says to the deacon:*= Remember me, brother and concelebrant. =*And the deacon, to him:*= The Lord God remember thy priesthood in His kingdom. =*And the priest:*= Pray for me, my concelebrant.
 
@@ -648,15 +648,15 @@ Father, Son, and Holy Spirit, the Trinity, One in essence and Undivided.
 
 I will love thee, O Lord, my might; the Lord is my foundation, my refuge, and my deliverer. =*thrice*=
 
-=*And he kisses the holy Things, which remain covered, thus: first the top of the holy diskos, then thetop of the holy cup, and the edge of the holy table in front of him. If there are two or more priests, they all kiss the holy Things and each other on the shoulder. The celebrant says:*= Christ is in our midst. =*And the one he kisses answers:*= He is and shall be.
+=*And he kisses the holy Things, which remain covered, thus: first the top of the holy diskos, then the top of the holy cup, and the edge of the holy table in front of him. If there are two or more priests, they all kiss the holy Things and each other on the shoulder. The celebrant says:*= Christ is in our midst. =*And the one he kisses answers:*= He is and shall be.
 
 =*And then the deacons, if there are two or three, kiss their oraria where the cross is depicted, and each other, saying just what the priests have said. The deacon, if there is but one, similarly, makes reverences, standing in his place, kisses his orarion where the cross is depicted, and then exclaims:*=
 
 The doors, the doors! In wisdom let us attend.
 
-=*The priest Iifts the aer and holds it over the holy Gifts. If several priests are serving, then they lift the holy aer and hold it over the holy Gifts and wave it saying to themselves the Confession of the Faith, as do the people.*=
+=*The priest lifts the aer and holds it over the holy Gifts. If several priests are serving, then they lift the holy aer and hold it over the holy Gifts and wave it saying to themselves the Confession of the Faith, as do the people.*=
 
-I believe in one God the Father almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the onlybegotten, begotten of the Father before all ages, Light of Light, true God of true God, begotten, not made, of one essence with the Father, by whom all things were made. Who for us men and for our salvation came down from heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man; and was crucified also for us under Pontius Pilate, and suffered and was buried; and the third day He rose again according to the Scriptures; and ascended into heaven and sitteth at the fight hand of the Father. And He shall come again with glory to judge the living and the dead; of His kingdom there shall be no end. And in the Holy Spirit, the Lord, the Giver of life, Who proceedeth from the Father, Who with the Father and the Son together is worshipped and glorified, Who spake by the prophets. In one Holy Catholic and Apostolic Church; I confess one baptism for the forgiveness of sins; I look for the resurrection of the dead, and the I ife of the age to come. Amen.
+I believe in one God the Father almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the only-begotten, begotten of the Father before all ages, Light of Light, true God of true God, begotten, not made, of one essence with the Father, by whom all things were made. Who for us men and for our salvation came down from heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man; and was crucified also for us under Pontius Pilate, and suffered and was buried; and the third day He rose again according to the Scriptures; and ascended into heaven and sitteth at the right hand of the Father. And He shall come again with glory to judge the living and the dead; of His kingdom there shall be no end. And in the Holy Spirit, the Lord, the Giver of life, Who proceedeth from the Father, Who with the Father and the Son together is worshipped and glorified, Who spake by the prophets. In one Holy Catholic and Apostolic Church; I confess one baptism for the forgiveness of sins; I look for the resurrection of the dead, and the life of the age to come. Amen.
 
 {{text_align=center}}
 =*Deacon:*=
@@ -684,7 +684,7 @@ It is meet and right to worship Father, Son, and Holy Spirit, the Trinity one in
 {{text_align=center}}
 =*The priest prays:*=
 
-It is meet and right to hymn thee, to bless thee, to praise thee, to give thanks unto thee, and to worship thee in every place of thy dominion, for thou art God inexpressibie, inconceivable, invisible, incomprehensible, everexisting, eternally the same, thou and thine only-begotten Son and thy Holy Spirit. Thou didst bring us from nonexistence into being, and when we had fallen away, didst raise us up again, and didst not cease to do all things until thou hadst brought us up to heaven, and hadst bestowed upon us thy kingdom, which is to come. For all these things we give thanks unto thee, and to thine only-begotten Son, and to thy Holy Spirit, for all things of which we know and of which we know not, for the benefits both revealed and unrevealed, which have been done for us. And we give thanks unto thee for this service which thou hast vouchsafed to accept from our hands, even though there stand beside thee thousands of Archangels and ten thousands of Angels, Cherubim and Seraphim, six-winged, many-eyed, borne aloft on their wings.
+It is meet and right to hymn thee, to bless thee, to praise thee, to give thanks unto thee, and to worship thee in every place of thy dominion, for thou art God inexpressible, inconceivable, invisible, incomprehensible, ever-existing, eternally the same, thou and thine only-begotten Son and thy Holy Spirit. Thou didst bring us from nonexistence into being, and when we had fallen away, didst raise us up again, and didst not cease to do all things until thou hadst brought us up to heaven, and hadst bestowed upon us thy kingdom, which is to come. For all these things we give thanks unto thee, and to thine only-begotten Son, and to thy Holy Spirit, for all things of which we know and of which we know not, for the benefits both revealed and unrevealed, which have been done for us. And we give thanks unto thee for this service which thou hast vouchsafed to accept from our hands, even though there stand beside thee thousands of Archangels and ten thousands of Angels, Cherubim and Seraphim, six-winged, many-eyed, borne aloft on their wings.
 
 =*And the deacon, taking the holy star from the holy diskos, makes the sign of the cross above it, and having kissed it, he lays it aside.*=
 
@@ -703,7 +703,7 @@ Holy, Holy, Holy, Lord of Sabaoth, heaven and earth are full of thy glory. Hosan
 {{text_align=center}}
 =*The priest prays:*=
 
-With these blessed Powers, we also, O Master, Lover of man, cry and say, Holy art thou and all-holy, thou and thine only-begotten Son, and thy Holy Spirit; holy art thou and all-holy, and magnificent is thy glory, Who hast so loved thy world as to give thine only-begotten Son that all that believe in Him should not perish but have eternal life, Who when He had come and had fulfilled all the dispensation for us, in the night in which He was given up, or rather, gave Himself up, for the life of the world, took bread in His holy andimmaculate and blameless hands, and when He had given thanks, and blessed it, and hallowed it, and broken it, He gave it to His holy disciples and apostles, saying:
+With these blessed Powers, we also, O Master, Lover of man, cry and say, Holy art thou and all-holy, thou and thine only-begotten Son, and thy Holy Spirit; holy art thou and all-holy, and magnificent is thy glory, Who hast so loved thy world as to give thine only-begotten Son that all that believe in Him should not perish but have eternal life, Who when He had come and had fulfilled all the dispensation for us, in the night in which He was given up, or rather, gave Himself up, for the life of the world, took bread in His holy and immaculate and blameless hands, and when He had given thanks, and blessed it, and hallowed it, and broken it, He gave it to His holy disciples and apostles, saying:
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -797,7 +797,7 @@ And that which is in this cup the precious Blood of thy Christ.
 
 May the Lord God remember thee in His kingdom always, now and ever, and unto ages of ages.
 
-=*The deacon says,*= Amen, =*and goes forth to where he was before, and taking a fan, waves it overthe holy Things as before.*=
+=*The deacon says,*= Amen, =*and goes forth to where he was before, and taking a fan, waves it over the holy Things as before.*=
 
 {{text_align=center}}
 =*The priest prays:*=
@@ -851,7 +851,7 @@ Among the first, remember, O Lord, our \[lord, the Most Reverend (or Most Blesse
 Remember, O Lord, the city in which we dwell, and every city and country and those who in faith dwell therein. Remember, O Lord, those who travel by land, by sea, and by air, the sick, the suffering, captives, and their salvation. Remember, O Lord, those who bear fruit and do good works in thy holy churches and who remember the needy, and upon us all send forth thy mercies.
 
 {{text_align=center}}
-=*And he remembers by name whom he will of the Iiving.*=
+=*And he remembers by name whom he will of the living.*=
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -958,7 +958,7 @@ Bow your heads unto the Lord.
 We give thanks unto thee, O King invisible, who by thy measureless power hast fashioned all things, and in the multitude of thy mercies hast brought all things from nonexistence into being, do thou thyself, O Master, look down from heaven upon those who have bowed their heads unto thee, for they have not bowed down unto flesh and blood, but unto thee, the fearful God. Therefore, O Master, do thou thyself distribute these things here set forth unto us all for good, according to the individual need of each. Travel with those that journey by land, by sea, and by air. Heal the sick, O thou Physician of our souls and bodies.
 
 {{text_align=center}}
-=*Exciamation:*=
+=*Exclamation:*=
 
 Through the grace and compassion and love of man of thine only-begotten Son, with whom thou art blessed, together with thine all-holy, and good and life-creating Spirit, now and ever, and unto ages of ages.
 
@@ -1003,13 +1003,13 @@ NI KA
 {{text_align=center}}
 XC
 
-=*Taking the portion*= **IC,** =*he fills the holy cup,*= **XC** =*is divided among the priests and deacons, and those two remaining portions,*= **NI** =*and*= **KA,** =*are divided into small portions, so many as he shalI consider to be suff icient for the communicants.*=
+=*Taking the portion*= **IC,** =*he fills the holy cup,*= **XC** =*is divided among the priests and deacons, and those two remaining portions,*= **NI** =*and*= **KA,** =*are divided into small portions, so many as he shall consider to be sufficient for the communicants.*=
 
 =*The deacon, then, showing the holy chalice with the orarion, says:*=
 
 Fill, Master, the holy chalice.
 
-=*The priest, then, taking the portion that is on the upper side of the diskos, that is,* ***IC,*** *makes the sign of the Cross with ii above the holy chalice, saying:*=
+=*The priest, then, taking the portion that is on the upper side of the diskos, that is,* ***IC,*** *makes the sign of the Cross with it above the holy chalice, saying:*=
 
 The fulness of the cup, of the faith, of the Holy Spirit.
 
@@ -1045,7 +1045,7 @@ I believe, O Lord… =*and the rest (see below)*=
 
 =*Similarly the priest also, taking one portion of the holy Bread, says:*=
 
-The precious and all-holy Body of our Lord and God and Savior Jesus Christ is imparted unto me, the priest *Name,*unto forgiveness of my sins, and unto life eternal.
+The precious and all-holy Body of our Lord and God and Savior Jesus Christ is imparted unto me, the priest *Name,* unto forgiveness of my sins, and unto life eternal.
 
 =*And bowing his head, he prays, saying:*=
 
@@ -1125,7 +1125,7 @@ Wash away, O Lord, the sins of all those here commemorated by thine precious Blo
 
 O God, save thy people, and bless thine inheritance.
 
-=*And turning to the holy. table, the priest censes it thrice, saying:*=
+=*And turning to the holy table, the priest censes it thrice, saying:*=
 
 Be thou exalted above the heavens, O God, and above all the earth thy glory.
 
@@ -1134,14 +1134,14 @@ Be thou exalted above the heavens, O God, and above all the earth thy glory.
 
 We have seen the true Light. We have received the heavenly Spirit. We have found the true Faith, worshipping the undivided Trinity, for He hath saved us.
 
-=*The priest then, taking the holy diskos, sets it on the deacon’s head. And the deacon, taking it reverently, looks toward the holy door, saying nothing, and goes forth to the prothesis table and sets it down. And ttie priest, having made a reverence, takes the holy chalice, turns toward the doors, and, looking toward the people, says secretly:*= Blessed is our God,
+=*The priest then, taking the holy diskos, sets it on the deacon’s head. And the deacon, taking it reverently, looks toward the holy door, saying nothing, and goes forth to the prothesis table and sets it down. And the priest, having made a reverence, takes the holy chalice, turns toward the doors, and, looking toward the people, says secretly:*= Blessed is our God,
 
 {{text_align=center}}
 =*And he exclaims:*=
 
 Always, now and ever, and unto ages of ages.
 
-=*And he goes forth to the noly prothesis table, and there sets down the holy Things.*=
+=*And he goes forth to the holy prothesis table, and there sets down the holy Things.*=
 
 =*Choir:*= Amen.
 
@@ -1149,7 +1149,7 @@ Let our mouths be filled with thy praise, O Lord, that we may hymn thy glory, fo
 
 =*And the deacon, unbinding his orarion, comes forth by the north door, and standing in his usual place, says:*=
 
-Attend. Having partaken of the divine, holy, immaculate, immortal, heavenly, and dread Mysteriesof Christ, let us worthily give thanks to the Lord.
+Attend. Having partaken of the divine, holy, immaculate, immortal, heavenly, and dread Mysteries of Christ, let us worthily give thanks to the Lord.
 
 =*Choir:*= Lord, have mercy.
 
@@ -1166,7 +1166,7 @@ Having asked that the whole day be perfect, holy, peaceful, and sinless, let us 
 
 We give thanks to thee, O man-loving Master, Benefactor of our souls, for that thou hast vouchsafed unto us this present day thy heavenly and immortal Mysteries. Make our way straight. Establish us all in thy fear. Guard our life. Make firm our steps, through the prayers and supplications of the glorious Theotokos and Ever-virgin Mary and of all thy Saints.
 
-=*The priest, having folded the antimension, and holding upright the holy Gospel Book, makes the signof the Cross with it over the antimension.*=
+=*The priest, having folded the antimension, and holding upright the holy Gospel Book, makes the sign of the Cross with it over the antimension.*=
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -1193,9 +1193,9 @@ Blessing those that bless thee, O Lord, and sanctifying those that trust in thee
 {{text_align=center}}
 =*Then:*=
 
-Blessed be the name… =*thrice, and Psalm 33,*= 1 will bless the Lord…
+Blessed be the name… =*thrice, and Psalm 33,*= I will bless the Lord…
 
-=*The prayer is said, the deacon standing to the right before the icon of Christ the Master, holding hisorarion, and with his head bowed until the end of the prayer. Having finished the prayer, the priest enters through the holy doors and goes forth to the prothesis table and says the following prayer:*=
+=*The prayer is said, the deacon standing to the right before the icon of Christ the Master, holding his orarion, and with his head bowed until the end of the prayer. Having finished the prayer, the priest enters through the holy doors and goes forth to the prothesis table and says the following prayer:*=
 
 =*Prayer said at the Consuming of the Holy Things:*=
 

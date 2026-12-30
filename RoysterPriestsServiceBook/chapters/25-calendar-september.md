@@ -25,7 +25,7 @@ And of our Venerable Father John the Faster, Patriarch of Constantinople.
 
 ---
 
-3\. =f.= Of the Holy HieromartyrAnthimus, Bishop of Nicomedia;
+3\. =f.= Of the Holy Hieromartyr Anthimus, Bishop of Nicomedia;
 
 And of our Venerable Father Theoktistus, Co-faster of the Great Euthymius.
 
@@ -169,7 +169,7 @@ III. =On the same day the Memorial of our Father among the Saints Demetrius, Met
 
 ---
 
-23\. =g.= IV.=Conception of the Honorable, Glorious Prophet, Forerunner, and Baptist of the Lord, John.=
+23\. =g.= IV. =Conception of the Honorable, Glorious Prophet, Forerunner, and Baptist of the Lord, John.=
 
 {{text_align=center}}
 =*Feast, Dispensation for Wine and Oil*=

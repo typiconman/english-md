@@ -1,4 +1,4 @@
-*In the offering of Daily Vespers, the usual custom is for the Choir to sing the first two verses after which the reader chants the Psalms to the point at which there are verses appointed for the day (cf the numbered verses below). At this point the reader and choir alternate, the reader reading the Psalm verse, and the Choir singing the apointed sticheron (verse) until the end. At a Vigil or at Great Vespers on Saturday or on the eve of a Great feast, the usual custom is for the Choir to sing the first two verses. The reader then skips down to and reads the Psalm verse before the first appointed sticheron and then alternates with the choir until the end. It is also customary for the choir (or a second choir) to sing the Psalm verses which are usually read between the appointed stichera. Also, in many places all of the appointed Psalms are chanted on Saturdays and eves of great feasts as well as at Daily Vespers. The Translations offered here are from the* ***Psalter of the Seventy*** *as translated by the fathers of Holy Transfiguration Monastery, Brookline Massachusetts, and are used with the permission of the Monastery.*
+*In the offering of Daily Vespers, the usual custom is for the Choir to sing the first two verses after which the reader chants the Psalms to the point at which there are verses appointed for the day (cf the numbered verses below). At this point the reader and choir alternate, the reader reading the Psalm verse, and the Choir singing the appointed sticheron (verse) until the end. At a Vigil or at Great Vespers on Saturday or on the eve of a Great feast, the usual custom is for the Choir to sing the first two verses. The reader then skips down to and reads the Psalm verse before the first appointed sticheron and then alternates with the choir until the end. It is also customary for the choir (or a second choir) to sing the Psalm verses which are usually read between the appointed stichera. Also, in many places all of the appointed Psalms are chanted on Saturdays and eves of great feasts as well as at Daily Vespers. The Translations offered here are from the* ***Psalter of the Seventy*** *as translated by the fathers of Holy Transfiguration Monastery, Brookline Massachusetts, and are used with the permission of the Monastery.*
 
 # THE LAMPLIGHTING PSALMS
 
@@ -94,10 +94,10 @@ Deliver me from them that persecute me, for they are stronger than I.
 
 Glory to the Father, and to the Son, and to the Holy Spirit,
 
-*(The appropriate doxastichon \[Glory verse\] is inserted here)*
+*(The appropriate doxasticon \[Glory verse\] is inserted here)*
 
 Now and ever and unto ages of ages. Amen.
 
 *(Theotokion or Dogmatikon appointed for the day)*
 
-*\* A translation of the first two verses appointed to be sung by the choir which is adapted from the KJV/RSV translations is provided here in addition to the translation provided. This is done because it is the text which is used by the majority of English speaking parishes which offer this service on a regular ( i.e. weekly and for major feasts) basis.*
+*\* A translation of the first two verses appointed to be sung by the choir which is adapted from the KJV/RSV translations is provided here in addition to the translation provided. This is done because it is the text which is used by the majority of English speaking parishes which offer this service on a regular (i.e. weekly and for major feasts) basis.*

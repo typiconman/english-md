@@ -85,7 +85,7 @@ Cheese-Fare Sunday
 =*At Matins, the Prokeimenon of the Tone*=
 
 {{text_align=center}}
-=*At Liturgy, Prokeimenon, Tone 8, Psalm 75: 1 1, 1*=
+=*At Liturgy, Prokeimenon, Tone 8, Psalm 75:11, 1*=
 
 Pray ye, and render unto the Lord our God.
 
@@ -107,7 +107,7 @@ Praise ye the Lord from the heavens; praise Him in the highest.
 =*On this Sunday evening,*=
 
 {{text_align=center}}
-=*The Great Prokeime.non, Tone 8, Psalm 68:17, 18, 29, 32*=
+=*The Great Prokeimenon, Tone 8, Psalm 68:17, 18, 29, 32*=
 
 Turn not away thy face from thy child; for I am afflicted, hear me speedily. Attend to my soul and redeem it.
 
@@ -140,7 +140,7 @@ The righteous shall flourish like a palm tree; like the cedars of Lebanon shall 
 =*Verse:*= They that are planted in the house of the Lord shall flourish in the courts of our God.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; he shall not fear evil tidings.
 
@@ -206,7 +206,7 @@ Thou hast given an inheritance to them that fear thy name, O Lord.
 =*At Matins, the Prokeimenon of the Tone*=
 
 {{text_align=center}}
-=*At Liturgy, the Prokeimenon, Tone 5, Psalm 1 1: 8, 1*=
+=*At Liturgy, the Prokeimenon, Tone 5, Psalm 11:8, 1*=
 
 Thou, O Lord, shalt keep us and guard us from this generation and forevermore.
 
@@ -226,7 +226,7 @@ My mouth shall speak wisdom, and the meditation of my heart understanding.
 Praise ye the Lord from the heavens; praise Him in the highest.
 
 {{text_align=center}}
-=*Another, Psalm 1 1 1: 6, 7*=
+=*Another, Psalm 111: 6, 7*=
 
 The righteous shall be in eternal memory; he shall not fear evil tidings.
 
@@ -316,7 +316,7 @@ They that are planted in the house of the Lord shall flourish in the courts of o
 Praise ye the Lord from the heavens; praise Him in the highest.
 
 {{text_align=center}}
-=*Another, Psalm 1 1 1:6, 7*=
+=*Another, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory, He shall not fear evil tidings.
 
@@ -337,7 +337,7 @@ Turn not away thy face,
 
 My soul doth magnify the Lord; and my spirit hath rejoiced in God my Savior.
 
-=*Verse:*= For He hath looked down upon the humili-ty of His servant; for, behold, henceforth all generations shall bless me.
+=*Verse:*= For He hath looked down upon the humility of His servant; for, behold, henceforth all generations shall bless me.
 
 {{text_align=center}}
 =*Alleluia, Tone 8, Psalm 131:8, 1*=
@@ -397,7 +397,7 @@ As many as have been baptized into Christ have put on Christ. Alleluia.
 
 The Lord is my enlightenment and my Savior; whom shall I fear?
 
-=*Verse:*= The Lord is the Defender of my I ife; of whom shall I be afraid?
+=*Verse:*= The Lord is the Defender of my life; of whom shall I be afraid?
 
 {{text_align=center}}
 =*Alleluia, Tone 5, Psalm 92:1*=

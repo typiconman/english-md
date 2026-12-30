@@ -42,7 +42,7 @@ Ill. And the Translation of our Father among the Saints, Methodius, Teacher of t
 
 ---
 
-11\. =d.= Of the Holy Hieromartyr Antypas, Bishop of Perpmus in Asia.
+11\. =d.= Of the Holy Hieromartyr Antypas, Bishop of Pergamus in Asia.
 
 ---
 

@@ -6,7 +6,7 @@
 
 ## FOR THOSE WHO HAVE FALLEN ASLEEP
 
-=*The arrangement of Matins for the Repose of those o have fallen asleep is as prescribed for Daily Matins and or Matins in the Holy and Great 40-day Fast. After the Six Psalms*= Alleluia =*is said three times with verses:*=
+=*The arrangement of Matins for the Repose of those who have fallen asleep is as prescribed for Daily Matins and or Matins in the Holy and Great 40-day Fast. After the Six Psalms*= Alleluia =*is said three times with verses:*=
 
 =*Verse A:*= Blessed are they whom thou hast chosen and taken, O Lord.
 
@@ -16,7 +16,7 @@
 
 =*Then the 16th Kathisma and*= Blessed are the undefiled… =*in two portions with refrains:*= Blessed art thou, O Lord… =*and*= O Savior, save me.
 
-=*At*= Blessed are the undefiled, =*the priest, where it is the custom, opens the holy doors, and, having come out by the holy doors, stands before a table prepared for a service for the repose of the departed. During the reading of the 17th Kathisma, there is a censing according to the rule. After the 1 st and 2nd portions, the priest says the Iitany for the departed, censing as he does.*=
+=*At*= Blessed are the undefiled, =*the priest, where it is the custom, opens the holy doors, and, having come out by the holy doors, stands before a table prepared for a service for the repose of the departed. During the reading of the 17th Kathisma, there is a censing according to the rule. After the 1st and 2nd portions, the priest says the litany for the departed, censing as he does.*=
 
 Again and again in peace let us pray to the Lord.
 

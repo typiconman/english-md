@@ -9,7 +9,7 @@ In the Lord shall my soul be praised; let the meek hear and be glad.
 
 O magnify the Lord with me, and let us exalt His name together.
 
-I sought the Lord, and He beard me, and delivered me from all my tribulations.
+I sought the Lord, and He heard me, and delivered me from all my tribulations.
 
 Come unto Him, and be enlightened, and your faces shall not be ashamed.
 
@@ -34,18 +34,18 @@ Keep thy tongue from evil, and thy lips from speaking guile.
 
 Turn away from evil, and do good; seek peace, and pursue it.
 
-The eyes of the Lord are upon the righteous, and is ears are opened unto their supplication.
+The eyes of the Lord are upon the righteous, and His ears are opened unto their supplication.
 
-The face of the Lord is against them that do evil, tterly to destroy the remembrance of them from the earth.
+The face of the Lord is against them that do evil, utterly to destroy the remembrance of them from the earth.
 
-The righteous cried, and the Lord heard them, and e delivered them out of all their tribulations.
+The righteous cried, and the Lord heard them, and He delivered them out of all their tribulations.
 
-The Lord is nigh unto them that are of a contrite eart, and He will save the humble of spirit.
+The Lord is nigh unto them that are of a contrite heart, and He will save the humble of spirit.
 
 Many are the tribulations of the righteous, and the Lord shall deliver them out of them all.
 
 The Lord keepeth all their bones, not one of them all be broken.
 
-The death of sinners is evil, and they that hate the teous shall do wrong.
+The death of sinners is evil, and they that hate the righteous shall do wrong.
 
-The Lord will redeem the souls of His servants, nd none of them will do wrong that hope in Him.
+The Lord will redeem the souls of His servants, and none of them will do wrong that hope in Him.

@@ -37,7 +37,7 @@ Rise up, O Lord my God, in the precept which thou hast commanded, and the congre
 =*Verse:*= O Lord my God, in thee have I hoped; save me.
 
 {{text_align=center}}
-=*At the Liturgy, the Prokeimenon, Psalm 1 1 7:14, 18*=
+=*At the Liturgy, the Prokeimenon, Psalm 117:14, 18*=
 
 My might and my song is the Lord, and He is become my salvation.
 
@@ -157,7 +157,7 @@ Arise, O Lord my God, let thine hand be lifted up; forget not thy needy ones til
 =*Verse:*= I will confess thee, O Lord, with my whole heart; I will declare all thy wonders.
 
 {{text_align=center}}
-=*At the Liturgy, the Prokeimenon, Psalm 28:1 1, 1*=
+=*At the Liturgy, the Prokeimenon, Psalm 28:11, 1*=
 
 The Lord will give strength to His people; the Lord will bless His people with peace.
 
@@ -181,7 +181,7 @@ The Lord shall be King forever, thy God, O Zion, from generation to generation.
 =*Verse:*= Praise the Lord, O my soul; I will praise the Lord in my life.
 
 {{text_align=center}}
-=*At the Liturgy, the Prokeimenon, Psalm 75: 1 1, 1*=
+=*At the Liturgy, the Prokeimenon, Psalm 75:11, 1*=
 
 Pray ye, and render unto the Lord our God.
 

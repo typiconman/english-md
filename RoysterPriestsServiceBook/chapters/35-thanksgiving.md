@@ -11,7 +11,7 @@ I thank thee, O Lord my God, that thou hast not rejected me a sinner, but that t
 {{text_align=center}}
 =*2. Of Basil the Great*=
 
-Master, Christ God, King of the ages and Author of all things, I thank thee for all the good things which thou hast granted me and for the communion of thine immaculate and life-creating Mysteries. I pray thee, therefore, O Good One, Lover of man, keep me under thy shelter and in the shadow of thy wings, and grant me worthily to partake of thy Holy Things with a clean conscience until my last breath, unto forgivenessof sins and unto life eternal. For thou art the Bread of life, the Fountain of holiness, the Giver of good things, and unto thee do we send up glory, with the Father and the Holy Spirit, now and ever, and unto ages of ages. Amen.
+Master, Christ God, King of the ages and Author of all things, I thank thee for all the good things which thou hast granted me and for the communion of thine immaculate and life-creating Mysteries. I pray thee, therefore, O Good One, Lover of man, keep me under thy shelter and in the shadow of thy wings, and grant me worthily to partake of thy Holy Things with a clean conscience until my last breath, unto forgiveness of sins and unto life eternal. For thou art the Bread of life, the Fountain of holiness, the Giver of good things, and unto thee do we send up glory, with the Father and the Holy Spirit, now and ever, and unto ages of ages. Amen.
 
 {{text_align=center}}
 =*3. Of Simeon Metaphrastes*=

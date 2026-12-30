@@ -32,7 +32,7 @@ For thine is the kingdom, and the power, and the glory, of the Father, and of th
 
 ---
 
-=*If he is to celebrate the All-night Vigil, the priest puts on the epitrachelion and the phelonion, and censes the holy table, the prothesis, and the whole sanctuary. Then, preceded by the deacon, who carries a candle, he comes out of the sanctuary and. together with him, censes the holy doors, the iconostasis, the icon of the feast, and the whole temple. Then, standing before the holy doors, the deacon exclaims:*= Arise. Master, bless.
+=*If he is to celebrate the All-night Vigil, the priest puts on the epitrachelion and the phelonion, and censes the holy table, the prothesis, and the whole sanctuary. Then, preceded by the deacon, who carries a candle, he comes out of the sanctuary and, together with him, censes the holy doors, the iconostasis, the icon of the feast, and the whole temple. Then, standing before the holy doors, the deacon exclaims:*= Arise. Master, bless.
 
 *The priest, before the holy table, traces the sign of the cross with the censer, and says:*
 
@@ -130,7 +130,7 @@ For the President (or title of the highest civil authority), for all civil autho
 
 =*Choir:*= Lord, have mercy.)
 
-For this city (or this village), for every city and country, and for those who in faith dwell therein, let uspray to the Lord.
+For this city (or this village), for every city and country, and for those who in faith dwell therein, let us pray to the Lord.
 
 =*Choir:*= Lord, have mercy.
 
@@ -228,7 +228,7 @@ Blessed is the entrance of thy Saints, always, now and ever, and unto ages of ag
 
 O Joyful Light of the holy glory of the Immortal Father, heavenly, holy, blessed, O Jesus Christ. Having come to sunset and beholding the evening light, we hymn the Father, Son, and Holy Spirit: God. Meet is it at all times that thou be hymned with fitting voices, O Son of God, thou Giver of life; wherefore the world doth glorify thee.
 
-=*The deacon censes about the altar, and then the priest and the deacon go to the high place. The deaconsays:*= Let us attend. =*Priest:*= Peace be to all. =*Again the deacon:*= Wisdom. Let us attend.
+=*The deacon censes about the altar, and then the priest and the deacon go to the high place. The deacon says:*= Let us attend. =*Priest:*= Peace be to all. =*Again the deacon:*= Wisdom. Let us attend.
 
 {{text_align=center}}
 =*And then the prokeimenon of the day is said:*=
@@ -313,7 +313,7 @@ O God, thou art my Helper, and thy mercy goeth before me.
 
 ---
 
-=*If the Divine Liturgy is to follow, for example, on the eve of the Nativity of Christ, when there are eightreadings, and on the eve of Theophany, when there are thirteen, with accompanying troparia and verses, after the last reading, the little litany is said with the following exclamation:*=
+=*If the Divine Liturgy is to follow, for example, on the eve of the Nativity of Christ, when there are eight readings, and on the eve of Theophany, when there are thirteen, with accompanying troparia and verses, after the last reading, the little litany is said with the following exclamation:*=
 
 For holy art thou, our God, and unto thee do we send up glory, to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages.
 
@@ -497,11 +497,11 @@ O Master, great in mercy, Lord Jesus Christ our God, through the intercessions o
 
 =*And they sing:*= Blessed be the name of the Lord, henceforth and forever. =*thrice*=
 
-=*And we say*= [=*Psalm 33*=](43-psalm-33.html)=*:*= 1 will bless the Lord at all times… =*up to,*= shall not be deprived of all good things.
+=*And we say*= [=*Psalm 33*=](43-psalm-33.html)=*:*= I will bless the Lord at all times… =*up to,*= shall not be deprived of all good things.
 
 =*The priest then goes to stand before the holy doors.*=
 
-=*After the conclusion -of the Psalm, the priest says to the people:*=
+=*After the conclusion of the Psalm, the priest says to the people:*=
 
 The blessing of the Lord be upon you, through His grace and love of man, always, now and ever, and unto ages of ages.
 

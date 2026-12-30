@@ -19,7 +19,7 @@ And of the Holy Martyr Tryphon.
 {{text_align=center}}
 =*At Matins, Prokeimenon, Tone 4:*=
 
-I will remember thy name from generation to generat ion.
+I will remember thy name from generation to generation.
 
 =*Verse:*= My heart overfloweth with a good word; I will speak of my works unto the King.
 
@@ -96,7 +96,7 @@ III. And the Translation of our Venerable Father Cyril, Teacher of the Slavs.
 
 ---
 
-5\. =b.= Of the Holy Apostle Onesimus.
+15\. =b.= Of the Holy Apostle Onesimus.
 
 ---
 

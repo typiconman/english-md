@@ -136,7 +136,7 @@ Thy furies have passed upon me, and Thy terrors have sorely troubled me.
 
 They came round about me like water, all the day long they compassed me about together.
 
-Thou hast removed afar from me friend and neigbbour, and mine acquaintances because of my misery.
+Thou hast removed afar from me friend and neighbour, and mine acquaintances because of my misery.
 
 ## PSALM CII. 102 (103)
 
@@ -204,7 +204,7 @@ Cause me to know, O Lord, the way wherein I should walk; for unto Thee have I li
 
 Rescue me from mine enemies, O Lord; unto Thee have I fled for refuge. Teach me to do Thy will, for Thou art my God.
 
-Thy good Spirit shall lead me in the land of uprightness; for Thy name s sake, O Lord, shalt Thou quicken me.
+Thy good Spirit shall lead me in the land of uprightness; for Thy name’s sake, O Lord, shalt Thou quicken me.
 
 In Thy righteousness shalt Thou bring my soul out of affliction, and in Thy mercy shalt Thou utterly destroy mine enemies.
 

@@ -37,7 +37,7 @@ Thou shalt arise and have compassion on Zion.
 Receive ye the body of Christ; taste ye of the immortal fountain. Alleluia. =*thrice*=
 
 {{text_align=center}}
-=*On Sunday evening, the Great Prokeimenon,.*=
+=*On Sunday evening, the Great Prokeimenon*=
 
 {{text_align=center}}
 =*Tone 7, Psalm 76:13, 14, 10, 11*=
@@ -166,7 +166,7 @@ Give heed to my prayer, O God, and disregard not my supplication.
 
 =*Verse:*= Attend to me, and hearken unto me.
 
-=*Verse:*= Fortheyhavechargedmewithatransgression.
+=*Verse:*= For they have charged me with a transgression.
 
 =*Verse:*= I have called unto God, and the Lord hath heartened unto me, in the evening, and in the morning, and at noonday.
 
@@ -387,7 +387,7 @@ Receive ye the Body of Christ; taste ye of the immortal Fountain, Alleluia =*thr
 Praise ye the Lord from the heavens; praise Him in the highest.
 
 {{text_align=center}}
-=*On Wednesday of Mid-Pentecosi*=
+=*On Wednesday of Mid-Pentecost*=
 
 {{text_align=center}}
 =*Prokeimenon, Tone 3, Psalm 146:5, 1*=
@@ -456,7 +456,7 @@ Arise, O Lord my God, let thine hand be lifted up, for thou art King unto the ag
 =*Verse:*= I will confess thee, O Lord, with my whole heart; I will declare all thy wonders.
 
 {{text_align=center}}
-=*At the Liturgy, Prokeimenon, Tone 8, Psalm 75:1 1, 1*=
+=*At the Liturgy, Prokeimenon, Tone 8, Psalm 75:11, 1*=
 
 Pray ye, and render unto the Lord our God.
 
@@ -660,7 +660,7 @@ Save, O Lord, thy people, and bless thine inheritance.
 =*Verse:*= To thee, O Lord, have I cried, O my God, keep not silent toward me.
 
 {{text_align=center}}
-=*Alleluia, Tone 2, Psalm 50: 1, 1 1*=
+=*Alleluia, Tone 2, Psalm 50:1, 11*=
 
 Have mercy on me, O God, according to thy great mercy.
 
@@ -685,7 +685,7 @@ The Lord shall be king forever, thy God, O Zion, from generation to generation.
 =*Verse:*= Praise the Lord, O my soul; I will praise the Lord in my life.
 
 {{text_align=center}}
-=*At Liturgy, Prokeimenon, Tone 8, Psalm 75:1 1, 1*=
+=*At Liturgy, Prokeimenon, Tone 8, Psalm 75:11, 1*=
 
 Pray ye, and render unto the Lord our God.
 

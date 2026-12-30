@@ -35,7 +35,7 @@ For the peace of the whole world, for the good estate of the holy churches of Go
 
 =*Choir:*= Lord, have mercy.
 
-For this holy house, and for those who with faith, reverence. and fear of God enter therein, let us pray to the Lord.
+For this holy house, and for those who with faith, reverence, and fear of God enter therein, let us pray to the Lord.
 
 =*Choir:*= Lord, have mercy.
 
@@ -128,7 +128,7 @@ Help us, save us, have mercy on us, and keep us, O God, by thy grace.
 
 =*Choir:*= Lord, have mercy.
 
-Remembering our all-holy, immaculate, most blessed, and glorious Lady Theotokos, and Ever-virgin Mary with all the Saints, let us -commend ourselves and each other and all our life unto Christ our God.
+Remembering our all-holy, immaculate, most blessed, and glorious Lady Theotokos, and Ever-virgin Mary with all the Saints, let us commend ourselves and each other and all our life unto Christ our God.
 
 =*Choir:*= To thee, O Lord.
 
@@ -191,7 +191,7 @@ And unto ages of ages.
 {{text_align=center}}
 =*Choir:*= Amen.
 
-=*And the Trisagion is sung by the choir:*= Glory… Now and… =*The priest and the deacon sav the Trisagion.*=
+=*And the Trisagion is sung by the choir:*= Glory… Now and… =*The priest and the deacon say the Trisagion.*=
 
 {{text_align=center}}
 =*Then the deacon says to the priest:*=
@@ -285,7 +285,7 @@ May God, through the intercessions of the holy, glorious, all-laudable Apostle a
 {{text_align=center}}
 =*And he gives him the Book of the Holy Gospels.*=
 
-=*The deacon then says Amen, and having reverenced the Book of the Holy Gospels, receives it, and, coming outof the holy doors, preceded by candies, comes forth and stands on the ambo or the place prepared.*=
+=*The deacon then says Amen, and having reverenced the Book of the Holy Gospels, receives it, and, coming out of the holy doors, preceded by candles, comes forth and stands on the ambo or the place prepared.*=
 
 =*The priest then, standing before the holy table and turning toward the west, says:*=
 
@@ -334,11 +334,11 @@ O Lord Almighty, the God of our fathers, we pray thee, hearken and have mercy.
 
 Have mercy on us, O God, according to thy great mercy, we pray thee, hearken and have mercy.
 
-=Choir:= Lord,havemercy. =*thrice*=
+=Choir:= Lord, have mercy. =*thrice*=
 
 \[Again we pray for pious Orthodox Christians.
 
-=*Choir:*= Lord,havemercy.thricel
+=*Choir:*= Lord, have mercy. =*thrice*=
 
 Again we pray for our \[ lord, the Most Blessed\] Metropolitan N., for our \[ lord, the Most Reverend\] Archbishop N., (and/or for our \[ lord, the Right Reverend\] Bishop N .), and for all our brethren in Christ.
 
@@ -524,7 +524,7 @@ That being kept always under thy might, we may send up glory unto thee, to the F
 
 =*Then, while the Cherubim Hymn is being sung, the deacon, taking the censer and putting incense therein, goes to the priest, and, having received his blessing, censes the holy table round about, the sanctuary, and the iconostasis, then the priest, the choirs and the people, saying Psalm 50 and penitential troparia, as he may see fit.*=
 
-=*The priest then says this praver secretly:*=
+=*The priest then says this prayer secretly:*=
 
 None is worthy among those that are bound with carnal desires and pleasures to approach or draw nigh or to minister to thee, O King of glory, for to serve thee is a great and fearful thing even unto the heavenly Powers. Nevertheless, through thine ineffable and immeasurable love of man, without change or alteration, thou didst become man and didst take the name of our High Priest, and deliver unto us the priestly rite of this liturgical and bloodless sacrifice, for thou art Master of all. Thou alone, O Lord our God, art Master over those in heaven and on earth, Who on the throne of the Cherubim art borne, Who art Lord of the Seraphim and King of Israel, Who alone art holy and restest in the Saints. I implore thee, therefore, who alone art good and ready to listen, look down upon me a sinner and thine unprofitable servant, and purify my soul and heart from an evil conscience, and by the power of thy Holy Spirit, enable me who am clothed with the grace of the priesthood, to stand before this thy holy table and perform the sacred rite of thy holy, immaculate Body and precious Blood. For thee do I approach, and bowing my neck I pray thee, turn not away thy face from me, neither cast me out from among thy children, but make me, thy sinful and unworthy servant, worthy to offer unto thee these gifts, for thou thyself art He that offereth and is offered, that accepteth and is distributed, O Christ our God, and unto thee do we send up glory, together with thy Father, who is without beginning, and thine all-holy, and good, and life-creating Spirit, now and ever, and unto ages of ages. Amen.
 
@@ -563,7 +563,7 @@ Lift, Master.
 
 In peace lift up your hands in the sanctuaries and bless the Lord.
 
-=*Then, taking the holy diskos, he sets it on the deacon’s head with all heed and reverence, the deacon meanwhile holding the censer with one finger of his right hand. The priest himself takes the chalice in his hands, and they both go forth on the north side, praying, and preceded by candle-bearers with candies.*=
+=*Then, taking the holy diskos, he sets it on the deacon’s head with all heed and reverence, the deacon meanwhile holding the censer with one finger of his right hand. The priest himself takes the chalice in his hands, and they both go forth on the north side, praying, and preceded by candle-bearers with candles.*=
 
 {{text_align=center}}
 =*The deacon says:*=
@@ -587,7 +587,7 @@ All you Orthodox Christians, the Lord God remember you in His kingdom, always, n
 
 =*As the priest enters, the deacon says to him:*=
 
-The Lord Good remember thy priesthood in His kingdom.
+The Lord God remember thy priesthood in His kingdom.
 
 =*And the priest to him:*=
 
@@ -601,13 +601,13 @@ In the grave bodily, but in Hell with the soul as God, in Paradise with the thie
 
 As life-bearing, as more beautiful than Paradise, and truly brighter than any kingly chamber is shown forth thy grave, O Christ, the fountain of our resurrection.
 
-=*Then taking the veils from the holy diskos and from the holy chalice, he lays them on one side of the holy table; then taking the aer from the deacon’s shoulder, and having censed it, he covers the holv Things with it, saying:*=
+=*Then taking the veils from the holy diskos and from the holy chalice, he lays them on one side of the holy table; then taking the aer from the deacon’s shoulder, and having censed it, he covers the holy Things with it, saying:*=
 
 The noble Joseph, taking down thine immaculate Body from the Tree, wrapped it in clean linen with spices, and mourning, placed it in a new tomb.
 
 =*And taking the censer from the deacon’s hands, he censes the holy Things, thrice, Saying:*=
 
-Do good, O Lord, in thy goodwill unto Zion, and let the walls of Jerusalem be built. Then thou shalt be pleased with the sacrifice of righteousness, ablations, and burntofferings; then shall they lay bullocks upon thine altar.
+Do good, O Lord, in thy goodwill unto Zion, and let the walls of Jerusalem be built. Then thou shalt be pleased with the sacrifice of righteousness, ablations, and burnt offerings; then shall they lay bullocks upon thine altar.
 
 =*And giving up the censer, and bowing his head, he says to the deacon:*=
 
@@ -664,7 +664,7 @@ For our deliverance from all tribulation, wrath, danger, and necessity, let us p
 
 =*Prayer of the Prothesis, after placing the divine Gifts on the holy table:*=
 
-O Lord our God, who hast created us, and hast brought us into this life, who hast shown us the way to salvation, and hast bestowed upon us the revelation of heavenly mysteries, thou art He who hath placed us in this service by the power of thy Holy Spirit. Be pleased, therefore, O Lord, that we may be servitors of thy new Covenant, ministers of thy holy Mysteries. Accept us who draw nigh to thy holy Altar, according to the multitude of thy mercy, that we may be worthy to offer unto thee this rational and bloodless sacrifice for our sins and for the ignorance of thy people, which do thou accept upon thy holy, and most heavenly, and ideal Altar for an odor of sweetness, and send down upon us in return the grace of thy Holy Spirit. Look down upon us, O God, and behold this our worship, and accept it as thou didst accept the gifts of Abel, the sacrifices of Noah, the whole burntofferings of Abraham, the priestly offices of Moses and Aaron, the peace-offerings of Samuel. Even as thou didst accept from the holy Apostles this true worship, so also do thou in thy loving-kindness, O Lord, accept from the hands of us sinners these gifts, that having been vouchsafed blamelessly to minister at thy holy Altar, we may find the reward of faithful and wise stewards, in the fearful day of thy just retribution.
+O Lord our God, who hast created us, and hast brought us into this life, who hast shown us the way to salvation, and hast bestowed upon us the revelation of heavenly mysteries, thou art He who hath placed us in this service by the power of thy Holy Spirit. Be pleased, therefore, O Lord, that we may be servitors of thy new Covenant, ministers of thy holy Mysteries. Accept us who draw nigh to thy holy Altar, according to the multitude of thy mercy, that we may be worthy to offer unto thee this rational and bloodless sacrifice for our sins and for the ignorance of thy people, which do thou accept upon thy holy, and most heavenly, and ideal Altar for an odor of sweetness, and send down upon us in return the grace of thy Holy Spirit. Look down upon us, O God, and behold this our worship, and accept it as thou didst accept the gifts of Abel, the sacrifices of Noah, the whole burnt offerings of Abraham, the priestly offices of Moses and Aaron, the peace-offerings of Samuel. Even as thou didst accept from the holy Apostles this true worship, so also do thou in thy loving-kindness, O Lord, accept from the hands of us sinners these gifts, that having been vouchsafed blamelessly to minister at thy holy Altar, we may find the reward of faithful and wise stewards, in the fearful day of thy just retribution.
 
 {{text_align=center}}
 =*Deacon:*=
@@ -745,9 +745,9 @@ He is and shall be.
 
 The doors, the doors! In wisdom let us attend.
 
-=*The priest lifts the aer and holds it overthe holy Gifts. If several priests are serving, then they I ift the holy aer and hold it over the holy Gifts and wave it saying to themselves the Confession of Faith, as do the people.*=
+=*The priest lifts the aer and holds it over the holy Gifts. If several priests are serving, then they lift the holy aer and hold it over the holy Gifts and wave it saying to themselves the Confession of Faith, as do the people.*=
 
-I believe in one God the Father almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the onlybegotten, begotten of the Father before all ages, Light of Light, true God of true God, begotten, not made, of one essence with the Father, by whom all things were made, Who for us men and for our salvation came down from heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man; and was crucified also for us under Pontius Pilate, and suffered and was buried; and the third day He rose again according to the Scriptures; and ascended into heaven and sitteth at the right hand of the Father. And He shall come again with glory to judge the living and the dead; of His kingdom there shall be no end. And in the Holy Spirit, the Lord, the Giver of life, Who proceedeth from the Father, Who with the Father and the Son together is worshipped and glorified, Who spake by the prophets. In one Holy Catholic and Apostolic Church; I acknowledge one baptism for the forgiveness of sins; I look for the resurrection of the dead, and the life of the age to come. Amen.
+I believe in one God the Father almighty, Maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the Son of God, the only-begotten, begotten of the Father before all ages, Light of Light, true God of true God, begotten, not made, of one essence with the Father, by whom all things were made, Who for us men and for our salvation came down from heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man; and was crucified also for us under Pontius Pilate, and suffered and was buried; and the third day He rose again according to the Scriptures; and ascended into heaven and sitteth at the right hand of the Father. And He shall come again with glory to judge the living and the dead; of His kingdom there shall be no end. And in the Holy Spirit, the Lord, the Giver of life, Who proceedeth from the Father, Who with the Father and the Son together is worshipped and glorified, Who spake by the prophets. In one Holy Catholic and Apostolic Church; I acknowledge one baptism for the forgiveness of sins; I look for the resurrection of the dead, and the life of the age to come. Amen.
 
 {{text_align=center}}
 =*Deacon:*=
@@ -758,7 +758,7 @@ Let us stand aright. Let us stand with fear. Let us attend, that we may offer th
 
 =*The priest, having taken the aer from off the holy Things, kissed it, and laid it to one side, says:*= The grace of our…
 
-=*The deacon, having made a reverence, goes into the sanctuary, and taking a fan, devoutly fans the holythings. If there are no fans, he does this with one of the veils:*=
+=*The deacon, having made a reverence, goes into the sanctuary, and taking a fan, devoutly fans the holy Things. If there are no fans, he does this with one of the veils:*=
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -810,7 +810,7 @@ Holy, Holy, Holy, Lord of Sabaoth, heaven and earth are full of thy glory. Hosan
 {{text_align=center}}
 =*The priest prays:*=
 
-With these blessed Powers, O Master, Lover of man, we sinners also do cry out and say, Holy art thou, in truth, and all-holy, and there is no measure to the magnificence of thy holiness, and holy art thou in all thy works, for in righteousness and true judgment hast thou brought about all things for us. When thou hadst fashioned man, taking dust from the earth, and hadst honored him with thine own image, O God, thou ‘didst set him in a paradise of plenty, promising him life immortal and the enjoyment of eternal good things in the observance of thy commandnients. But when he disobeyed thee, the true God, who had created him, and was led astray by the deceit of the serpent, and was slain by his own trespasses, thou didst banish him, in thy righteous judgment, O God, from Paradise into this world, and didst turn him back to the earth from which he was taken, dispensing salvation for him through regeneration, which is in thy Christ Himself. Yet thou didst not turn thyself away till the end from thy creature which thou hadst made, O Good One, neither didst thou forget the work of thy hands, but thou didst look upon him in divers manners, through thy tenderhearted mercy. Thou didst send forth prophets; thou hast wrought mighty works through the saints who in every generation have been well-pleasing unto thee; thou didst speak to us by the mouths of thy servants the prophets, who foretold to us the salvation which was to come; thou didst give the Law as an help; thou didst appoint guardian angels. And when the fulness of time was come, thou didst speak unto us through thy Son Himself, by whom also thou madest the ages; Who, being the brightness of thy glory, and the express image of thy person, and upholding all things by the word of His power, deemed it not robbery to be equal to thee, the God and Father. But albeit He was God before the ages, yet He appeared upon earth and sojourned among men; and was incarnate of a holy Virgin, and did ’ empty Himself, taking on the form of a servant, and becoming conformed to the body of our humility, that He might make us conformed to the image of His glory. For as by man sin entered the world, and by sin death, so thine Only-begotten Son, Who is in thy bosom, God and Father, was well-pleased to be born of a woman, the holy Theotokos and Ever-virgin Mary, to be born under the Law, that He might condemn sin in His flesh, that they who were dead in Adam might be made alive in thy Christ Himself, and, becoming a citizen in this world, and giving ordinances of salvation, He removed from us the delusion of idols and brought us unto a knowledge of thee, the true God and Father, having won us unto Himself for His own people, a royal priesthood, a holy nation, and being purified with water, and sanctified by the Holy Spirit, He gave Himself a ransom to Death, whereby we were held, sold under sin. And having descended into hell through the Cross, that He might fill all things with Himself, He loosed the pains of death, and rose again from the dead on the third day, making a way for all flesh unto the resurrection from the dead - for it was not possible that the Author of life should be holden of corruption - that He might be the first-fruits of those who have fallen asleep, the first-born from the dead, that He might be all, being first in all. And, ascending into heaven, He sat down at the right hand of thy majesty on high, and He shall return to render unto everyone according to his works. And He hath left with us as remembrances of His saving Passion these Things which we have set forth according to His commandment. For when He was about to go forth to His voluntary, and celebrated, and life-creating death, in the night in which He gave Himself up for the life of the world, He took bread in His holy and immaculate hands, and when He had shown it unto thee, the God and Father, and given thanks, and blessed it, and hallowed it, and broken it
+With these blessed Powers, O Master, Lover of man, we sinners also do cry out and say, Holy art thou, in truth, and all-holy, and there is no measure to the magnificence of thy holiness, and holy art thou in all thy works, for in righteousness and true judgment hast thou brought about all things for us. When thou hadst fashioned man, taking dust from the earth, and hadst honored him with thine own image, O God, thou ‘didst set him in a paradise of plenty, promising him life immortal and the enjoyment of eternal good things in the observance of thy commandments. But when he disobeyed thee, the true God, who had created him, and was led astray by the deceit of the serpent, and was slain by his own trespasses, thou didst banish him, in thy righteous judgment, O God, from Paradise into this world, and didst turn him back to the earth from which he was taken, dispensing salvation for him through regeneration, which is in thy Christ Himself. Yet thou didst not turn thyself away till the end from thy creature which thou hadst made, O Good One, neither didst thou forget the work of thy hands, but thou didst look upon him in divers manners, through thy tenderhearted mercy. Thou didst send forth prophets; thou hast wrought mighty works through the saints who in every generation have been well-pleasing unto thee; thou didst speak to us by the mouths of thy servants the prophets, who foretold to us the salvation which was to come; thou didst give the Law as an help; thou didst appoint guardian angels. And when the fulness of time was come, thou didst speak unto us through thy Son Himself, by whom also thou madest the ages; Who, being the brightness of thy glory, and the express image of thy person, and upholding all things by the word of His power, deemed it not robbery to be equal to thee, the God and Father. But albeit He was God before the ages, yet He appeared upon earth and sojourned among men; and was incarnate of a holy Virgin, and did empty Himself, taking on the form of a servant, and becoming conformed to the body of our humility, that He might make us conformed to the image of His glory. For as by man sin entered the world, and by sin death, so thine Only-begotten Son, Who is in thy bosom, God and Father, was well-pleased to be born of a woman, the holy Theotokos and Ever-virgin Mary, to be born under the Law, that He might condemn sin in His flesh, that they who were dead in Adam might be made alive in thy Christ Himself, and, becoming a citizen in this world, and giving ordinances of salvation, He removed from us the delusion of idols and brought us unto a knowledge of thee, the true God and Father, having won us unto Himself for His own people, a royal priesthood, a holy nation, and being purified with water, and sanctified by the Holy Spirit, He gave Himself a ransom to Death, whereby we were held, sold under sin. And having descended into hell through the Cross, that He might fill all things with Himself, He loosed the pains of death, and rose again from the dead on the third day, making a way for all flesh unto the resurrection from the dead - for it was not possible that the Author of life should be holden of corruption - that He might be the first-fruits of those who have fallen asleep, the first-born from the dead, that He might be all, being first in all. And, ascending into heaven, He sat down at the right hand of thy majesty on high, and He shall return to render unto everyone according to his works. And He hath left with us as remembrances of His saving Passion these Things which we have set forth according to His commandment. For when He was about to go forth to His voluntary, and celebrated, and life-creating death, in the night in which He gave Himself up for the life of the world, He took bread in His holy and immaculate hands, and when He had shown it unto thee, the God and Father, and given thanks, and blessed it, and hallowed it, and broken it
 
 {{text_align=center}}
 =*And exclaiming, he says this:*=
@@ -945,7 +945,7 @@ May the Lord God remember thee in His kingdom always, now and ever, and unto age
 {{text_align=center}}
 =*The priest prays:*=
 
-And as for us all, partakers of the one Bread and of the Cup, do thou unite to one another unto communion of the one Holy Spirit, and make none of us to partake of the holy Body and Blood of thy Christ unto judgment or unto condemnation, but that we may find mercy and grace with all the Saints who- have ever been well-pleasing unto thee: Forefathers, Fathers, Patriarchs, Prophets, Apostles, Preachers, Evangelists, Martyrs, Confessors, Teachers, and with every righteous spirit in faith made perfect,
+And as for us all, partakers of the one Bread and of the Cup, do thou unite to one another unto communion of the one Holy Spirit, and make none of us to partake of the holy Body and Blood of thy Christ unto judgment or unto condemnation, but that we may find mercy and grace with all the Saints who have ever been well-pleasing unto thee: Forefathers, Fathers, Patriarchs, Prophets, Apostles, Preachers, Evangelists, Martyrs, Confessors, Teachers, and with every righteous spirit in faith made perfect,
 
 {{text_align=center}}
 =*And taking the censer, the priest exclaims:*=
@@ -972,11 +972,11 @@ And remember all those who have fallen asleep heretofore in the hope of resurrec
 
 =*And he remembers whom he will of those who have fallen asleep by name:*=
 
-=(=For the repose and f orgiveness of the soul of thy servant, name, in a place of light whence sorrow and sighing are fled away. Give them rest, O our God,…=)=
+=(=For the repose and forgiveness of the soul of thy servant, name, in a place of light whence sorrow and sighing are fled away. Give them rest, O our God,…=)=
 
 And give them rest where the light of thy face watcheth over them.
 
-Again we pray thee, remember, O Lord, the Holy Catholic and Apostolic Church, which is from one end of the world to the other, and give peace to Her whom thou hast purchased with the precious Blood of thy Christ, and establish thou this holy house, even unto the consumation of the age. Remember, O Lord, those who have offered unto thee these Gifts, and those for whom, and through whom, and the ends whereunto they are offered. Remember, O Lord, those who bear fruit and do good works in thy holy churches, and who remember the needy; requite them with thy rich and heavenly gifts; give them things heavenly for things earthly, things eternal for things temporal, things incorruptible for things corruptible. Remember, O Lord, those in the deserts, the mountains, and in the caverns and pits of the earth. Remember, O Lord, all those who continue in virginity and devotion, and in asceticism and a sober way of life. Remember, O Lord, the President =*(or title of the highest civil authority)*=, all civil authorities, and the armed forces; grant them peaceful times, that we also in their tranquility may lead a calm and quiet life in all piety and sobriety. In thy goodness guard those that are good, and make good those that are evil, by thy lovingkindness. Remember, O Lord, the people present, those that for good cause are absent, and have mercy on them and on us, according to the multitude of thy mercies. Fill their garners with every good thing; guard their marriage bond in peace and in oneness of mind; rear the infants; train the young; support the aged; encourage the fainthearted; gather together the scattered, and lead back those who wander astray, and join them to thy Holy Catholic and Apostolic Church. Free those who are vexed by unclean spirits; travel with those that journey by land, by sea, and by air; protect the widows; defend the orphans; deliver the captives; heal the sick. And those that are under trial, in the mines, in exile, in bitter bondage, in every tribulation, necessity, and danger, do thou remember, O God. And all those that are in need of thy great goodness of heart, and those also who love us, and those who hate us, and those who have commanded us the unworthy to pray for them, do thou remember, O Lord our God, and all thy people, and upon all pour out thy rich mercy, granting to all their petitions which are unto salvation. And those whom we through ignorance or forgetfulness or the multitude of names have not remembered, do thou thyself remember, O God, who knowest the age and name of each, and knowest every man even from his mother’s womb. For thou art the Helper of the helpless, the Hope of the hopeless, the Savior of the storm-tossed, the Haven of the voyager, the Physician of the sick. Be thou thyself all things to all men, O thou who knowest every man, his petitions, each house and its need. Deliver, O Lord, this city and every city (or this village, or this abode), and country from famine, pestilence, earthquake, flood, fire, the sword, foreign invasion, and civil war.
+Again we pray thee, remember, O Lord, the Holy Catholic and Apostolic Church, which is from one end of the world to the other, and give peace to Her whom thou hast purchased with the precious Blood of thy Christ, and establish thou this holy house, even unto the consummation of the age. Remember, O Lord, those who have offered unto thee these Gifts, and those for whom, and through whom, and the ends whereunto they are offered. Remember, O Lord, those who bear fruit and do good works in thy holy churches, and who remember the needy; requite them with thy rich and heavenly gifts; give them things heavenly for things earthly, things eternal for things temporal, things incorruptible for things corruptible. Remember, O Lord, those in the deserts, the mountains, and in the caverns and pits of the earth. Remember, O Lord, all those who continue in virginity and devotion, and in asceticism and a sober way of life. Remember, O Lord, the President =*(or title of the highest civil authority)*=, all civil authorities, and the armed forces; grant them peaceful times, that we also in their tranquility may lead a calm and quiet life in all piety and sobriety. In thy goodness guard those that are good, and make good those that are evil, by thy lovingkindness. Remember, O Lord, the people present, those that for good cause are absent, and have mercy on them and on us, according to the multitude of thy mercies. Fill their garners with every good thing; guard their marriage bond in peace and in oneness of mind; rear the infants; train the young; support the aged; encourage the fainthearted; gather together the scattered, and lead back those who wander astray, and join them to thy Holy Catholic and Apostolic Church. Free those who are vexed by unclean spirits; travel with those that journey by land, by sea, and by air; protect the widows; defend the orphans; deliver the captives; heal the sick. And those that are under trial, in the mines, in exile, in bitter bondage, in every tribulation, necessity, and danger, do thou remember, O God. And all those that are in need of thy great goodness of heart, and those also who love us, and those who hate us, and those who have commanded us the unworthy to pray for them, do thou remember, O Lord our God, and all thy people, and upon all pour out thy rich mercy, granting to all their petitions which are unto salvation. And those whom we through ignorance or forgetfulness or the multitude of names have not remembered, do thou thyself remember, O God, who knowest the age and name of each, and knowest every man even from his mother’s womb. For thou art the Helper of the helpless, the Hope of the hopeless, the Savior of the storm-tossed, the Haven of the voyager, the Physician of the sick. Be thou thyself all things to all men, O thou who knowest every man, his petitions, each house and its need. Deliver, O Lord, this city and every city (or this village, or this abode), and country from famine, pestilence, earthquake, flood, fire, the sword, foreign invasion, and civil war.
 
 {{text_align=center}}
 =*And the priest exclaims:*=
@@ -1034,7 +1034,7 @@ For our deliverance from all tribulation, wrath, danger and necessity, let us pr
 {{text_align=center}}
 =*The priest prays:*=
 
-O our God, the God of salvation, do thou teach us how we may worthily give thanks unto thee, for thy benefits, which thou hast done and which thou dost do for us. Do thou, O our God, who acceptest these Gifts, purify us from every polution of flesh and spirit, and teach us to perfect holiness in thy fear; that we, in the witness of a pure conscience, receiving a portion of thy Holy Things, may be made one with the holy Body and Blood of thy Christ; and that having received them worthily, we may have Christ dwelling in our hearts and may become a temple of thy Holy Spirit. Yea, O our God, make none of us blameworthy of these thy dread and heavenly Mysteries, or infirm in soul or in body, by partaking unworthily of them, but grant us even unto our last breath, worthily to receive a portion of thy Holy Things, as provision on the way to life eternal, as an acceptable defense at the fearful judgment seat of thy Christ, that we also, together with all the Saints, who in all ages have been well-pleasing unto thee, may be made partakers of thine eternal good things, which thou hast prepared for those who love thee, O Lord.
+O our God, the God of salvation, do thou teach us how we may worthily give thanks unto thee, for thy benefits, which thou hast done and which thou dost do for us. Do thou, O our God, who acceptest these Gifts, purify us from every pollution of flesh and spirit, and teach us to perfect holiness in thy fear; that we, in the witness of a pure conscience, receiving a portion of thy Holy Things, may be made one with the holy Body and Blood of thy Christ; and that having received them worthily, we may have Christ dwelling in our hearts and may become a temple of thy Holy Spirit. Yea, O our God, make none of us blameworthy of these thy dread and heavenly Mysteries, or infirm in soul or in body, by partaking unworthily of them, but grant us even unto our last breath, worthily to receive a portion of thy Holy Things, as provision on the way to life eternal, as an acceptable defense at the fearful judgment seat of thy Christ, that we also, together with all the Saints, who in all ages have been well-pleasing unto thee, may be made partakers of thine eternal good things, which thou hast prepared for those who love thee, O Lord.
 
 {{text_align=center}}
 =*Deacon:*=
@@ -1121,7 +1121,7 @@ Attend, O Lord Jesus Christ our God, from thy holy dwelling place and from the g
 
 =*Then the priest, and likewise the deacon in the place where he stands, bows and says silently thrice:*=
 
-O God, cleanse thou me a sinner and have mercy. on me.
+O God, cleanse thou me a sinner and have mercy on me.
 
 =*When the deacon sees the priest stretch out his hands and touch the holy Bread in order to make the holy elevation, he exclaims:*=
 
@@ -1255,7 +1255,7 @@ Impart unto me, Master, the precious and holy Blood of our Lord and God and Savi
 {{text_align=center}}
 =*And the priest says:*=
 
-Unto thee, the servant of God, the deacon, =*Name,*= is imparted the precious and holy Blood of our Lord and God and Savior Jesus Christ, unto forgiveness of thy sins .and unto life eternal.
+Unto thee, the servant of God, the deacon, =*Name,*= is imparted the precious and holy Blood of our Lord and God and Savior Jesus Christ, unto forgiveness of thy sins and unto life eternal.
 
 =*When the deacon has partaken, the priest says:*=
 
@@ -1268,9 +1268,9 @@ This hath touched thy lips, and shall take away thy transgressions and cleanse t
 {{text_align=center}}
 *Choir:*
 
-Blessed is he that cometh in the name of the Lord.God is the Lord that hath revealed Himself unto us.
+Blessed is he that cometh in the name of the Lord. God is the Lord that hath revealed Himself unto us.
 
-=*Those who wish to communicate shall then approach. They come one by one, and they make a reverence with all. contrition and fear, holding their hands folded on their breast. Thus each receives the divine Mysteries.*=
+=*Those who wish to communicate shall then approach. They come one by one, and they make a reverence with all contrition and fear, holding their hands folded on their breast. Thus each receives the divine Mysteries.*=
 
 =*The priest says on communicating each one:*=
 
@@ -1288,7 +1288,7 @@ Having beheld the Resurrection of Christ, let us bow down before the holy Lord J
 
 Shine, shine, O New Jerusalem, for the glory of the Lord hath risen upon thee. Dance and rejoice, O Zion, and, thou, O pure Theotokos, exult in the rising of Him thou didst bear.
 
-O great and holiest Pascha, Christ, ) Wisdom and Word of God and Power, grant us truly to partake of thee in the day without evening of thy kingdom.
+O great and holiest Pascha, Christ, Wisdom and Word of God and Power, grant us truly to partake of thee in the day without evening of thy kingdom.
 
 =*He wipes the diskos thoroughly with the holy sponge, with heed and reverence, saying these words:*=
 
@@ -1341,7 +1341,7 @@ Having asked that the whole day be perfect, holy, peaceful, and sinless, let us 
 {{text_align=center}}
 =*The Prayer of Thanksgiving*=
 
-We give thanks unto thee, O Lord our God for the participation in thy holy, immaculate, immo;tal and heavenly Mysteries, which thou hast given unto us for the benefit and sanctification and healing of our souls and bodies. Do thou thyself, O Master of all, grant that the communion of the holy Body and Blood of thy Christ may be for us unto faith unashamed, unto love without hypocrisy, unto fullness of wisdom, unto the healing of soul and body, unto the averting of every adversary, unto the accomplishment of thy commandments, unto an acceptable defense at the fearful judgment seat of Christ.
+We give thanks unto thee, O Lord our God for the participation in thy holy, immaculate, immortal and heavenly Mysteries, which thou hast given unto us for the benefit and sanctification and healing of our souls and bodies. Do thou thyself, O Master of all, grant that the communion of the holy Body and Blood of thy Christ may be for us unto faith unashamed, unto love without hypocrisy, unto fullness of wisdom, unto the healing of soul and body, unto the averting of every adversary, unto the accomplishment of thy commandments, unto an acceptable defense at the fearful judgment seat of Christ.
 
 =*The priest, having folded the antimension, and holding upright the holy Gospel Book, makes the sign of the Cross with it over the antimension.*=
 
@@ -1370,7 +1370,7 @@ Blessing those that bless thee, O Lord, and sanctifying those that trust in thee
 {{text_align=center}}
 =*Then:*=
 
-Blessed be the name… =*thrice, and Psalm 33*=, 1 will bless the Lord…
+Blessed be the name… =*thrice, and Psalm 33*=, I will bless the Lord…
 
 The prayer is said, the deacon standing to the right before the icon of Christ the Master, holding his orarion, and with his head bowed until the end of the prayer. Having finished the prayer, the priest enters through the holy doors and goes forth to the prothesis table and says the following prayer:
 
@@ -1397,7 +1397,7 @@ Glory to thee, O Christ God, our Hope, glory to thee.
 {{text_align=center}}
 =*Priest:*=
 
-May Christ our true God, through the intercessions of His all-immaculate Mother =*(and the rest)*=, of our father among the Saints, Basil the Great, Archbishop of Caesaria in Cappodocia, and =*of names of the saint of the day and of the temple,*= and of all the Saints, have mercy on us and save us, for He is good and the Lover of man.
+May Christ our true God, through the intercessions of His all-immaculate Mother =*(and the rest)*=, of our father among the Saints, Basil the Great, Archbishop of Caesarea in Cappadocia, and =*of names of the saint of the day and of the temple,*= and of all the Saints, have mercy on us and save us, for He is good and the Lover of man.
 
 {{text_align=center}}
 =*The choir sings the Many Years.*=

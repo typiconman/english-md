@@ -159,7 +159,7 @@ To Him that smote great kings; for His mercy endureth for ever.
 
 =*Response:*= Alleluia! Alleluia! For His mercy endureth for ever, Alleluia.
 
-And slew migbty kings; for His mercy endureth for ever.
+And slew mighty kings; for His mercy endureth for ever.
 
 =*Response:*= Alleluia! Alleluia! For His mercy endureth for ever, Alleluia.
 

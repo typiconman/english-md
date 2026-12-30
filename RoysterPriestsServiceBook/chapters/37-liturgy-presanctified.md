@@ -113,7 +113,7 @@ For to thee belong all glory, honor, and worship, to the Father, and to the Son,
 
 O Lord, Lord, who upholdest all things in the most pure hollow of thy hand, who art long-suffering toward us all, and repentest thee at our wickedness, remember thy compassion and thy mercy. Look upon us with thy goodness; grant unto us also by thy grace, through the remainder of the present day, to avoid the divers subtle snares of the Evil One, and keep our lives unassailed, through the grace of thine all-holy Spirit.
 
-Through the mercy and love of man of thine onlybegotten Son, with whom thou art blessed, together with thine all-holy, and good, and life-creating Spirit, now and ever, and unto ages of ages. Amen.
+Through the mercy and love of man of thine only-begotten Son, with whom thou art blessed, together with thine all-holy, and good, and life-creating Spirit, now and ever, and unto ages of ages. Amen.
 
 {{text_align=center}}
 =*Sixth Prayer*=
@@ -197,7 +197,7 @@ For to thee belong all glory, honor and worship, to the Father, and to the Son, 
 
 =*And after the exclamation, the 18th kathisma is read:*= Unto the Lord did I cry when I was afflicted… a=*nd reverences are made at*= Alleluia. =*At each antiphon, there is a little litany by the deacon with an exclamation by the priest.*=
 
-=*At the beginning of the kathisma, the priest comes to the prothesis and takes the presanctified Bread from the artophorion, and places it with great reverence on the holy diskos. He then pours wine and water into the holy cup as usual, but he says nothing. Taking the censer, he censes the star-cover and veils, and covers them, saying nothing at all except,*= Through the prayers of our holy fathers, Lord Jesus Christ our God, have mercy on us. =The Gif ts are presanctified, and the sacrificed is accomplished.=
+=*At the beginning of the kathisma, the priest comes to the prothesis and takes the presanctified Bread from the artophorion, and places it with great reverence on the holy diskos. He then pours wine and water into the holy cup as usual, but he says nothing. Taking the censer, he censes the star-cover and veils, and covers them, saying nothing at all except,*= Through the prayers of our holy fathers, Lord Jesus Christ our God, have mercy on us. =The Gifts are presanctified, and the sacrificed is accomplished.=
 
 ---
 
@@ -256,7 +256,7 @@ Remembering our all-holy, immaculate, most blessed, and glorious Lady, Theotokos
 {{text_align=center}}
 =*Prayer of the Third Antiphon*=
 
-O Lord our God, remember us thy sinful and unprofitable servants when we call upon thy holy (, venerable) name, and put us not to shame in our expectation of thy mercy, but grant us, OLord, all our petitions which are unto salvation, and make us worthy to love and fear thee with all our hearts, and to do thy will in all things.
+O Lord our God, remember us thy sinful and unprofitable servants when we call upon thy holy (, venerable) name, and put us not to shame in our expectation of thy mercy, but grant us, O Lord, all our petitions which are unto salvation, and make us worthy to love and fear thee with all our hearts, and to do thy will in all things.
 
 {{text_align=center}}
 =*Exclamation:*=
@@ -373,7 +373,7 @@ Let my prayer be directed as incense before thee.
 
 The lifting up of my hands as an evening sacrifice.
 
-=*It should be noted that when the reader sings*= Let my prayer be directed as incense before thee, =*all the people in the temple and in the sanctuary remain on their knees in prayer. When he begins*= The lifting up of my hands… =*they stand. At the singing of*= Let my prayer be directed… =*after the other verses, all those on the same side as the choir singing, stand, while the other choir and the people on the corresponding side kneel. The priest, standing before the holy table in the sanctuary, takes the censer and censes. When they sing*= Incline not my heart…, =*he goes to the prothesis and censes the Presanctif ied Gifts. At the last Let my prayer be directed, he gives up the censer and he himself kneels praying.*=
+=*It should be noted that when the reader sings*= Let my prayer be directed as incense before thee, =*all the people in the temple and in the sanctuary remain on their knees in prayer. When he begins*= The lifting up of my hands… =*they stand. At the singing of*= Let my prayer be directed… =*after the other verses, all those on the same side as the choir singing, stand, while the other choir and the people on the corresponding side kneel. The priest, standing before the holy table in the sanctuary, takes the censer and censes. When they sing*= Incline not my heart…, =*he goes to the prothesis and censes the Presanctified Gifts. At the last Let my prayer be directed, he gives up the censer and he himself kneels praying.*=
 
 ---
 
@@ -416,7 +416,7 @@ Again we pray for our \[lord, the Most Blessed\] Metropolitan N., for our \[lord
 
 O Lord our God, accept this fervent supplication of thy servants, and have mercy on us according to the multitude of thy mercies, and send down thy compassions upon us and upon all thy people, who await of thee a rich mercy.
 
-Again we pray for the President of the United States, and for all civil authorites, and for the armed forces.
+Again we pray for the President of the United States, and for all civil authorities, and for the armed forces.
 
 =*Choir:*= Lord, have mercy. =*thrice*=
 
@@ -454,7 +454,7 @@ That the Lord may have mercy on them.
 
 =*Choir:*= Lord, have mercy.
 
-That He may instruct them in. the word of truth.
+That He may instruct them in the word of truth.
 
 =*Choir:*= Lord, have mercy.
 
@@ -562,7 +562,7 @@ As many as are preparing for illumination, depart; ye who are preparing for illu
 {{text_align=center}}
 =*First Prayer of the Faithful*=
 
-O God, great and praiseworthy, who by the lifecreating death of thy Christ, hast translated us from corruption to incorruption, do thou free all our senses from deadly passions, set over them as a good guide the understanding that is within us. And let our eyes abstain from every evil sight, our hearing be inaccessible to idle words, and our tongues be purged of unseemly speech. Make clean our I ips which praise thee, O Lord; make our hands refrain from base deeds, and to work only that which is wellpleasing to thee, fortifying our members and minds by thy grace.
+O God, great and praiseworthy, who by the life-creating death of thy Christ, hast translated us from corruption to incorruption, do thou free all our senses from deadly passions, set over them as a good guide the understanding that is within us. And let our eyes abstain from every evil sight, our hearing be inaccessible to idle words, and our tongues be purged of unseemly speech. Make clean our lips which praise thee, O Lord; make our hands refrain from base deeds, and to work only that which is well-pleasing to thee, fortifying our members and minds by thy grace.
 
 {{text_align=center}}
 =*Deacon:*=
@@ -616,7 +616,7 @@ Help us, save us, have mercy on us, and keep us, O God, by thy grace.
 {{text_align=center}}
 =*The priest exclaims:*=
 
-Through the gift of thy Christ, with whom thou art blessed, together with thine all-holy, and good, and lifecreating Spirit, now and ever, and unto ages of ages.
+Through the gift of thy Christ, with whom thou art blessed, together with thine all-holy, and good, and life-creating Spirit, now and ever, and unto ages of ages.
 
 =*Choir:*= Amen. =*And they sing:*=
 
@@ -833,7 +833,7 @@ With fear of God and faith and love, draw near.
 {{text_align=center}}
 =*The choir sings:*=
 
-I will bless the Lord at all times; his praise will be continually in my mouth. =\[=O taste the Bread of heaven and the Cup of life and see how good the Lord is. Alleluia.Alleluia. Alleluia.=\]=
+I will bless the Lord at all times; his praise will be continually in my mouth. =\[=O taste the Bread of heaven and the Cup of life and see how good the Lord is. Alleluia. Alleluia. Alleluia.=\]=
 
 =*Then there is the communion of the faithful as at the Liturgy of John Chrysostom.*=
 
@@ -901,11 +901,11 @@ For thou art our sanctification, and unto thee do we send up glory, to the Fathe
 {{text_align=center}}
 =*Prayer behind the Ambo, said aloud:*=
 
-O Almighty Master, who in wisdom hast fashioned all creation, who through thine ineffable providence and great goodness hast led us to these all-revered days for purification of souls and bodies, for restraint of passions, and for hope of the resurrection, who during the forty days didst put into the hands of thy servitor Moses the tables in letters divinely inscribed, grant unto us also, O Good One, to fight the good fight, to complete the course of the fast, to preserve the faith undivided, to crush the heads of invisible serpents, to be shown to be conquerors of sins, and, without condemnation also to attain unto and to worship the holy resurrection. For blessed and glorified is thine allhonorable and magnificent name, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages.
+O Almighty Master, who in wisdom hast fashioned all creation, who through thine ineffable providence and great goodness hast led us to these all-revered days for purification of souls and bodies, for restraint of passions, and for hope of the resurrection, who during the forty days didst put into the hands of thy servitor Moses the tables in letters divinely inscribed, grant unto us also, O Good One, to fight the good fight, to complete the course of the fast, to preserve the faith undivided, to crush the heads of invisible serpents, to be shown to be conquerors of sins, and, without condemnation also to attain unto and to worship the holy resurrection. For blessed and glorified is thine all-honorable and magnificent name, of the Father, and of the Son, and of the Holy Spirit, now and ever, and unto ages of ages.
 
 =*Choir:*= Amen.
 
-Blessed be the name of the Lord, henceforth and forever more. =*thrice*= Glory… Now and… =*and Psalm 33:*= 1 will bless the Lord at all times…
+Blessed be the name of the Lord, henceforth and forever more. =*thrice*= Glory… Now and… =*and Psalm 33:*= I will bless the Lord at all times…
 
 =*Prayer said when the Holy Things are Consumed:*=
 

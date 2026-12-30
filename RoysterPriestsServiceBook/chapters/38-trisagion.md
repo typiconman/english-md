@@ -38,7 +38,7 @@ Thy will be done on earth as it is in heaven.
 
 Give us this day our daily bread,
 
-and forgive us our trespasses as we forgive those who tresspass against us
+and forgive us our trespasses as we forgive those who trespass against us
 
 And lead us not into temptation, but deliver us from the evil one.
 
@@ -48,7 +48,7 @@ And lead us not into temptation, but deliver us from the evil one.
 
 #### St. Luke 2:29 - 32
 
-Lord, now lettest thou thy servan depart in peace, according to thy word:
+Lord, now lettest thou thy servant depart in peace, according to thy word:
 
 For mine eyes have seen thy salvation,
 

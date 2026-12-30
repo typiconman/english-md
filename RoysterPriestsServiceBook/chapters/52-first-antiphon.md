@@ -6,7 +6,7 @@ The translation of the Psalms provided here is from the *Psalter of the Seventy*
 
 #### PSALM CII 102 (103)
 
-*The verses marked with an asterisk (\*) are the verses usually sung in parishes. Those marked with a cross (\+) are additionaly recommended to be sung in the Divine Liturgy music published by St. Vladimir’s Seminary in 1982. In parishes and most monasteries the usual practice is to sing the Psalm (or selected verses) straight through, singing the Response after the first and last verses. In other places, the custom is to have a canonarch chant the verses of the Psalm (or selected verses), and have the choir/congregation sing the response after each verse.*
+*The verses marked with an asterisk (\*) are the verses usually sung in parishes. Those marked with a cross (\+) are additionally recommended to be sung in the Divine Liturgy music published by St. Vladimir’s Seminary in 1982. In parishes and most monasteries the usual practice is to sing the Psalm (or selected verses) straight through, singing the Response after the first and last verses. In other places, the custom is to have a canonarch chant the verses of the Psalm (or selected verses), and have the choir/congregation sing the response after each verse.*
 
 \*Bless the Lord, O my soul,
 
@@ -102,7 +102,7 @@ It is that they may be utterly destroyed unto ages of ages; but Thou art Most Hi
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-For lo, Thine enemies, O Lord, for lo, Thine enemies shall perish; and scattered shall be all thev that work iniquity.
+For lo, Thine enemies, O Lord, for lo, Thine enemies shall perish; and scattered shall be all they that work iniquity.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -198,7 +198,7 @@ Come and see the works of the Lord, how awesome He is in His counsels, more than
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-He turneth the sea into dry land; in the river shallthey pass through on foot.
+He turneth the sea into dry land; in the river shall they pass through on foot.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -238,7 +238,7 @@ Whole-burnt offerings full of marrow will I offer unto Thee, with incense and ra
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-Come and hear, and I will declare unto you, all ye that fear God, what tbings He hatb done for my soul.
+Come and hear, and I will declare unto you, all ye that fear God, what things He hath done for my soul.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -312,13 +312,13 @@ Glory be to the Father and to the Son, and to the Holy Spirit, now and ever and 
 
 *The verses marked with an asterisk (\*) are normally sung in parish practice. Whether the entire Psalm is sung or only select verses, the usual practice is for the choir/congregation to sing the Psalm verses with alternating verses straight through like a hymn. Alternatively, there may be two choirs, one singing the Psalm verse while the other (together with the congregation) sings the responses, or the canonarch may intone the Psalm verse while the choir/congregation sings the response after each verse.*
 
-#### PSALM XVIII. I8 (19)
+#### PSALM XVIII. 18 (19)
 
 \*The heavens declare the glory of God, and the ament proclaimeth the work of His hands.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!\*
 
-Day unto day poureth forth speech, and night unto ight proclaimeth knowledge.
+Day unto day poureth forth speech, and night unto night proclaimeth knowledge.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -354,7 +354,7 @@ More to be desired than gold and much precious stone, and sweeter than honey and
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-Yea, for Thy servant keepetb them; in keeping them there is much reward.
+Yea, for Thy servant keepeth them; in keeping them there is much reward.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -396,7 +396,7 @@ Glory be to the Father and to the Son, and to the Holy Spirit, now and ever and 
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-In Thee have our fathers hoped; they hoped, and u didst deliver them.
+In Thee have our fathers hoped; they hoped, and Thou didst deliver them.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -404,7 +404,7 @@ Unto Thee they cried, and were saved; in Thee they hoped, and were not brought t
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-But as for me, I am a worm, and not a man, a reproach of men, and the outcast of the people. All that look upon me have laughed me to scorn; they have spoken with their lips and have wagged eir heads:
+But as for me, I am a worm, and not a man, a reproach of men, and the outcast of the people. All that look upon me have laughed me to scorn; they have spoken with their lips and have wagged their heads:
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -416,7 +416,7 @@ For Thou art He that drewest me forth from the womb; my hope from the breasts of
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-On Thee was I cast from the womb; from my other’s womb, Thou art my God.
+On Thee was I cast from the womb; from my mother’s womb, Thou art my God.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -472,23 +472,23 @@ For He hath not set at nought nor abhorred the supplications of the pauper, nor 
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-From Thee is my praise; in the great church will I onfess Thee; my vows will I pay before them that fear Thee.
+From Thee is my praise; in the great church will I confess Thee; my vows will I pay before them that fear Thee.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-The poor shall eat and be filled, and they that seek e Lord shall praise Him; their hearts shall live for ever and ever.
+The poor shall eat and be filled, and they that seek the Lord shall praise Him; their hearts shall live for ever and ever.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-All the ends of the earth shall remember and shall rn unto the Lord, and all the kindreds of the ations shall worship before Him.
+All the ends of the earth shall remember and shall turn unto the Lord, and all the kindreds of the nations shall worship before Him.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-For the kingdom is the Lord’s and He Himself is overeign of the nations.
+For the kingdom is the Lord’s and He Himself is sovereign of the nations.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-All they that be fat upon the earth have eaten and orshipped; all they that go down into the earth shall down before Him.
+All they that be fat upon the earth have eaten and worshipped; all they that go down into the earth shall down before Him.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -496,7 +496,7 @@ Yea, my soul liveth for Him, and my seed shall serve Him.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
-The generation that cometh shall be told of the ord, and they shall proclaim His righteousness to a people that shall be born, which the Lord hath made.
+The generation that cometh shall be told of the Lord, and they shall proclaim His righteousness to a people that shall be born, which the Lord hath made.
 
 *Response:* Through the prayers of the Theotokos, O Saviour, save us!
 
@@ -640,7 +640,7 @@ Glory be to the Father and to the Son, and to the Holy Spirit, now and ever and 
 
 ## Transfiguration of Christ
 
-#### (Slavic useage)
+#### (Slavic usage)
 
 *The usual Russian parish practice is to sing all the verses and responses straight through like a hymn*
 

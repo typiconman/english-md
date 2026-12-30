@@ -4,7 +4,7 @@
 
 1.=e.= I =THE CIRCUMCISION OF OUR LORD AND GOD AND SAVIOR JESUS CHRIST IN THE FLESH;=
 
-=And of our Father among the Saints, Basil the Great, Archbishop of Caesaria in Cappadocia.=
+=And of our Father among the Saints, Basil the Great, Archbishop of Caesarea in Cappadocia.=
 
 {{text_align=center}}
 =*Feast, Dispensation for Fish*=
@@ -32,14 +32,14 @@ My mouth shall speak wisdom; and the meditation of my heart understanding.
 
 ---
 
-5\. =a.= Of the Holy Martyrs Theopemptus and Theonas; And of the Venerable Mother Syncietice.
+5\. =a.= Of the Holy Martyrs Theopemptus and Theonas; And of the Venerable Mother Syncletice.
 
 {{text_align=center}}
 =*Dispensation for Wine and Oil*=
 
 ---
 
-6\. =g.= I. =THE HOLY THEOPHANY OF OUR LORD .G0D AND SAVIOR JESUSCHRIST=
+6\. =g.= I. =THE HOLY THEOPHANY OF OUR LORD, GOD AND SAVIOR JESUS CHRIST=
 
 {{text_align=center}}
 =*Feast, General Dispensation*=
@@ -49,19 +49,19 @@ My mouth shall speak wisdom; and the meditation of my heart understanding.
 
 The sea saw and fled; Jordan was turned back.
 
-=*Verse:*= What aileth thee, O sea, that thou didst flee, and thee, OJordan, that thou wast turned back?
+=*Verse:*= What aileth thee, O sea, that thou didst flee, and thee, O Jordan, that thou wast turned back?
 
 {{text_align=center}}
 =*At the Liturgy, the Eisodikon:*=
 
-Blessed is he that cometh in the name of the Lord; have blessed you out of the house of the Lord. God is e Lord and hath revealed Himself unto us.
+Blessed is he that cometh in the name of the Lord; have blessed you out of the house of the Lord. God is the Lord and hath revealed Himself unto us.
 
 {{text_align=center}}
 =*Instead of the Trisagion:*=
 
 As many as have been baptized into Christ have put on Christ. Alleluia.
 
-=*On the same day, at Vespers, the Great Prokeimenon, Tone 7:*= Our God hath done in heaven… =*see Vespers for onday in Bright Week.*=
+=*On the same day, at Vespers, the Great Prokeimenon, Tone 7:*= Our God hath done in heaven… =*see Vespers for Monday in Bright Week.*=
 
 ---
 
@@ -207,7 +207,7 @@ And of the Holy Martyr Neophytus; And of the Holy Martyrs Eugene, Candide, Valer
 II. =And of the Three Holy Hierarchs, the Great Bishops, Basil the Great, Gregory the Theologian, and John Chrysostom.=
 
 {{text_align=center}}
-=*Feast, Dispensation for Wine and OiI*=
+=*Feast, Dispensation for Wine and Oil*=
 
 {{text_align=center}}
 =*At Matins, Prokeimenon. Tone 4:*=

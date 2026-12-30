@@ -116,7 +116,7 @@ Thou hast wrought salvation in the midst of the earth, O God.
 =*On Saturday, the Prokeimenon,*=
 
 {{text_align=center}}
-=*Tone 8, Psalm 31:1 1, 1*=
+=*Tone 8, Psalm 31:11, 1*=
 
 Be glad in the Lord, and rejoice, ye righteous.
 

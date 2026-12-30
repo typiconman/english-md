@@ -42,7 +42,7 @@
 {{text_align=center}}
 =*At Matins, Prokeimenon, Tone 4:*=
 
-We have passed through fire and water; and thou hast rought us forth unto refreshment.
+We have passed through fire and water; and thou hast brought us forth unto refreshment.
 
 =*Verse:*= Thou hast tried us with fire, as with fire silver tried.
 

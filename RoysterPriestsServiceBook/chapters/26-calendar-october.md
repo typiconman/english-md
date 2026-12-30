@@ -118,7 +118,7 @@ V. =And of our Venerable Father John of Ryla.=
 
 21.=g=. V. Of our Venerable Father Hilarion the Great;
 
-V.On the same day the Translation of the Relics of our Venerable Father Hilarion, Bishop of Meglina.
+V. On the same day the Translation of the Relics of our Venerable Father Hilarion, Bishop of Meglina.
 
 ---
 
@@ -145,7 +145,7 @@ III =On the same day we celebrate the Holy Wonderworking Icon of the All-holy Th
 
 ---
 
-26.=b=. III Of the Holy and Glorious Great Martyr Demetrius;
+26. =b.= III Of the Holy and Glorious Great Martyr Demetrius;
 
 And the Commemoration of the Great and Frightful Earthquake;
 

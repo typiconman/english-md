@@ -74,7 +74,7 @@ Moses and Aaron among His priests, and Samuel among them that call upon His name
 =*Verse:*= Light is risen to the righteous, and gladness to the upright in heart.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear evil tidings.
 
@@ -118,7 +118,7 @@ The mouth of the righteous shall practice wisdom, and his tongue shall speak jud
 =*Verse:*= The law of his God is in his heart, and his footsteps shall not slip.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear evil tidings.
 
@@ -126,7 +126,7 @@ The righteous shall be in eternal memory; He shall not fear evil tidings.
 =*A Common Service for Hierarchs*=
 
 {{text_align=center}}
-=*Prokeimenon, Tone 7, Psalm 1 1 5:6, 3*=
+=*Prokeimenon, Tone 7, Psalm 115:6, 3*=
 
 Honorable before the Lord is the death of His saints.
 
@@ -140,7 +140,7 @@ Thy priests shall clothe themselves with righteousness, and thy saints shall rej
 =*Verse:*= For the Lord hath elected Zion; He hath chosen Her for His dwelling-place.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear the evil tidings.
 
@@ -148,21 +148,21 @@ The righteous shall be in eternal memory; He shall not fear the evil tidings.
 =*A Common Service for the Venerable Fools in Christ*=
 
 {{text_align=center}}
-=*Prokeimenon, Tone 6, Psalm 1 1 5:6, 3*=
+=*Prokeimenon, Tone 6, Psalm 115:6, 3*=
 
 Honorable before the Lord is the death of His saints.
 
 =*Verse:*= What shall I render unto the Lord for all that He hath rendered unto me?
 
 {{text_align=center}}
-=*Alleluia, Tone 6, Psalm 11 1: 1, 2*=
+=*Alleluia, Tone 6, Psalm 111: 1, 2*=
 
 Blessed is the man that feareth the Lord: He will delight greatly in His commandments.
 
 =*Verse:*= Powerful in the earth shall his seed be.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear evil tidings.
 
@@ -184,7 +184,7 @@ The righteous shall flourish like a palm tree; like the cedars of Lebanon he sha
 =*Verse:*= They that are planted in the house of the Lord shall flourish in the courts of our God.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear evil tidings.
 
@@ -228,7 +228,7 @@ Thy priests shall clothe themselves with righteousness; and thy saints shall rej
 =*Verse:*= For the Lord hath elected Zion; He hath chosen Her for His dwelling-place.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear evil tidings.
 
@@ -236,7 +236,7 @@ The righteous shall be in eternal memory; He shall not fear evil tidings.
 =*A Common Service for Priest-Martyrs*=
 
 {{text_align=center}}
-=*Prokeimenon, Tone 7, Psalm 1 1 5:6, 3*=
+=*Prokeimenon, Tone 7, Psalm 115:6, 3*=
 
 Honorable before the Lord is the death of His saints.
 
@@ -265,7 +265,7 @@ The saints shall boast in glory; they shall rejoice in their beds.
 =*Verse:*= Sing unto the Lord a new song, for the Lord hath wrought wonders.
 
 {{text_align=center}}
-=*Alleluia, Tone 6, Psalm 11 1: 1, 2*=
+=*Alleluia, Tone 6, Psalm 111: 1, 2*=
 
 Blessed is the man that feareth the Lord; He will delight greatly in His commandments.
 
@@ -316,7 +316,7 @@ I waited long upon the Lord, and He attended unto me, and He heard my prayer.
 =*Verse:*= And He led me up out of the pit of misery, and out of the miry clay.
 
 {{text_align=center}}
-=*Communion, Psalm 11 1:6, 7*=
+=*Communion, Psalm 111:6, 7*=
 
 The righteous shall be in eternal memory; He shall not fear evil tidings.
 

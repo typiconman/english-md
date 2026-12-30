@@ -2,7 +2,7 @@
 
 ## The Order of Matins in the Holy and Great 40-Day Fast
 
-=*Matins is preceded by Midnight Office, with its prostrations according to the order of the Fast, except on Saturdays. The beginning of Matins is as described at Sunday Matins. After the completion of the Six Psalms and he litany, the priest says,*= Alleluia, =*four times, with its verses, (page 55), and then, having finished the verses, he goes into the sanctuary. Then the kathisma are read according o the rule, without litanies.*=
+=*Matins is preceded by Midnight Office, with its prostrations according to the order of the Fast, except on Saturdays. The beginning of Matins is as described at Sunday Matins. After the completion of the Six Psalms and he litany, the priest says,*= Alleluia, =*four times, with its verses, (page 55), and then, having finished the verses, he goes into the sanctuary. Then the kathisma are read according to the rule, without litanies.*=
 
 =*After Psalm 50, the priest says,*= Save, O God, thy people… =*on all days except Saturdays and on the Thursday of the Great Canon. Then the canon and the rest, as prescribed in the order of ordinary Matins.*=
 

@@ -94,15 +94,15 @@ By raising Lazarus from the dead before Thy Passion, Thou didst confirm the univ
 
 Let the house of Israel now say that He is good, for His mercy endureth for ever.
 
-By raising Lazarus from the dead before Thy Passion, Thou didst confirm the universal resurrection, O Christ God! Like the children with the psalms of victory, we cry out to Thee: O Vanquisher of Death: Hosanna inthe highest! Blessed is He that comes in the name of the Lord!
+By raising Lazarus from the dead before Thy Passion, Thou didst confirm the universal resurrection, O Christ God! Like the children with the psalms of victory, we cry out to Thee: O Vanquisher of Death: Hosanna in the highest! Blessed is He that comes in the name of the Lord!
 
 Let the house of Aaron now say that He is good, for His mercy endureth for ever.
 
-By raising Lazarus from the dead before Thy Passion, Thou didst confirm the universal resurrection, O Christ God! Like the children with the psalms of victory, we cry out to Thee: O Vanquisher of Death: Hosanna inthe highest! Blessed is He that comes in the name of the Lord!
+By raising Lazarus from the dead before Thy Passion, Thou didst confirm the universal resurrection, O Christ God! Like the children with the psalms of victory, we cry out to Thee: O Vanquisher of Death: Hosanna in the highest! Blessed is He that comes in the name of the Lord!
 
 Let all that fear the Lord now say that He is good, for His mercy endureth for ever.
 
-By raising Lazarus from the dead before Thy Passion, Thou didst confirm the universal resurrection, O Christ God! Like the children with the psalms of victory, we cry out to Thee: O Vanquisher of Death: Hosanna inthe highest! Blessed is He that comes in the name of the Lord!
+By raising Lazarus from the dead before Thy Passion, Thou didst confirm the universal resurrection, O Christ God! Like the children with the psalms of victory, we cry out to Thee: O Vanquisher of Death: Hosanna in the highest! Blessed is He that comes in the name of the Lord!
 
 ## Pascha
 
@@ -118,7 +118,7 @@ So let sinners perish at the presence of God. And let the righteous be glad;
 
 Christ is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life.
 
-This is the day which the Lord hath made; let us rejoice and be glad therin
+This is the day which the Lord hath made; let us rejoice and be glad therein
 
 Christ is risen from the dead, trampling down death by death, and upon those in the tombs bestowing life.
 
@@ -144,7 +144,7 @@ I will incline mine ear unto a parable, I will unfold my problem on the psaltery
 
 O Christ God, Thou hast ascended in Glory, granting joy to Thy disciples by the promise of the Holy Spirit. Through the blessing they were assured that Thou art the Son of God, the Redeemer of the world!
 
-(Introit) God is gone us pin jubiliation, the Lord with the voice of the trumpet. O Son of God, Who hast ascended from us in glory into the Heavens, save us who chant to Thee: Alleluia!
+(Introit) God is gone up in jubilation, the Lord with the voice of the trumpet. O Son of God, Who hast ascended from us in glory into the Heavens, save us who chant to Thee: Alleluia!
 
 O Christ God, Thou hast ascended in Glory, granting joy to Thy disciples by the promise of the Holy Spirit. Through the blessing they were assured that Thou art the Son of God, the Redeemer of the world!
 
@@ -290,7 +290,7 @@ Rejoice, O Virgin Theotokos, Full of Grace! From thee hast shone the Sun of Righ
 
 ## Annunciation of the Theotokos
 
-=*On Saturdays and Sundays during Lent, and on Monday, Tuesday, or Wednesday durinig Easter Week, the Divine Liturgy is celebrated before Vespers at the usual hour.*=
+=*On Saturdays and Sundays during Lent, and on Monday, Tuesday, or Wednesday during Easter Week, the Divine Liturgy is celebrated before Vespers at the usual hour.*=
 
 =*In Slavic usage the Beatitudes are sung, in Greek usage the following:*=
 
@@ -318,7 +318,7 @@ They that trust in the Lord shall be as mount Sion; he that dwelleth at Jerusale
 
 Thou wast transfigured on the Mount, O Christ God, revealing Thy glory to Thy disciples as far as they could bear it. Let Thine everlasting light shine upon us sinners! Through the prayers of the Theotokos, O Giver of Light, glory to Thee!
 
-Mountains are round about her, and the Lord, is round about His peopple from henceforth and for evermore.
+Mountains are round about her, and the Lord, is round about His people from henceforth and for evermore.
 
 Thou wast transfigured on the Mount, O Christ God, revealing Thy glory to Thy disciples as far as they could bear it. Let Thine everlasting light shine upon us sinners! Through the prayers of the Theotokos, O Giver of Light, glory to Thee!
 
@@ -362,18 +362,18 @@ Thou wast transfigured on the Mount, O Christ God, revealing Thy glory to Thy di
 
 Ready is my heart, O God, ready is my hear; I sill sing and chant in my glory.
 
-In givine birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
+In giving birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
 
 What shall I render unto the lord for all that He hath rendered unto me?
 
-In givine birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
+In giving birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
 
-I will take the cup of ssalvation, and I will call upon the name of the Lord.
+I will take the cup of salvation, and I will call upon the name of the Lord.
 
 In giving birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
 
 (Introit) Come, let us worship and fall down before Christ, through the prayers of the Theotokos, O Son of God, save us who sing to Thee: Alleluia
 
-In givine birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
+In giving birth, thou didst preserve thy virginity! In falling asleep thou didst not forsake the world, O Theotokos! Thou was translated to life, O Mother of Life, and by thy prayers thou didst deliver our souls from death!
 
 =*It should be noted that there is scholarly opinion that the festal antiphons, as we have them, do not represent a reduction of singing (i.e. from singing an entire Psalm with its appropriate responses to just a few verses) but rather that the appointed verses were all that were ever sung. This has its basis at least in part in the example of the antiphons for the Nativity and Transfiguration in which selected verses from different Psalms are sung. On the other hand there are those who point out that the original function of the Antiphons were to accompany stational processions. That is, there would be a procession to the Great Church to celebrate the Liturgy for the day. On the way, the procession would stop at pre-appointed places or stations (such as the tomb containing the relics of the saint being commemorated on that day) where the lesser litanies would be chanted. The Antiphons, according to this understanding, accompanied the procession from station to station until it came to the Church entrance at which time “O come let us worship and fall down before Christ…” was sung as the introit, or entrance hymn. It is not our wish or intention to take sides in a scholarly discussion, to pass judgement on any particular usage, nor to edit the Tradition for future generations. It is rather to give, as completely as possible, those alternatives which are consistent with Church Tradition and which are known to have some actual historical precedent. It is our hope that in each place the People of God following their appointed clergy may offer the prayer, praise, and thanksgiving of the Divine Liturgy in an attentive and appropriate manner, and yet within the capabilities of the people in each place.*=

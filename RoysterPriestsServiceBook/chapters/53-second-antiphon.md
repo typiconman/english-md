@@ -32,7 +32,7 @@ Glory be to the Father and to the Son and to the Holy Spirit.
 
 Now and ever and unto ages of ages. Amen.
 
-Only-begotten Son and immortal Word of God Who for our salvation willed to be incarnate of the holy Theotokos and ever-virgin mary, who without change became man and was crucified; Who is one of the holy Trinity, glorified with the Father and the Holy Spirit: O Christ our God, trampling down death by death, save us!
+Only-begotten Son and immortal Word of God Who for our salvation willed to be incarnate of the holy Theotokos and ever-virgin Mary, who without change became man and was crucified; Who is one of the holy Trinity, glorified with the Father and the Holy Spirit: O Christ our God, trampling down death by death, save us!
 
 ## Typical Sunday (Greek & Antiochian Parish usage)
 
@@ -80,7 +80,7 @@ Wonderful are the surgings of the sea, wonderful on high is the Lord.
 
 *Response:* Through the prayers of all thy saints, O Saviour, save us.
 
-\*Thy testimonies are made very sure. Holiness becometh Thy house, OLord, unto length of days.
+\*Thy testimonies are made very sure. Holiness becometh Thy house, O Lord, unto length of days.
 
 *Response:* Through the prayers of all thy saints, O Saviour, save us.
 
@@ -92,7 +92,7 @@ Only-begotten Son and immortal Word of God Who for our salvation willed to be in
 
 *The verses marked with an asterisk (\*) are normally sung in parish practice. Whether the entire Psalm is sung or only select verses, the usual practice is for the choir/congregation to sing the Psalm verses with alternating verses straight through like a hymn. Alternatively, there may be two choirs, one singing the Psalm verse while the other (together with the congregation) sings the responses, or the canonarch may intone the Psalm verse while the choir/congregation sings the response after each verse.*
 
-#### PSALM CXV. 115 (116 v.10-19
+#### PSALM CXV. 115 (116 v.10-19)
 
 \*I believed, wherefore I spake; I was humbled exceedingly.
 
@@ -118,7 +118,7 @@ Precious in the sight of the Lord is the death of His saints.
 
 *Response:* O Sone of God who sat upon the foal, save us who sing to Thee: Alleluia!
 
-OLord, I am Thy servant; I am Thy servant and the son of Thy handmaid.
+O Lord, I am Thy servant; I am Thy servant and the son of Thy handmaid.
 
 *Response:* O Sone of God who sat upon the foal, save us who sing to Thee: Alleluia!
 
@@ -152,7 +152,7 @@ Only-begotten Son and immortal Word of God Who for our salvation willed to be in
 
 *Response:* O Son of God who arose from the dead, save us who sing to Thee: Alleluia!
 
-\*Let the peoples give Thee praise, OGod, let all the peoples praise Thee.
+\*Let the peoples give Thee praise, O God, let all the peoples praise Thee.
 
 *Response:* O Son of God who arose from the dead, save us who sing to Thee: Alleluia!
 
@@ -242,39 +242,39 @@ Only-begotten Son and immortal Word of God Who for our salvation willed to be in
 
 \*The Lord hear thee in the day of affliction; the name of the God of Jacob defend thee.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 \*Let Him send forth unto thee help from His sanctuary, and out of Sion let Him help thee.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 \*Let Him remember every sacrifice of thine, and whole-burnt offering let Him fatten.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 The Lord grant thee according to thy heart, and I all thy purposes.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 We will rejoice in Thy salvation, and in the name of the Lord our God shall we be magnified, the Lord fulfil all thy requests.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 Now have I known that the Lord hath saved is anointed one; He will hearken unto him out of is holy heaven; in mighty deeds is the salvation of His right hand.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 Some trust in chariots, and some in horses, but we will call upon the name of the Lord our God.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 They have been fettered and have fallen, but we risen and are set upright.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
-OLord, save the king, and hearken unto us in the ay when we call upon Thee.
+O Lord, save the king, and hearken unto us in the day when we call upon Thee.
 
-*Response:* O Gracioius Comforter, save us who sing to Thee: Alleluia!
+*Response:* O Gracious Comforter, save us who sing to Thee: Alleluia!
 
 Glory be to the Father and to the Son and to the Holy Spirit; now and ever and unto ages of ages. Amen.
 
@@ -286,7 +286,7 @@ Only-begotten Son and immortal Word of God Who for our salvation willed to be in
 
 #### PSALM LXXIII. 73 (74)
 
-\*O God, why hast Thou cast us off unto the end? OWhy hath Thine anger raged against the sheep of Thy pasture?
+\*O God, why hast Thou cast us off unto the end? O why hath Thine anger raged against the sheep of Thy pasture?
 
 *Response:* O Son of God, crucified in the flesh, save us who sing to Thee, Alleluia!
 
@@ -410,7 +410,7 @@ His heart is ready to hope in the Lord; his heart is established, he shall not b
 
 *Response:* O Son of God, born of the Virgin, save us who sing to Thee: Alleluia!
 
-He hath dispersed, he hath given to the poor, his righteousness abideth unto ages of ages; his hom shall be exalted with glory.
+He hath dispersed, he hath given to the poor, his righteousness abideth unto ages of ages; his horn shall be exalted with glory.
 
 *Response:* O Son of God, born of the Virgin, save us who sing to Thee: Alleluia!
 
@@ -420,7 +420,7 @@ The sinner shall see and be angered, he shall gnash with his teeth and melt away
 
 Glory be to the Father and to the Son and to the Holy Spirit; now and ever and unto ages of ages. Amen.
 
-Only-begotten Son and immortal Word of God Who for our salvation willed to be incarnate of the holy Theotokos and ever-virgin mary, who without change became man and was crucified; Who is one of the holy Trinity, glorified with the Father and the Holy spirit: O Christ our God, trampling down death by death, save us!
+Only-begotten Son and immortal Word of God Who for our salvation willed to be incarnate of the holy Theotokos and ever-virgin Mary, who without change became man and was crucified; Who is one of the holy Trinity, glorified with the Father and the Holy Spirit: O Christ our God, trampling down death by death, save us!
 
 ## Theophany
 
@@ -440,7 +440,7 @@ Only-begotten Son and immortal Word of God Who for our salvation willed to be in
 
 *Response:* O Son of God, baptized by John in the Jordan, save us who sing to Thee: Alleluia.
 
-\*Tribulation and sorrow have I found, and I called upon the name of the Lord: OLord, deliver my soul.
+\*Tribulation and sorrow have I found, and I called upon the name of the Lord: O Lord, deliver my soul.
 
 *Response:* O Son of God, baptized by John in the Jordan, save us who sing to Thee: Alleluia.
 
@@ -448,7 +448,7 @@ Only-begotten Son and immortal Word of God Who for our salvation willed to be in
 
 *Response:* O Son of God, baptized by John in the Jordan, save us who sing to Thee: Alleluia.
 
-The Lord preserveth the infants; I was brought low and He saved me. Return, Omy soul, unto thy rest, for the Lord hath dealt bountifully with thee.
+The Lord preserveth the infants; I was brought low and He saved me. Return, O my soul, unto thy rest, for the Lord hath dealt bountifully with thee.
 
 *Response:* O Son of God, baptized by John in the Jordan, save us who sing to Thee: Alleluia.
 
@@ -514,6 +514,6 @@ How joyous are all they that have their habitation in Thee.
 
 *Response:* O Son of God, transfigured upon Mount Tabor, save us who sing to Thee: Alleluia!
 
-Glory be to the Father and to the Son and to the Holy Spirit; now and ever and unto ages of ages. Amen. Only-begotten Son and immortal Word of God Who for our salvation willed to be incarnate of the holy Theotokos and ever-virgin mary, who without change became man and was crucified; Who is one of the holy Trinity, glorified with the Father and the Holy spirit: O Christ our God, trampling down death by death, save us!
+Glory be to the Father and to the Son and to the Holy Spirit; now and ever and unto ages of ages. Amen. Only-begotten Son and immortal Word of God Who for our salvation willed to be incarnate of the holy Theotokos and ever-virgin Mary, who without change became man and was crucified; Who is one of the holy Trinity, glorified with the Father and the Holy Spirit: O Christ our God, trampling down death by death, save us!
 
 *It should be noted that there is scholarly opinion that the festal antiphons, as we have them, do not represent a reduction of singing (i.e. from singing an entire Psalm with its appropriate responses to just a few verses) but rather that the appointed verses were all that were ever sung. This has its basis at least in part in the example of the antiphons for the Nativity and Transfiguration in which selected verses from different Psalms are sung. On the other hand there are those who point out that the original function of the Antiphons were to accompany stational processions. That is, there would be a procession to the Great Church to celebrate the Liturgy for the day. On the way, the procession would stop at pre-appointed places or stations (such as the tomb containing the relics of the saint being commemorated on that day) where the lesser litanies would be chanted. The Antiphons, according to this understanding, accompanied the procession from station to station until it came to the Church entrance at which time “O come let us worship and fall down before Christ…” was sung as the introit, or entrance hymn. It is not our wish or intention to take sides in a scholarly discussion, to pass judgement on any particular usage, nor to edit the Tradition for future generations. It is rather to give, as completely as possible, those alternatives which are consistent with Church Tradition and which are known to have some actual historical precedent. It is our hope that in each place the People of God following their appointed clergy may offer the prayer, praise, and thanksgiving of the Divine Liturgy in an attentive and appropriate manner, and yet within the capabilities of the people in each place.*

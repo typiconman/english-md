@@ -1,6 +1,6 @@
 ## PSALM L. 50 (51)
 
-Have mercy on me, O God, according to Thy Hgreat mercy; and according to the multitude of Thy compassions blot out my transgression.
+Have mercy on me, O God, according to Thy great mercy; and according to the multitude of Thy compassions blot out my transgression.
 
 Wash me thoroughly from mine iniquity, and cleanse me from my sin.
 

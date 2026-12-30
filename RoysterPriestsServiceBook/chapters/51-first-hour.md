@@ -18,7 +18,7 @@ Christ is risen from the dead, trampling down death by death, and upon those in 
 
 Glory to the Father and to the Son and to the Holy Spirit, now and ever and unto ages of ages. Amen.
 
-O most-holy Trinity: have mercy upon us. O Lord: cleanse us from our sins. O Master pardon our transgressions.O Holy One: visit and heal our infirmities, for Thy name’s sake.
+O most-holy Trinity: have mercy upon us. O Lord: cleanse us from our sins. O Master pardon our transgressions. O Holy One: visit and heal our infirmities, for Thy name’s sake.
 
 Lord have mercy. =*(3x)*=
 
@@ -154,7 +154,7 @@ Now and ever, and unto ages of ages. Amen.
 
 What shall we call thee, O thou that art full of grace? Heaven: for thou hast dawned forth the Sun of Righteousness. Paradise: for thou hast blossomed forth the Flower of immortality. Virgin: for thou has remained incorrupt. Pure Mother: for thou has held in thy holy embrace the Son, the God of all. Do thou entreat Him to save our souls.
 
-My steps do Thou direct according to Thy saying, and let no iniquity have dominion over me. Deliver me from the false accusation of me, and I will keep Thy commandments. Make Thy face to shine upon Thy servant, and teach me Thy statutes.
+My steps do Thou direct according to Thy saying, and let no iniquity have dominion over me. Deliver me from the false accusation of men, and I will keep Thy commandments. Make Thy face to shine upon Thy servant, and teach me Thy statutes.
 
 Let my mouth be filled with Thy praise, O Lord, that I may him Thy glory and Thy majesty all the day long.
 
@@ -162,7 +162,7 @@ Holy God! Holy Mighty! Holy Immortal! Have mercy upon us. =*(3x)*=
 
 Glory to the Father and to the Son and to the Holy Spirit, now and ever and unto ages of ages. Amen.
 
-O most-holy Trinity: have mercy upon us. O Lord: cleanse us from our sins. O Master pardon our transgressions.O Holy One: visit and heal our infirmities, for Thy name’s sake.
+O most-holy Trinity: have mercy upon us. O Lord: cleanse us from our sins. O Master pardon our transgressions. O Holy One: visit and heal our infirmities, for Thy name’s sake.
 
 Lord have mercy. =*(3x)*=
 
@@ -176,7 +176,7 @@ Our Father Who art in heaven, hallowed be Thy Name. Thy Kingdom come. Thy will b
 
 Lord, have mercy. =*(12x)*=
 
-Thou who at all times and at every hour, in heaven and on earth, art worshipped and glorified, o Christ God, Who art long-suffering, plenteous in mercy, most compassionate, Who lovest the righteous and hast mercy on sinners, Who callest all to salvation through the promise of good things to come; Receive, O Lord, our prayers at This hour, and guide our life toward Thy commandments. Sanctify our souls, make chaste our bodies, correct our thoughts, purify our intentions, and deliver us from every sorrow, evil and pain. Compass us about with Thy holy angels, that, guarded and guided by their array, we may attain tot eh unity of the faith and the knowledge of Thine unapproachable glory; for blessed art Thou unto the ages of ages. Amen.
+Thou who at all times and at every hour, in heaven and on earth, art worshipped and glorified, O Christ God, Who art long-suffering, plenteous in mercy, most compassionate, Who lovest the righteous and hast mercy on sinners, Who callest all to salvation through the promise of good things to come; Receive, O Lord, our prayers at This hour, and guide our life toward Thy commandments. Sanctify our souls, make chaste our bodies, correct our thoughts, purify our intentions, and deliver us from every sorrow, evil and pain. Compass us about with Thy holy angels, that, guarded and guided by their array, we may attain tot eh unity of the faith and the knowledge of Thine unapproachable glory; for blessed art Thou unto the ages of ages. Amen.
 
 Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
 
@@ -196,7 +196,7 @@ In the name of the Lord, father (master), bless.
 
 =*Choir:*= Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
 
-Lord. have mercy. =*(Thrice)*=
+Lord, have mercy. =*(Thrice)*=
 
 =*And the priest saith the Dismissal.*=
 

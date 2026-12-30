@@ -31,7 +31,7 @@
 6\. =c.= II. =Of our Father among the Saints, Nicholas, Archbishop of Myra in Lycia, Wonderworker.=
 
 {{text_align=center}}
-=*Feast, DispensationforWineandOil*=
+=*Feast, Dispensation for Wine and Oil*=
 
 {{text_align=center}}
 =*At Matins, Prokeimenon, Tone 4:*=
@@ -89,7 +89,7 @@ The righteous cried, and the Lord heard them, and delivered them out of all thei
 ---
 
 {{text_align=center}}
-=The Sunday that falls between the 1lth and the 17th of December is the Sunday of the Holy Forefathers.=
+=The Sunday that falls between the 11th and the 17th of December is the Sunday of the Holy Forefathers.=
 
 ---
 

@@ -10,7 +10,7 @@
 
 =*There is no litany nor kathisma of the Psalter, but the reader or choir says:*= Lord, I have called… =*with four stichera, then,*= Glory… Now and… =*and the theotokion. Immediately after this,*= O Joyful Light… =*After the evening hymn, the priest, standing in front of the holy doors says the prokeimenon of the day with its verses. After this,*= Vouchsafe, O Lord,… =*and the aposticha;*= Glory… Now and… =*and then the Theotokion, and*= Lord, now lettest thou Thy servant depart… =(St. Simeon’s Prayer)=
 
-=*After the Trisagion and the exclamation, the troparion of the feast,*= ***Glory… Now and…,*** =*the theotokion. Then the priest says this Iitany:*=
+=*After the Trisagion and the exclamation, the troparion of the feast,*= ***Glory… Now and…,*** =*the theotokion. Then the priest says this litany:*=
 
 Have mercy on us, O God, according to thy great mercy, we pray Thee, hearken and have mercy.
 

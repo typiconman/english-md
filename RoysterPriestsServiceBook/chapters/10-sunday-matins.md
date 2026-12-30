@@ -4,7 +4,7 @@
 
 =*The priest, having put on the epitrachelion, standing before the holy table, and holding the censer in his right hand, begins:*=
 
-BLESSED is our God always, now and ever, and unto ages or ages.
+BLESSED is our God always, now and ever, and unto ages of ages.
 
 =*And he censes the holy table, the prothesis, the sanctuary, and the whole church and the people.*=
 
@@ -75,7 +75,7 @@ For thine is the strength, and thine are the kingdom, and the power, and the glo
 {{text_align=center}}
 =*Fourth Prayer*=
 
-O Master, God, holy and unsearchable, who didst command the light to shine forth from the darkness; who hast given us rest in the sleep of the night, and hast raised us up to the glorification and supplication of thy goodness; we implore thy tenderheartedness, accept us also now who worship thee and give thanks unto thee according to our power; and grant us all our petitions which are unto salvation. Show us to be sons of the light and of the day, and heirs of thine eternal good things. Remember, O Lord, in the multitude of thy compassions, all thy people who are present and who pray with us, and all our brethren on land and on the sea and in all places of thy dominion, who are in need of thy love toward man and of thy help; and grant unto all thy great mercy, that, always remaining in safety of soul and body, we may with boldness glorify thy won drous and blessed name.
+O Master, God, holy and unsearchable, who didst command the light to shine forth from the darkness; who hast given us rest in the sleep of the night, and hast raised us up to the glorification and supplication of thy goodness; we implore thy tenderheartedness, accept us also now who worship thee and give thanks unto thee according to our power; and grant us all our petitions which are unto salvation. Show us to be sons of the light and of the day, and heirs of thine eternal good things. Remember, O Lord, in the multitude of thy compassions, all thy people who are present and who pray with us, and all our brethren on land and on the sea and in all places of thy dominion, who are in need of thy love toward man and of thy help; and grant unto all thy great mercy, that, always remaining in safety of soul and body, we may with boldness glorify thy wondrous and blessed name.
 
 For thou art the God of mercies, and of compassion, and of love of man, and to thee do we send up glory, to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
 
@@ -270,7 +270,7 @@ For blessed is thy name, and glorified is thy kingdom, of the Father, and of the
 
 ---
 
-=*When the All-night Vigil is celebrated, on the great feasts and on major saints’ days, during the singing of the Polyeleon, the icon is placed on the analogion in the center of the church, and the celebrant and concelebrants, coming forth from the sanctuary through the holy doors, and standing before the holy icon, at the end of the Polyeleon, sing the Megalynarion of the feast once, then both choirs sing it several times. And the celebrant, accompanied by the deacon, censes the icon of the feast on the analogion. Then, entering the sanctuary, he censes the holy table, the whole sanctuary, and the iconostasis, the concelebrants in the order of their rank, both choirs, the whole temple, the people, and again the holy doors and the two principal icons, and the icon of the feast on the analogion. Then the concelebrants once again sing the Megalynarion. Then the little Iitany is said by the deacon and the kathisma (sedalen)of the feast is sung.*=
+=*When the All-night Vigil is celebrated, on the great feasts and on major saints’ days, during the singing of the Polyeleon, the icon is placed on the analogion in the center of the church, and the celebrant and concelebrants, coming forth from the sanctuary through the holy doors, and standing before the holy icon, at the end of the Polyeleon, sing the Megalynarion of the feast once, then both choirs sing it several times. And the celebrant, accompanied by the deacon, censes the icon of the feast on the analogion. Then, entering the sanctuary, he censes the holy table, the whole sanctuary, and the iconostasis, the concelebrants in the order of their rank, both choirs, the whole temple, the people, and again the holy doors and the two principal icons, and the icon of the feast on the analogion. Then the concelebrants once again sing the Megalynarion. Then the little litany is said by the deacon and the kathisma (sedalen) of the feast is sung.*=
 
 ---
 
@@ -490,7 +490,7 @@ Again we pray for the President of =(*or the highest civil authority*)=, for all
 
 Again we pray for the blessed and ever-memorable most holy Orthodox Patriarchs, the founders of this holy church =(or= Monastery=)= and all our fathers and brethren the Orthodox gone to rest before us, who lie here and everywhere.
 
-=*Choir:*= Lord ,have mercy. =*thrice*=
+=*Choir:*= Lord, have mercy. =*thrice*=
 
 Again we pray for mercy, life, peace, health, salvation, visitation, pardon, and forgiveness of sins of the servants of God, our brethren of this holy temple =(*if it is a monastery:*= of this holy monastery.=)=
 

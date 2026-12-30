@@ -182,7 +182,7 @@ IV. =On this same day we commemorate the Sign of the All-holy Theotokos in Novgo
 
 ---
 
-28\. =d.= V. Of our Venerable Father and Confessor, Stephen the New; And of the Holy Martyr lrenarchus.
+28\. =d.= V. Of our Venerable Father and Confessor, Stephen the New; And of the Holy Martyr Irenarchus.
 
 ---
 

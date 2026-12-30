@@ -30,7 +30,7 @@ Christ is risen… =*once*=
 
 =*Third:*= So let sinners perish before the face of God, but let the righteous be glad.
 
-=*Fourth: (Psalm 1 1 7:24):*= This is the day which the Lord hath made, let us rejoice and be glad on it.
+=*Fourth: (Psalm 117:24):*= This is the day which the Lord hath made, let us rejoice and be glad on it.
 
 Glory: =*And then we:*= Christ is risen…
 

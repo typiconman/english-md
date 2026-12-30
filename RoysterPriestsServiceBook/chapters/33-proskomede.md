@@ -20,7 +20,7 @@ Holy God, Holy Mighty, Holy Immortal, have mercy on us. =*thrice*=
 
 Glory to the Father, and to the Son, and to the Holy Spirit, now and ever, and unto ages of ages. Amen.
 
-All-holy Trinity, have mercy on us. Lord, cleanse us from our sins-. Master, pardon our transgressions. Holy One, look upon and heal our infirmities for thy name’s sake.
+All-holy Trinity, have mercy on us. Lord, cleanse us from our sins. Master, pardon our transgressions. Holy One, look upon and heal our infirmities for thy name’s sake.
 
 Lord, have mercy. =*thrice*=
 
@@ -43,7 +43,7 @@ Lord, have mercy on us, for in thee have we hoped; be not very wroth with us, ne
 {{text_align=center}}
 =*Both now:*=
 
-Open unto us the door of thy tenderheartedness, O Blessed Theotokos; in that we have hoped in thee,may we not perish, but through thee be delivered from adversities, for thou art the salvation of the generation of Christians.
+Open unto us the door of thy tenderheartedness, O Blessed Theotokos; in that we have hoped in thee, may we not perish, but through thee be delivered from adversities, for thou art the salvation of the generation of Christians.
 
 =*Then they approach the icon of Christ and kiss it, saying:*=
 
@@ -76,7 +76,7 @@ Blessed is our God always, now and ever, and unto ages of ages.
 
 =*The deacon then withdraws to one side of the sanctuary and puts on the sticharion, praying thus:*=
 
-My soul shall rejoice in the Lord; He hath clothed me with the garment of salvation, and He hathvested me with the vesture of gladness. As a bridegroom He hath set a crown upon me, and as a bride He hath adorned me with ornament.
+My soul shall rejoice in the Lord; He hath clothed me with the garment of salvation, and He hath vested me with the vesture of gladness. As a bridegroom He hath set a crown upon me, and as a bride He hath adorned me with ornament.
 
 =*And kissing the orarion, he puts it on his left shoulder. Then putting on the epimanika, he says as he puts on the right:*=
 
@@ -116,13 +116,13 @@ Thy hands have made me and formed me. Give me understanding and I shall learn th
 
 =*Then taking the epigonation, if he has that dignity, and having blessed it and kissed it, he says:*=
 
-Gird thy sword upon thy thigh, O Powerful One. With thy vigor and goodness, draw thy bow, andprosper, and reign, because of truth and meekness and righteousness; and thy right hand shall guide thee wondrously always, now and ever, and unto ages of ages. Amen.
+Gird thy sword upon thy thigh, O Powerful One. With thy vigor and goodness, draw thy bow, and prosper, and reign, because of truth and meekness and righteousness; and thy right hand shall guide thee wondrously always, now and ever, and unto ages of ages. Amen.
 
 =*Then taking the phelonion, and having blessed and kissed it, he says:*=
 
 Thy priests shall clothe themselves with righteousness, and thy saints shall rejoice with joy always, now and ever, and unto ages of ages. Amen.
 
-=*Then going to the,piscina, they wash their hands, saying:*=
+=*Then going to the piscina, they wash their hands, saying:*=
 
 I will wash my hands among the innocent, and I will compass thine altar, O Lord, that I may hear the voice of thy praise, and declare all thy wonders. Lord, I have loved the beauty of thine house, and the place of the abode of thy glory. Destroy not my soul with the impious, nor my life with men of blood, in whose hands are transgressions and their right hand is full of gifts. But 1, I have walked in mine innocence; redeem me, O Lord, and have mercy on me. My foot hath stood in uprightness; in the churches will I bless thee, O Lord.
 
@@ -164,7 +164,7 @@ And as a blameless lamb before his shearers is dumb, so He opened not His mouth.
 In His humility His judgment was taken away.
 
 {{text_align=center}}
-=*Into the Iower part:*=
+=*Into the lower part:*=
 
 And who shall declare His generation?
 
@@ -174,7 +174,7 @@ And who shall declare His generation?
 
 For His life is taken away from the earth.
 
-=*And when he lays it inverted on the holv diskos, the deacon says:*=
+=*And when he lays it inverted on the holy diskos, the deacon says:*=
 
 Sacrifice, Master.
 
@@ -223,13 +223,13 @@ Of the honorable, glorious Prophet, Forerunner, and Baptist John.
 
 Of the holy, glorious Prophets Moses and Aaron, Elijah and Elisha, David and Jesse, of the three holy Children, of Daniel the Prophet, and of all the holy prophets.
 
-2 =*And taking a particle, he lays it in order below the f i rst.*=
+2 =*And taking a particle, he lays it in order below the first.*=
 
 =*And again he says:*=
 
 Of the holy, glorious and all-laudable Apostles Peter and Paul, and all the other holy apostles.
 
-3 =*And he sets a third particle below the second, ending the f irst row.*=
+3 =*And he sets a third particle below the second, ending the first row.*=
 
 =*Then he says:*=
 
@@ -257,7 +257,7 @@ Of the holy wonderworking Unmercenary Cosmas and Damian, Cyrus and John, Pantele
 
 =*And again he says:*=
 
-Of the holy and righteous Forebears of God, Joachim and Anne, =(*of the Saint of the Temple and of the day*)=, of the Saints equal to the Apostles, Methodius and Cyril, teachers of the Slavs, \[of the Saint equal to the Apostles, the great Prince Vladimir,\] and of all Saints, through whose supplications do thou visit us,O God.
+Of the holy and righteous Forebears of God, Joachim and Anne, =(*of the Saint of the Temple and of the day*)=, of the Saints equal to the Apostles, Methodius and Cyril, teachers of the Slavs, \[of the Saint equal to the Apostles, the great Prince Vladimir,\] and of all Saints, through whose supplications do thou visit us, O God.
 
 8 =*And he places an eighth particle in order below the first in the third row.*=
 
@@ -265,7 +265,7 @@ Of the holy and righteous Forebears of God, Joachim and Anne, =(*of the Saint of
 
 Of our Father among the Saints, John Chrysostom, Archbishop of Constantinople.
 
-=*If it is his Liturgy that is sung, but if it is that of St. Basil the Great, then he is commemorated:*= Of our Father among the Saints, Basil the Great, Archbishop of Caesarea in Cappodocia.
+=*If it is his Liturgy that is sung, but if it is that of St. Basil the Great, then he is commemorated:*= Of our Father among the Saints, Basil the Great, Archbishop of Caesarea in Cappadocia.
 
 9 =*And then taking a ninth particle, he sets it at the end of the third row, completing it.*=
 
@@ -283,7 +283,7 @@ Remember, O Lord, our =(*name of the highest civil authority*)=, all civil autho
 
 ---
 
-=*Then he remembers the Iiving for whom he has names, by name, and at each name he takes out a particle, saying:*=
+=*Then he remembers the living for whom he has names, by name, and at each name he takes out a particle, saying:*=
 
 Remember, O Lord, =*N.*=
 
@@ -381,7 +381,7 @@ Glory… Now and… Lord, have mercy. =*thrice*= Bless.
 
 =*If it is Sunday:*= May He who rose from the dead, =*otherwise, begin:*=
 
-Christ our true God, through the intercessions of his all-immaculate Mother, of our Father among the Saints, John Chrysostom, Archbishop of Constantinople (or of Basil the Great, Archbishop of Caesarea in Cappodocia), and of all the Saints, have mercy on us and save us, for He is good and the Lover of man.
+Christ our true God, through the intercessions of his all-immaculate Mother, of our Father among the Saints, John Chrysostom, Archbishop of Constantinople (or of Basil the Great, Archbishop of Caesarea in Cappadocia), and of all the Saints, have mercy on us and save us, for He is good and the Lover of man.
 
 =Deacon:= Amen.
 
@@ -394,7 +394,7 @@ In the grave bodily, but in Hell with the soul as God; in Paradise with the Thie
 
 =*And having censed the sanctuary and the whole temple, he again enters into the sanctuary, and having again censed the holy table and the priest, he puts the censer in its place and approaches the priest.*=
 
-=*And standing together before the holy table, they make three reverences, each praying and sayingwithin himself:*=
+=*And standing together before the holy table, they make three reverences, each praying and saying within himself:*=
 
 O Heavenly King, Comforter, Spirit of truth, who art everywhere present and fillest all things, Treasury of good things, and Giver of life, come and abide in us, and cleanse us from every stain, and save our souls, O Good One.
 
@@ -451,7 +451,7 @@ O Lord, open thou my lips, and my mouth shall declare thy praise.
 {{text_align=center}}
 [=Divine Liturgy of St. Basil the Great=](36-liturgy-basil.html)
 
-=*It must be noted that if a priest serve without a deacon, in the Proskomede and in the Liturgy beforethe Gospel, the words of the deacon and his responses:*= Bless, Master, =*and*= Pierce, Master, =*and*= It is time to serve… =*are not said; however, he does say the litanies and the exhortations addressed to the people.*=
+=*It must be noted that if a priest serve without a deacon, in the Proskomede and in the Liturgy before the Gospel, the words of the deacon and his responses:*= Bless, Master, =*and*= Pierce, Master, =*and*= It is time to serve… =*are not said; however, he does say the litanies and the exhortations addressed to the people.*=
 
 =*If many priests serve together, the Office of the Proskomede is said by only one of them. No other celebrant shall say the Proskomede alone.*=
 

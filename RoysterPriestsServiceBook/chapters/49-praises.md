@@ -83,7 +83,7 @@ The high praise of God shall be in their throat, and two-edged swords shall be i
 {{text_align=center}}
 =*(The proper sticheron is sung here)*=
 
-1\. Praise Him with tuneful cymbals, praise Him with cymbals of jubilation. Let every breatb praise the Lord
+1\. Praise Him with tuneful cymbals, praise Him with cymbals of jubilation. Let every breath praise the Lord
 
 {{text_align=center}}
 =*(The proper sticheron is sung here)*=

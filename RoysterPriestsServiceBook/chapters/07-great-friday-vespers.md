@@ -49,4 +49,4 @@ Save me, O God, for the waters have come in, **even unto my soul.**
 
 Lord, now lettest thou…, =*the Trisagion, and*= Our Father; *then the priest,* For thine is the kingdom…, *the troparia,* The noble Joseph… Glory… Now and… Before the Myrrh-bearing women… =*During the singing of the troparia, the Winding-sheet is brought from the altar and placed on a bier in the center of the church.*=
 
-=*Then, the dismissal and the kissing of the Windingsheet.*=
+=*Then, the dismissal and the kissing of the Winding-sheet.*=
