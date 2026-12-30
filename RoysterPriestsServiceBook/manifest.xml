@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<bookdata>
+	<head>
+		<meta name="uuid" content="5b0b6a5e-6d0f-4c55-9a7e-0f6f3c1d2a94"/>
+		<meta name="lang" content="en"/>
+		<meta name="title" content="Priest’s Service Book"/>
+		<meta name="latin" content="RoysterPriestsServiceBook"/>
+		<meta name="publisher" content="Tr. by Archbishop Dimitry (Royster)"/>
+	</head>
+	<manifest>
+		<chapter file="00-preface" name="Translator’s Note and Definitions"/>
+		<chapter file="01-little-vespers" name="The Order of Little Vespers"/>
+		<chapter file="02-great-vespers" name="The Order of Great Vespers"/>
+		<chapter file="03-daily-vespers" name="The Order of Daily Vespers"/>
+		<chapter file="04-cheesefare-vespers-tue-thu" name="Vespers in Cheese-Fare Week (Tuesday and Thursday)"/>
+		<chapter file="05-cheesefare-vespers-wed-fri" name="Vespers in Cheese-Fare Week (Wednesday and Friday)"/>
+		<chapter file="06-lenten-vespers" name="Vespers on Cheese-Fare Sunday and the Other Days of the Great Fast"/>
+		<chapter file="07-great-friday-vespers" name="Vespers on Great Friday"/>
+		<chapter file="08-paschal-vespers" name="Paschal Vespers and Vespers on the Other Days of Bright Week"/>
+		<chapter file="09-compline" name="Compline and Midnight Office"/>
+		<chapter file="10-sunday-matins" name="Matins on Sundays and Feast Days"/>
+		<chapter file="11-daily-matins" name="The Order of Daily Matins"/>
+		<chapter file="12-lenten-matins" name="The Order of Matins in the Great Fast"/>
+		<chapter file="13-matins-departed" name="The Order of Matins for Those Who Have Fallen Asleep"/>
+		<chapter file="14-paschal-matins" name="Matins on the Holy and Great Sunday of Pascha"/>
+		<chapter file="15-lenten-hours" name="In the Great Fast: Compline, Midnight Office and the Hours"/>
+		<chapter file="16-daily-dismissals" name="The Daily Dismissals"/>
+		<chapter file="17-festal-dismissals" name="The Festal Dismissals"/>
+		<chapter file="18-megalynaria" name="The Megalynaria for the Festivals of the Lord, the Theotokos, and the Saints"/>
+		<chapter file="19-prokeimena-triodion" name="Prokeimena, Alleluia, Communion and Entrance Verses from the Triodion"/>
+		<chapter file="20-prokeimena-pentecostarion" name="Prokeimena, Alleluia, Communion and Entrance Verses from the Pentecostarion"/>
+		<chapter file="21-prokeimena-sunday" name="The Sunday Prokeimena and Alleluia Verses in the Eight Tones"/>
+		<chapter file="22-prokeimena-daily" name="The Daily Prokeimena and Alleluia Verses"/>
+		<chapter file="23-prokeimena-saints" name="Prokeimena, Alleluia and Communion Verses for the Common Services of the Saints"/>
+		<chapter file="24-calendar" name="The Monthly Calendar: Signs Used"/>
+		<chapter file="25-calendar-september" name="The Monthly Calendar: September"/>
+		<chapter file="26-calendar-october" name="The Monthly Calendar: October"/>
+		<chapter file="27-calendar-november" name="The Monthly Calendar: November"/>
+		<chapter file="28-calendar-december" name="The Monthly Calendar: December"/>
+		<chapter file="29-calendar-january" name="The Monthly Calendar: January"/>
+		<chapter file="30-calendar-february" name="The Monthly Calendar: February"/>
+		<chapter file="31-calendar-march" name="The Monthly Calendar: March"/>
+		<chapter file="32-calendar-april" name="The Monthly Calendar: April"/>
+		<chapter file="33-proskomede" name="Proskomede"/>
+		<chapter file="34-liturgy-chrysostom" name="The Divine Liturgy of St. John Chrysostom"/>
+		<chapter file="35-thanksgiving" name="The Prayers of Thanksgiving"/>
+		<chapter file="36-liturgy-basil" name="The Divine Liturgy of St. Basil the Great"/>
+		<chapter file="37-liturgy-presanctified" name="The Divine Liturgy of the Presanctified Gifts"/>
+		<chapter file="38-trisagion" name="Supplement: The Trisagion Prayers"/>
+		<chapter file="39-psalm-103" name="Supplement: Psalm 103"/>
+		<chapter file="40-lamplighting-psalms" name="Supplement: Lord, I Have Cried"/>
+		<chapter file="41-vouchsafe" name="Supplement: Vouchsafe, O Lord"/>
+		<chapter file="42-aposticha" name="Supplement: The Aposticha and St. Simeon’s Prayer"/>
+		<chapter file="43-psalm-33" name="Supplement: Psalm 33"/>
+		<chapter file="44-psalms-19-20" name="Supplement: Psalms 19 and 20"/>
+		<chapter file="45-six-psalms" name="Supplement: The Six Psalms"/>
+		<chapter file="46-kathisma-17" name="Supplement: Kathisma 17"/>
+		<chapter file="47-polyeleon" name="Supplement: The Polyeleon"/>
+		<chapter file="48-psalm-50" name="Supplement: Psalm 50"/>
+		<chapter file="49-praises" name="Supplement: The Praises"/>
+		<chapter file="50-great-doxology" name="Supplement: The Great Doxology"/>
+		<chapter file="51-first-hour" name="Supplement: The First Hour"/>
+		<chapter file="52-first-antiphon" name="Supplement: The First Antiphon"/>
+		<chapter file="53-second-antiphon" name="Supplement: The Second Antiphon"/>
+		<chapter file="54-third-antiphon" name="Supplement: The Third Antiphon"/>
+	</manifest>
+</bookdata>

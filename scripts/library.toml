@@ -116,8 +116,6 @@ file = "/data/hapgood.pdf"
 category = "euchologion"
 title = "Priest’s Service Book"
 edition = "Tr. by Archbishop Dimitry (Royster)"
-note = "Available as web pages, not yet in this library’s format."
-links = [{ label = "Read the web pages", url = "/data/royster/index.html" }]
 
 [books.ShannBookOfNeeds]
 category = "euchologion"
