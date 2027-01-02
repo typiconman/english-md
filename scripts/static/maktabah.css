@@ -114,7 +114,11 @@ button, input, select { font: inherit; color: inherit; }
 
 /* ── catalog: masthead and intro ────────────────────────────────────────── */
 .masthead { background: var(--binding); color: var(--on-binding); border-bottom: 3px solid var(--gilt); }
-.masthead-in { max-width: 72rem; margin: 0 auto; padding: .6rem 1rem; display: flex; align-items: center; gap: 1rem; }
+.masthead-in { max-width: 72rem; margin: 0 auto; padding: .6rem 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1.5rem; }
+.topnav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .92rem; order: 3; flex-basis: 100%; }
+.topnav a { text-decoration: none; opacity: .85; padding: .2rem 0; border-bottom: 2px solid transparent; }
+.topnav a:hover, .topnav a[aria-current] { opacity: 1; border-bottom-color: var(--gilt); }
+@media (min-width: 720px) { .topnav { order: 0; flex-basis: auto; } }
 .brand { font-weight: 700; letter-spacing: .02em; text-decoration: none; font-size: 1.05rem; }
 .crumb { text-decoration: none; opacity: .85; font-size: .95rem; }
 .crumb::before { content: "/"; margin-right: 1rem; opacity: .5; }

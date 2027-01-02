@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import icon, cover, scan_button with context %}
+{% from "_macros.html" import icon, topnav, cover, scan_button with context %}
 {% block title %}{{ book.title }} — {{ site.title_en }}{% endblock %}
 {% block meta %}
 <meta name="description" content="{{ book.title }}, {{ book.edition }}. {{ site.title_en }}.">
@@ -7,8 +7,7 @@
 {% block body %}
 <header class="masthead">
   <div class="masthead-in">
-    <a class="brand" href="{{ root }}index.html">Ponomar</a>
-    <a class="crumb" href="{{ root }}index.html">{{ t('library') }}</a>
+    {{ topnav("true") }}
   </div>
 </header>
 

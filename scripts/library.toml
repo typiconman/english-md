@@ -43,7 +43,34 @@
 title_en = "Ponomar Library of Liturgical Texts in English"
 repository = "https://github.com/typiconman/english-md"
 report_issue = "https://github.com/typiconman/english-md/issues/new"
-cu_library = "https://www.ponomar.net/maktabah/"
+home = "https://www.ponomar.net/index.html"
+
+# The top navigation bar, as on the other pages of www.ponomar.net. The "Ponomar"
+# brand links to `home`; the entry with self = true is this library.
+[[site.nav]]
+href = "https://www.ponomar.net/maktabah/"
+en = "Library"
+ru = "Библиотека"
+
+[[site.nav]]
+self = true
+en = "In English"
+ru = "На английском"
+
+[[site.nav]]
+href = "https://www.ponomar.net/menologion.html"
+en = "Menologion"
+ru = "Месяцеслов"
+
+[[site.nav]]
+href = "https://www.ponomar.net/bible.html"
+en = "Lectionary"
+ru = "Лекционарий"
+
+[[site.nav]]
+href = "https://sci.ponomar.net/"
+en = "Church Slavonic"
+ru = "Церковнославянский язык"
 sci = "https://sci.ponomar.net/"
 
 # Front-page sections, in display order (as on the old english.html).

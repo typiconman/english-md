@@ -1,12 +1,12 @@
 {% extends "base.html" %}
-{% from "_macros.html" import icon, cover, scan_button with context %}
+{% from "_macros.html" import icon, topnav, cover, scan_button with context %}
 {% block meta %}
 <meta name="description" content="{{ site.title_en }}. Orthodox liturgical books in English: read online, copy and print.">
 {% endblock %}
 {% block body %}
 <header class="masthead">
   <div class="masthead-in">
-    <a class="brand" href="{{ root }}index.html">Ponomar</a>
+    {{ topnav("page") }}
   </div>
 </header>
 
@@ -63,7 +63,6 @@
     <p class="about-links">
       <a href="{{ site.repository }}">{{ t('source_on_github') }}</a>
       <a href="{{ site.report_issue }}">{{ t('report_error') }}</a>
-      {% if site.cu_library %}<a href="{{ site.cu_library }}">{{ t('church_slavonic') }}</a>{% endif %}
     </p>
   </section>
 </main>

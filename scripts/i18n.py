@@ -25,7 +25,6 @@ STRINGS = {
     "chapters_n": "{n} sections",
     "about_title": "About this library",
     "about_text": "The texts are kept as open data in Markdown on GitHub, the same way as the Church Slavonic texts of the Ponomar Library. Corrections are welcome.",
-    "church_slavonic": "Church Slavonic texts",
     "source_on_github": "Texts on GitHub",
     "report_error": "Report an error",
     "supported_by": "Supported by the Slavonic Computing Initiative",

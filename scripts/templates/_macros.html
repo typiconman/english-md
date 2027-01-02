@@ -1,3 +1,13 @@
+{# brand and top navigation, as on the other pages of www.ponomar.net;
+   current: aria-current for this library's own entry ("page" on its front page) #}
+{% macro topnav(current) -%}
+<a class="brand" href="{{ site.home or (root ~ 'index.html') }}">Ponomar</a>
+{% if site.nav %}<nav class="topnav" aria-label="Main">
+  {% for n in site.nav %}<a href="{{ (root ~ 'index.html') if n.self else n.href }}"{% if n.self %} aria-current="{{ current }}"{% endif %}>{{ n.en }}</a>
+  {% endfor %}
+</nav>{% endif %}
+{%- endmacro %}
+
 {% macro icon(name) -%}
 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
 {%- if name == 'menu' %}<path d="M4 6h16M4 12h16M4 18h10"/>
